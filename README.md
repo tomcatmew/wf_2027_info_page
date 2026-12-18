@@ -1,36 +1,108 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WF2027 Winter Navi — ワンダーフェスティバル2027[冬] 出展者ナビ
 
-## Getting Started
+An unofficial, bilingual (日本語 / English) guide to **every exhibitor at Wonder Festival 2027 [Winter]**
+(Feb 13–14, 2027 · Makuhari Messe Halls 1–8). Built with Next.js and designed to be hosted on Vercel.
 
-First, run the development server:
+- **All 2,522 exhibitors** from the official dealer list (general / adult / Sunday-only / corporate zones and the
+  "Return of Ultra Kaiju WF" area), with zone, day, hall range, exhibit type and the official 五十音 order.
+- **Large card view with powerful filters**: full-text search (Japanese-aware: full/half width, kana), zone, day,
+  exhibit type, hall, 五十音 row, licensed titles (当日版権), status (NEW / new info / favorites / has X / website / image /
+  past WF), live facet counts, 7 sort orders (official order, booth number, latest news, recently added, name, followers, random),
+  card or list view, shareable filter URLs, detail modal with ←/→ navigation.
+- **Exhibitor pages** (statically generated, SEO-friendly) with booth, links (X, website, BOOTH, pixiv…), one-click
+  searches (X posts / X accounts / Google / BOOTH / pixiv), licensed titles, official X timeline embed, past
+  Wonder Festival appearances (official images, booths, titles), update history and a "suggest info" link.
+- **Favorites per visitor** stored in the browser (local storage + cookie, no account): memo, visited check, grouping
+  by day / zone / hall, print view and a share link to move the list to another device.
+- **Interactive venue map** based on the official area map: click a zone to list its exhibitors. When booth numbers are
+  published (January 2027) each hall automatically becomes a clickable booth layout generated from the booth numbers.
+- **NEW** label for exhibitors that were not on the list before, **UPDATED / 新着情報** label for exhibitors with new
+  information (official image or licensed titles, booth changes, WF-related X posts, website posts).
+- **Nightly scan** (GitHub Actions, 03:00 JST) that refreshes everything and commits the data; Vercel redeploys on push.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Data sources
+
+| Source | What | How |
+| --- | --- | --- |
+| Official dealer list PDF (wonfes.jp) | names, zones, days, halls, exhibit types, order | `scripts/lib/dealer-pdf.ts` parses the PDF with pdf.js (column-aware) |
+| Official dealer search (wonfes.jp, published near the event) | booth numbers, exhibit images, 当日版権 titles | `scripts/lib/official.ts`, picked up automatically once online |
+| Official archives (WF2026 Winter / Summer) | past booth, image, licensed titles for 1,931 exhibitors | `scripts/import-past.ts` |
+| Official news (WordPress REST API) | latest official news on the home page | `scripts/lib/official.ts` |
+| Exhibitor websites | new posts via RSS/Atom (robots.txt respected) | `scripts/lib/web.ts` |
+| X (Twitter) | profile + WF-related posts | `scripts/lib/x.ts` — **official X API only** (`X_BEARER_TOKEN`) or your own RSS bridge (`X_RSS_URL_TEMPLATE`) |
+| OCR of the official exhibitor images | X handles / URLs printed on the circle cuts (shown as unverified) | `scripts/ocr-images.ts` (tesseract.js, cached in `data/ocr.json`) |
+| Research & contributions | confirmed X accounts, websites, descriptions | `data/curated.json` (edit by PR or via the issue form) |
+
+x.com and X's embed endpoints disallow bots in robots.txt, so the scanner never scrapes X. Without an X API token the site
+still shows each exhibitor's live timeline through X's official embed widget (rendered in the visitor's browser).
+
+## Project layout
+
+```
+data/                    committed dataset (updated nightly)
+  exhibitors.json        scanner-owned records (official info, firstSeen, updates…)
+  curated.json           human/research-owned links & descriptions, keyed by exhibitor id
+  past.json              past WF appearances from the official archives
+  ocr.json               OCR cache per official image
+  news.json, meta.json, x-state.json, web-state.json
+scripts/
+  scan.ts                nightly scanner (official → websites → X)
+  build-data.ts          merges data/* into public/data/exhibitors.json (runs before dev/build)
+  import-past.ts         one-off import of past WF archives
+  ocr-images.ts          OCR of official images
+src/app/[lang]/          pages: exhibitors (/), exhibitors/[id], map, favorites, about
+src/components/          UI
+src/proxy.ts             redirects "/" to /ja or /en (cookie / Accept-Language)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Local development
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
+npm run dev          # builds public/data/exhibitors.json, then starts Next.js on http://localhost:3000
+npm run scan         # run the nightly scanner locally (add -- --only=official, --skip=x,web, --force)
+npm run ocr          # OCR new official images
+npm run typecheck && npm run lint
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deploy to Vercel
 
-## Learn More
+1. Import this GitHub repository in Vercel (framework preset: Next.js, no settings needed —
+   `npm run build` regenerates the dataset first).
+2. Optional: set `NEXT_PUBLIC_SITE_URL` to your production URL (used for sitemap / Open Graph).
+3. Every push to `main` — including the nightly data commits — redeploys automatically.
 
-To learn more about Next.js, take a look at the following resources:
+## Nightly scan (GitHub Actions)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`.github/workflows/nightly-scan.yml` runs at 03:00 JST (and on demand from the Actions tab). It needs
+**Settings → Actions → General → Workflow permissions: Read and write** so it can push data commits.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Optional configuration:
 
-## Deploy on Vercel
+| Name | Type | Purpose |
+| --- | --- | --- |
+| `X_BEARER_TOKEN` | repository **secret** | Official X API v2 token: profile lookups (avatar, bio, followers) for all curated handles and recent posts for active accounts (`X_TWEET_BUDGET`, default 150 accounts / night). |
+| `X_RSS_URL_TEMPLATE` | repository **variable** | Alternative: an RSS bridge you operate, e.g. `https://rsshub.example.com/twitter/user/{handle}`. |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Labels: NEW = first seen within 14 days (after the initial import on 2026-12-18); UPDATED = new information within 7 days.
+Both are computed in the browser, so they expire on time even when nothing is redeployed.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contributing exhibitor info
+
+Open an issue with the **Exhibitor info** form (linked from every exhibitor page) or edit `data/curated.json`:
+
+```json
+"028db5c64c": {
+  "name": "アーセナルモケイ",
+  "x": ["arsenalmokei"],
+  "website": "https://example.com/",
+  "desc": { "ja": "…", "en": "…" },
+  "wfInfo": { "ja": "WF2027冬の新作…", "en": "New at WF2027W…" }
+}
+```
+
+## Disclaimer
+
+Unofficial fan project, not affiliated with the Wonder Festival Executive Committee or Kaiyodo. Exhibitor images are
+linked from the official Wonder Festival website. Always check [the official site](https://wonfes.jp/specialsite/) for
+the latest information.

@@ -1,0 +1,62 @@
+name: Nightly scan
+
+on:
+  schedule:
+    # 03:00 JST every night
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-parse the official list even if the PDF did not change"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightly-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Scan official sources, exhibitor websites and X
+        env:
+          # Optional: official X API v2 bearer token (Settings → Secrets → Actions)
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          # Optional: your own RSS bridge, e.g. https://rsshub.example.com/twitter/user/{handle}
+          X_RSS_URL_TEMPLATE: ${{ vars.X_RSS_URL_TEMPLATE }}
+        run: npm run scan -- ${{ inputs.force && '--force' || '' }}
+
+      - name: OCR new official exhibitor images (X handles / URLs printed on them)
+        continue-on-error: true
+        env:
+          OCR_LIMIT: "800"
+        run: npm run ocr
+
+      - name: Validate the public dataset builds
+        run: npm run data
+
+      - name: Commit updated data
+        run: |
+          git config user.name "wf2027-navi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            exit 0
+          fi
+          git commit -m "data: nightly scan $(TZ=Asia/Tokyo date +%F)"
+          git push

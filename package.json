@@ -1,14 +1,22 @@
 {
-  "name": "140.wf2027_info_page",
+  "name": "wf2027-info-page",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "predev": "tsx scripts/build-data.ts",
     "build": "next build",
+    "prebuild": "tsx scripts/build-data.ts",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p scripts",
+    "scan": "tsx scripts/scan.ts",
+    "data": "tsx scripts/build-data.ts",
+    "ocr": "tsx scripts/ocr-images.ts",
+    "import-past": "tsx scripts/import-past.ts"
   },
   "dependencies": {
+    "lucide-react": "^1.94.0",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -20,7 +28,11 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "pdfjs-dist": "^6.5.438",
     "tailwindcss": "4.3.3",
+    "tesseract.js": "^7.0.0",
+    "tsx": "^4.23.16",
     "typescript": "^5"
-  }
+  },
+  "type": "module"
 }

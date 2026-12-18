@@ -1,0 +1,5793 @@
+{
+  "2359665380": {
+    "name": "クマクマアリス",
+    "xUnverified": [
+      "charasaito"
+    ],
+    "pastWorks": [
+      "ワンフェスでは4-13-13「クマクマアリス」のブースでは「怪獣チャンネル」CDのほかにキャストキットの「ゴジラ」ポーランドポスター版も販売します（というかこちらがメインです）…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2660968941": {
+    "name": "MOD MAGIC",
+    "confidence": "low"
+  },
+  "00b295217d": {
+    "name": "tonerico",
+    "x": [
+      "tonerico10"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2026[冬]の成人向けエリアのアイテムいろいろ",
+      "ギターヒーローから承認欲求モンスターまでさまざまなぼっちが展示されたワンフェス2023[夏]の「ぼっち・ざ・ろっく！」フィギュアまとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/09",
+        "url": "https://gigazine.net/news/20260209-over19-wf2026w/"
+      },
+      {
+        "label": "GIGAZINE 2023/07/30",
+        "url": "https://gigazine.net/news/20230730-bocchi-the-rock-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "0175bf6e65": {
+    "name": "あみあみホビーキャンプ",
+    "website": "https://www.amiami.jp/",
+    "desc": {
+      "ja": "あみあみのホビーブース。複数メーカーの新作フィギュア等を展示・販売（タイトーspiritaleも過去に展示）。",
+      "en": "AmiAmi hobby booth showing and selling figures from multiple makers."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000756.000041970.html"
+    ]
+  },
+  "021e77a02f": {
+    "name": "decimationmasters",
+    "x": [
+      "D_Mastersjp"
+    ],
+    "pastWorks": [
+      "「VTuberってこんなにたくさんいるの？」と思わず驚くほど企業勢から個人勢までさまざまなVTuberをワンフェス2024[夏]で見かけたよまとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-vtuber-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "028db5c64c": {
+    "name": "アーセナルモケイ",
+    "x": [
+      "eisisisii"
+    ],
+    "pastWorks": [
+      "「地雷系ゆりね」や「水着エキュートちゃん」など邪神ちゃんドロップキックのフィギュアたちを撮影してきた",
+      "『月ノ美兎 散歩』"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2680086/"
+      },
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-jashinchan-dropkick-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "04fd2ca78b": {
+    "name": "ユニオンクリエイティブ株式会社",
+    "desc": {
+      "ja": "アニメ・ゲームのスケールフィギュアを展開。",
+      "en": "Scale figures of anime/game characters."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://www.yodobashi.com/maker/0000002522/"
+    ]
+  },
+  "0593d275ad": {
+    "name": "ヤマタク",
+    "x": [
+      "takuji_diorama"
+    ],
+    "pastWorks": [
+      "エヴァンゲリオン放送30周年記念の「エヴァワンフェス」で造形作品の数々を見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-eva-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "05f4d193df": {
+    "name": "GS プロジェクト",
+    "x": [
+      "TEIJI747"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル 2023[夏]で見かけた多種多様なアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "06c32f593e": {
+    "name": "CCPJAPAN",
+    "x": [
+      "ccp_official_jp"
+    ],
+    "website": "https://ccp.jp/",
+    "desc": {
+      "ja": "ゴジラ・ガメラ・ウルトラ怪獣などの特撮怪獣フィギュア、ソフビ、ヘッドモデル。",
+      "en": "Kaiju figures, soft vinyl and head models for Godzilla, Gamera and Ultra monsters."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://www.oricon.co.jp/pressrelease/3051161/"
+    ]
+  },
+  "082db9980a": {
+    "name": "株式会社タイトー",
+    "x": [
+      "Spiritale_shop"
+    ],
+    "website": "https://www.taito.co.jp/",
+    "desc": {
+      "ja": "プライズ・スケールフィギュア（spiritale等）。",
+      "en": "Prize and scale figures, including the spiritale brand."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://koubo.jp/article/53521"
+    ]
+  },
+  "0891fbc7d8": {
+    "name": "株式会社 ROBOTIME JAPAN",
+    "desc": {
+      "ja": "ROBOTIMEの日本法人。DIYクラフトキット・ミニチュアハウス等。",
+      "en": "Japanese arm of ROBOTIME; DIY craft kits and miniature houses."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://robotime.com/"
+    ]
+  },
+  "09107b5530": {
+    "name": "惑星そらまめ",
+    "x": [
+      "nyoruniru"
+    ],
+    "pastWorks": [
+      "WF2016ｗ配布予定の三体、あきつ丸、枝垂ほたる、可動メフィラス星人です。卓番6-20-16 惑星そらまめ",
+      "7/30のワンフェス出し物告知② ナイチンゲール(fgo) 1/9スケール 未塗装未組み立て 13000円 瞳デカール付き 上着脱着可能で2パターンの髪型制作できます。 こちら…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "0b12aea2c1": {
+    "name": "まるちゅうまる",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/3093740/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "0dda517b99": {
+    "name": "USHIZOU",
+    "x": [
+      "ushizou001"
+    ],
+    "pastWorks": [
+      "妖艶な聖女トリーナや超強そうな純血騎士アンスバッハなど立体化されたELDEN RINGのキャラクターたちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-elden-ring-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "11595a8a62": {
+    "name": "うらまっく",
+    "x": [
+      "uramac"
+    ],
+    "pastWorks": [
+      "WFにリアル造形ウカムルバス 持っていきます。横幅30cmサイズです。",
+      "7/24ワンフェス情報です。 リアルデフォルメモンハンフィギュア 【イャンクック】（4.000円）と 【傷ついたイャンガルルガ】（5.000円）を再販します。 共に未塗装未組立…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "11d7f7c89a": {
+    "name": "リベリオン",
+    "x": [
+      "shu_rebellion"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2025[夏]の成人向けエリアのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/28",
+        "url": "https://gigazine.net/news/20250728-adult-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "120a5e5774": {
+    "name": "兎は亀",
+    "x": [
+      "usagihakame"
+    ],
+    "pastWorks": [
+      "2/9開催のワンフェス2020冬に出展いたします 兎は亀 5-32-18 オリジナル新作の『 B.K.G 』なんとか販売できそうです ノンスケール（1/8くらい） パーツ数 2…",
+      "自撮り娘（オリジナル）写真撮りました トレフェスで展示した時より若干ですが髪をいじったのと 姿見をつけました（本来はこれがやりたかった） これで完全完成です 来月のｗｆにてキッ…",
+      "の告知です。 兎は亀 7-49-10 『自撮り娘』（鏡付き）non￥"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "13d19419ee": {
+    "name": "Sevcraft",
+    "x": [
+      "sevcraft_gk"
+    ],
+    "pastWorks": [
+      "ウルトラマンシリーズ60周年記念で光の戦士や怪獣がワンフェス2026[冬]にこれでもかと集結した「ウルトラ怪獣ワンフェス」をのぞいてきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-ultra-kaijuu-wonfes-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "14316a70ce": {
+    "name": "メガスカルプチャ",
+    "pastWorks": [
+      "□WF新作②□ ・2/10 WF2019冬 ・メガスカルプチャ/卓番:5-08ｰ03 ・Talisman/Noble pride(ノーブル プライド)/￥5000(未塗装、未組…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "147faa3f8d": {
+    "name": "ジオラマブレイカー",
+    "x": [
+      "diorama_breaker"
+    ],
+    "pastWorks": [
+      "告知失礼致します 今回の では新商品に加え、05、08、09のダメージ仕様とロッキーマウンテンシリーズのオールドキャッスルカラーを取り揃えさせて頂きます 宜しくお願い致します"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "14cdbd7932": {
+    "name": "Ｄ３保管庫",
+    "x": [
+      "d3souko"
+    ],
+    "pastWorks": [
+      "ワンフェス2015夏 最後の新作は、ねんどろいど改造パーツ 鏡音リン Future styleになります！ 展示は、リンちゃん愛し隊2号～会場にて！"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2015/07/21",
+        "url": "https://gigazine.net/news/20150721-wf2015s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "14dd3746ef": {
+    "name": "セクシーアンドロイド",
+    "xUnverified": [
+      "alkaliko24"
+    ],
+    "pastWorks": [
+      "ワンフェス新作 アズールレーンからドイッチュラント です。 約1/6スケール 価格¥12,000- 「4-16-11 セクシーアンドロイド」にてガレージキットとして販売します。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "171007b313": {
+    "name": "株式会社 東京製版",
+    "website": "https://www.tokyo-seihan.co.jp/",
+    "desc": {
+      "ja": "ゴム印・浸透印メーカー。ウルトラマンシリーズのアクリルスタンディ印を発売。",
+      "en": "Rubber stamp maker; Ultraman series acrylic-stand self-inking stamps."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://www.tokyo-seihan.co.jp/",
+      "https://hobby.dengeki.com/news/3269840/"
+    ]
+  },
+  "171399fef5": {
+    "name": "株式会社ピーエムオフィスエー",
+    "confidence": "low"
+  },
+  "17840f4973": {
+    "name": "Storm Collectibles ( ストームコレクティブルズ )",
+    "desc": {
+      "ja": "香港拠点。ゲームキャラ等の1/12アクションフィギュアを製造。",
+      "en": "Hong Kong-based maker of officially licensed collectible action figures of game characters."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://www.bigbadtoystore.com/storm"
+    ]
+  },
+  "19cbf942bf": {
+    "name": "TCP´ｚ",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2899428/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "1ac16e3c11": {
+    "name": "Ｓ－ＭＩＳＴ",
+    "x": [
+      "smistTW"
+    ],
+    "pastWorks": [
+      "夜明け前より瑠璃色な10周年記念 1/6フィーナ姫(下着ver.)￥5000 または 1/4フィーナ姫(寝姿ver.)￥18000 お買い上げの方に伝説のキャベツキャストキット…",
+      "【告知】7／29 参加します！ 間借りにつき１点での参加となります。 《可動カラーレジン・メタルガール》いしみそ様（ @isimiso ）オリジナルです。 〔5-13-02，S…",
+      "ワンフェスで販売予定の鹿島改(水着ver.)価格10000円 艤装パーツを追加で製作しました"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      },
+      {
+        "label": "GIGAZINE 2015/07/23",
+        "url": "https://gigazine.net/news/20150723-wf2015s-matome2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "1b2a374038": {
+    "name": "モ デ リ ズ ム",
+    "x": [
+      "kobax27"
+    ],
+    "pastWorks": [
+      "千値練35メカトロウィーゴ用改造パーツ「すぽーつ」はワンフェスにて3000円で販売します。パーツ状態が良くありません。普段からプラモ改造する様な方で無いと製作厳しいと思います。…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "1b8dc41158": {
+    "name": "リベルトーム",
+    "pastWorks": [
+      "『ホロライブ』兎田ぺこら"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2899427/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "1c2a8c8059": {
+    "name": "多摩川青春スペース",
+    "x": [
+      "seishunsp"
+    ],
+    "pastWorks": [
+      "販売したり忘れたりのセーラー服オリジナルですが、少し手を加えました。改修版を28日のワンフェスで販売します。 オリジナル4....価格6,000円（要塗装・組立） 同好の士を待つ！",
+      "キュアパインも完成しました！"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "1cc2c26b36": {
+    "name": "アニプレックス / クレーネル",
+    "x": [
+      "Claynel_news",
+      "aniplex_info"
+    ],
+    "website": "https://claynel.jp/",
+    "youtube": "https://www.youtube.com/channel/UCTk-osbcbpqHzhWENbooM_w",
+    "desc": {
+      "ja": "アニプレックス100%子会社クレーネルによる1/7スケール等のフィギュア。アニプレックスと共同出展。",
+      "en": "Figures (1/7 scale and non-scale) by Claynel, a wholly owned Aniplex subsidiary, exhibiting jointly with Aniplex."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://claynel.jp/",
+      "https://www.aniplex.co.jp/",
+      "https://koubo.jp/press-release/prtimes/c92032_r30"
+    ]
+  },
+  "1de2baa396": {
+    "name": "株式会社フィーリングマン",
+    "desc": {
+      "ja": "展示・サイン会予定。",
+      "en": "Exhibit and autograph session."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。サイン会あり。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7). Signing session planned."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://hobby.dengeki.com/news/3269840/"
+    ]
+  },
+  "1f8103101d": {
+    "name": "CLUB M",
+    "x": [
+      "ORIGIN_CLUBM"
+    ],
+    "pastWorks": [
+      "日本人形の老舗が作った兎田ぺこら等身大フィギュアやお嬢様になりたい壱百満天原サロメなど大人気のVTuberをワンダーフェスティバル 2023[冬]で見てきましたわ～！まとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/02/12",
+        "url": "https://gigazine.net/news/20230212-vtuber-wf2023w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "1fbfd0efd6": {
+    "name": "Ｊ－ＦＡＣＴＯＲＹ",
+    "x": [
+      "FacFactory"
+    ],
+    "pastWorks": [
+      "ワンフェス2018「冬」J-FACTORY 卓番号5-07-02にて販売する「伝説巨神イデオン」1/2000 ソロシップに付属する２体のイデオンが完成しました。ソロシップに仕込…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "22a65d75dd": {
+    "name": "ダブルドラゴン",
+    "pastWorks": [
+      "遅ればせながら、ワンフェス告知です！ 新作 「風来のシレン GB2砂漠の魔城」 より 『目潰しお竜』￥8000 あとはオリジナル作品の Gキマイラ、アイアンゴーレム、バルロン閣…",
+      "『アーマード・コアVI』『ロックマンゼロ』関連立体物"
+    ],
+    "links": [
+      {
+        "label": "Game*Spark",
+        "url": "https://www.gamespark.jp/article/2026/02/23/163115.html"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "245835968f": {
+    "name": "きたむら工房",
+    "x": [
+      "kitamurakoubou"
+    ],
+    "pastWorks": [
+      "フクロモモンガも少しだけワンフェスにお持ちします(^・^) 持ち手部分に寄ってきたカエルさんマグも新作で作りました?? 飲もうとすると見つめてきます(^-^)"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2593a66089": {
+    "name": "クリーチャーハンズ",
+    "x": [
+      "creaturehands_s"
+    ],
+    "pastWorks": [
+      "「超リアルな復讐者ドール」「浮遊感のある隠者」「なぜか大人気のリブラ」などELDEN RING NIGHTREIGNの立体作品をワンフェスで撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-elden-ring-nightreign-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "26831b1af5": {
+    "name": "フロンティア・インダストリー",
+    "xUnverified": [
+      "moca_711"
+    ],
+    "pastWorks": [
+      "【お知らせ】WF2019s 新作 CCさくら クリアカード編 木之本桜&ケルベロス スターver. {完成見本展示・キット販売¥15,000予定｝ 今回はディーラー【6-20-…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "272b253e56": {
+    "name": "豚鍋の家",
+    "x": [
+      "ticbon"
+    ],
+    "pastWorks": [
+      "ワンフェス夏のお知らせです ゆるキャンより志摩リンちゃん 未塗装組み立て式レジンキット ￥7000 豚鍋の家 7-41-05です よろしくお願いしますヾ(*´∀`*)ノ",
+      "ワンフェス夏お知らせです ゆるキャン△より犬山あおいちゃんです コンロと鍋付き 豚鍋の家5-07-07 よろしくお願いします.‹‹\\(´ω` )/››",
+      "ワンフェス冬お知らせです 豚鍋の家 4-18-04 ゆるキャン△より 大垣千明（新作） 犬山あおい（再販） 各務原なでしこ（再販） 志摩リン（再販） すべて だいたい1/8スケ…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2768dd87d6": {
+    "name": "ネコにかぎ針",
+    "x": [
+      "CatFestival"
+    ],
+    "pastWorks": [
+      "「竜ポーズのマルシル＆ファリン」や「キメラになったファリン」など「ダンジョン飯」の立体作品たちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-dungeon-meshi-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "280eb4af6c": {
+    "name": "怪奇造形堂",
+    "x": [
+      "tsuchinoko10"
+    ],
+    "pastWorks": [
+      "新作のデビルマンが完成しました。 美樹ちゃんの頭を抱えているシーンを再現しました。 約1/5スケールで価格は10000円です。 宜しくお願い致します！",
+      "憎めない雰囲気を漂わせる「スナックバス江」の森田たちをワンダーフェスティバル 2024[冬]で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/02/12",
+        "url": "https://gigazine.net/news/20240212-basue-wf2024w/"
+      },
+      {
+        "label": "GIGAZINE 2015/07/23",
+        "url": "https://gigazine.net/news/20150723-wf2015s-matome2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2911134cfd": {
+    "name": "ACT-kNife",
+    "pastWorks": [
+      "『アリス・ギア・アイギス』『FGO』フィギュア"
+    ],
+    "links": [
+      {
+        "label": "Game*Spark",
+        "url": "https://www.gamespark.jp/article/2026/02/23/163115.html"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "29c23c234c": {
+    "name": "ぽん",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2680086/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2a781df8f0": {
+    "name": "塚腰運送購買部",
+    "x": [
+      "tsukagoshi_sei"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-summary-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2bef844ed7": {
+    "name": "ものびゃー博物館",
+    "x": [
+      "monobya"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-summary-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2d53852fd5": {
+    "name": "ArCray",
+    "x": [
+      "ririy4yun"
+    ],
+    "pastWorks": [
+      "【告知】3Dプリント出力品の未組み立て未塗装キット「1/6ハルル・アジバ」限定20個販売します。価格は15000円になります。 ぜひArCray卓[5-33-02]へお立ち寄り…",
+      "ワンフェスで販売する潜水服ペストマスクの紹介です。3Ｄプリント出力品の未塗装・未組立てのガレージキットです。パーツ数は47個、サイズは約20cmです。塗装はプロペインターの @…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2d7423ac61": {
+    "name": "MIDORO",
+    "x": [
+      "_MIDORO_"
+    ],
+    "pastWorks": [
+      "塗装見本ができました。龍が如くより 真島巡査。7/24（日）ワンダーフェスティバル2016夏にて未塗装未組立てガレージキットを頒布いたします。二次創作です。全高220ｍｍ ￥1…",
+      "龍が如く０より、西谷誉胸像の塗装見本ができました。 2/1９（日）WF2017冬にて未塗装未組立のガレージキットを頒布します。レジンキャスト製2パーツ全高850mm（※台座は付…",
+      "アーチャー殿の提出用写真、パーツの様子、など。斜め上アングルを出す形式"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2de0243c78": {
+    "name": "バンガロゥ",
+    "xUnverified": [
+      "sirokoma_bgl"
+    ],
+    "pastWorks": [
+      "WF2015夏より、卓番号8-05-02「バンガロゥ」で葛乃葉瑠璃ガレージキットを出します。 きしべ氏と新着チームの協力による製作です。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2015/07/21",
+        "url": "https://gigazine.net/news/20150721-wf2015s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2de4d17eec": {
+    "name": "須賀川市",
+    "website": "https://www.city.sukagawa.fukushima.jp/",
+    "youtube": "https://www.youtube.com/user/citysukagawa",
+    "desc": {
+      "ja": "円谷英二の故郷・福島県須賀川市。特撮関連PRと物販。",
+      "en": "Sukagawa, Fukushima, hometown of Eiji Tsuburaya; tokusatsu PR and sales."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.city.sukagawa.fukushima.jp/"
+    ]
+  },
+  "2e9d44537f": {
+    "name": "Megane Fox",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2899428/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2ec8025979": {
+    "name": "ロカクローム",
+    "x": [
+      "loca_chrome"
+    ],
+    "pastWorks": [
+      "WF2018夏のおしながき ロカクローム[6-25-04]でお待ちしてます。 <新作> \"ナイツ＆マジック\"より ・アールカンバー ・テレスターレ <再販> \"STAR DRI…",
+      "人気VTuberが武器を構えてインターネットの塔もそびえ立つワンフェス 2024[冬]で見かけたVTuber関連フィギュアまとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/02/11",
+        "url": "https://gigazine.net/news/20240211-vtuber-wf2024w/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2ef012ccd0": {
+    "name": "ODEYA",
+    "x": [
+      "ode555"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル 2019 ODEYA【4-20-09】 ◆再販「デビルマン」不動明 全高175㎜ 全7パーツ¥8.000 (キット) ◆オリジナル「ガガガ・レーサーNO…",
+      "ワンダーフェスティバル 2023[夏]で見かけた多種多様なアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2f0058fb1b": {
+    "name": "株式会社メディコス・エンタテインメント",
+    "x": [
+      "medicos_et_j",
+      "medicos_et_02"
+    ],
+    "website": "http://www.medicos-e.net/",
+    "desc": {
+      "ja": "超像可動「ジョジョの奇妙な冒険」等を展開。",
+      "en": "Makes Super Figure Action JoJo's Bizarre Adventure figures and others."
+    },
+    "wfInfo": {
+      "ja": "超像可動 ジョジョの奇妙な冒険のサードカラー版ジョナサン・ジョースター、ジョニィ・ジョースター、クリア&ゴールド版キラークイーンを展示。",
+      "en": "Super Figure Action JoJo: third-color Jonathan and Johnny Joestar, clear-and-gold Killer Queen."
+    },
+    "confidence": "high",
+    "sources": [
+      "http://www.medicos-e.net/",
+      "https://hobby.dengeki.com/news/3220295/"
+    ]
+  },
+  "2f5636e9a9": {
+    "name": "Buzzroom",
+    "confidence": "low"
+  },
+  "2f5ec46b53": {
+    "name": "純喫茶ギロチン",
+    "xUnverified": [
+      "magras30",
+      "kg_magras30"
+    ],
+    "pastWorks": [
+      "WF用に「1/12やかん」用意出来ましたストーブとご一緒にどうぞ！組み立てキット1個500円 卓番7-23-08 純喫茶ギロチン様にて委託販売です。よろしくお願いします",
+      "くまみね様から許諾を頂けたので7/28開催のwf2019 夏にて「これからしかられる猫」を販売致します。 卓番7-18-05 純喫茶ギロチン レジン製組み立てキットです 今回は…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "2fd2f827dd": {
+    "name": "ｓｅｎｅｃａ",
+    "xUnverified": [
+      "se_neca"
+    ],
+    "pastWorks": [
+      "WF2015s [アビエニア＋まにまに＋seneca 8-19-13] オリジナル磁器製フィギュア完成品販売します。よろしくお願いします！",
+      "完成見本出来ました。ぐらまに新作はオリジナルの動く廃墟・エレジング（未完成未塗装ガレージキット）です。WFのお品書きなど詳細は後ほど。アビエニア＋まにまに＋senecaは7ー1…",
+      "2/19幕張メッセ アビエニア+まにまに+seneca 7-11-12でカイバよりクロニコとオリジナル磁器立体を展示します。カイバ好きの方に見ていただけたら嬉しいですよろしくお願い"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "30b353ffe4": {
+    "name": "CCPJAPAN",
+    "x": [
+      "ccp_official_jp"
+    ],
+    "website": "https://ccp.jp/",
+    "desc": {
+      "ja": "特撮怪獣フィギュアの展示。",
+      "en": "Kaiju figure display."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://www.oricon.co.jp/pressrelease/3051161/"
+    ]
+  },
+  "312af60fc4": {
+    "name": "Q-ho",
+    "pastWorks": [
+      "『メダロット』メタビー等立体物"
+    ],
+    "links": [
+      {
+        "label": "Game*Spark",
+        "url": "https://www.gamespark.jp/article/2026/02/23/163115.html"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "3161e069ce": {
+    "name": "フリュー株式会社",
+    "x": [
+      "furyu_hm",
+      "FURYU_prize"
+    ],
+    "website": "https://www.furyu.jp/",
+    "instagram": "https://www.instagram.com/furyu_hm/",
+    "youtube": "https://www.youtube.com/channel/UCuHpw84UgZPmizm8LdDI-1Q",
+    "desc": {
+      "ja": "プライズ・スケールフィギュア（F:NEX等）を展開。",
+      "en": "Prize and scale figures (F:NEX etc.)."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://furyu-hm.com/"
+    ]
+  },
+  "32bc701a13": {
+    "name": "星河工房",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/3093740/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "33715b8416": {
+    "name": "アトリエ工場製作工房",
+    "x": [
+      "BFH08"
+    ],
+    "pastWorks": [
+      "「地雷系ゆりね」や「水着エキュートちゃん」など邪神ちゃんドロップキックのフィギュアたちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-jashinchan-dropkick-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "337b393f48": {
+    "name": "フラットベース",
+    "x": [
+      "flatbase_studio"
+    ],
+    "pastWorks": [
+      "今回の頒布品は小型ロボットに引き続き中型ロボットの登場となります！ 写真は途中のものですが、後日完成見本と商品詳細を発表したいと思います。 よろしくお願いします！"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2015/07/21",
+        "url": "https://gigazine.net/news/20150721-wf2015s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "33ae1c99ed": {
+    "name": "墓場の画廊",
+    "website": "https://hakabanogarou.jp/",
+    "desc": {
+      "ja": "中野の怪獣グッズ・ソフビ専門ギャラリー。",
+      "en": "Nakano gallery/shop for kaiju soft vinyl and goods."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://hakabanogarou.jp/"
+    ]
+  },
+  "33df20a488": {
+    "name": "三条獅子",
+    "x": [
+      "sanjyousisi"
+    ],
+    "pastWorks": [
+      "三条獅子ワンフェスお品書き 新作:ガルーダ 新作:十二支ん将（虎、蛇、馬、猿、鳥、犬） 再販:十二支ん将（鼠、兎） 再販:ニャルラトホテプ(原画:マゼラン様) 再販:阿修羅像(…",
+      "けものフレンズに便乗して爆売れしますよ〜に。",
+      "ワンフェス参加しまーす。派手なのとか可愛いのとかかっこいいのとか色々有りますので遊びに来てください。美少女ものとかは無いです。 画像のキットの値段ですが ガルーダ16000円 …"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/10",
+        "url": "https://gigazine.net/news/20170210-wf2017w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "34e208e8fe": {
+    "name": "Guiro",
+    "x": [
+      "ohkid23"
+    ],
+    "pastWorks": [
+      "「戦闘態勢のフリーレン」「ミミックにかまれるフリーレン」「脱出用ゴーレム」などをワンフェスの会場で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-sousou-frieren-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "353ad595ec": {
+    "name": "WONDERFUL HOBBY LIFE FOR YOU!! 41",
+    "xUnverified": [
+      "goodsmilejp",
+      "goodsmile_en",
+      "gsc_kahotan"
+    ],
+    "website": "https://www.goodsmile.com/ja",
+    "instagram": "https://instagram.com/goodsmile_en/",
+    "youtube": "https://www.youtube.com/c/GoodSmileCompanyEnglish",
+    "desc": {
+      "ja": "グッドスマイルカンパニーのブース。ねんどろいど・figma・スケールフィギュア等。",
+      "en": "Good Smile Company booth: Nendoroid, figma, scale figures."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://www.goodsmile.com/en/"
+    ]
+  },
+  "378b84bc60": {
+    "name": "CBDesk",
+    "x": [
+      "onionprince"
+    ],
+    "pastWorks": [
+      "「炎竜の正しいポーズ」を見せつけるライオス＆シスルを乗せたキメラファリンの立体作品をワンフェス会場で見てきた【ダンジョン飯】",
+      "「竜ポーズのマルシル＆ファリン」や「キメラになったファリン」など「ダンジョン飯」の立体作品たちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-dungeon-meshi-wf2025s/"
+      },
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-dungeon-meshi-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "3793da488e": {
+    "name": "Project MA",
+    "confidence": "low"
+  },
+  "39042a6c6f": {
+    "name": "キューズ Q",
+    "x": [
+      "quesq_info"
+    ],
+    "website": "https://quesq.net/",
+    "instagram": "https://www.instagram.com/quesq_official/",
+    "youtube": "https://www.youtube.com/@%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%BAQ%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB",
+    "desc": {
+      "ja": "ガレージキット制作・販売出身のフィギュアメーカー（有限会社quesQ）。",
+      "en": "Figure maker quesQ, rooted in garage-kit production and sales."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://quesq.net/"
+    ]
+  },
+  "390920ee06": {
+    "name": "ホルモンサ聖戦解放陣線",
+    "x": [
+      "Charlie76185045"
+    ],
+    "pastWorks": [
+      "妖艶な聖女トリーナや超強そうな純血騎士アンスバッハなど立体化されたELDEN RINGのキャラクターたちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-elden-ring-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "3a6b853c34": {
+    "name": "FUJIMAKI",
+    "xUnverified": [
+      "omochi_otoca"
+    ],
+    "pastWorks": [
+      "夏のワンフェスにオトカドールのエンビーちゃんを出品します！卓番は7-22-04でディーラー名はFUJIMAKIとなっています。みんな来てね！撮影は四日市のプラスぺースさんの撮影…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "3b9af0628e": {
+    "name": "Q-six",
+    "x": [
+      "Q_six_hobby"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2026[冬]の成人向けエリアのアイテムいろいろ",
+      "18歳以下入場禁止なワンダーフェスティバル 2025[冬]の成人向けエリアのアイテムいろいろ",
+      "18歳以下入場禁止なワンダーフェスティバル 2024[夏]の成人向けエリアのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/09",
+        "url": "https://gigazine.net/news/20260209-over19-wf2026w/"
+      },
+      {
+        "label": "GIGAZINE 2025/02/12",
+        "url": "https://gigazine.net/news/20250212-adult-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2024/07/30",
+        "url": "https://gigazine.net/news/20240730-adult-area-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "3ccf9b3c18": {
+    "name": "暖房ランド",
+    "x": [
+      "dambo_land"
+    ],
+    "pastWorks": [
+      "もはや子どものなりたい職業第4位に輝くVTuberたちをワンダーフェスティバル 2025[冬]の会場で見つけたよまとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-vtuber-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "3dc661c2e2": {
+    "name": "シャンティー",
+    "x": [
+      "brave_metal"
+    ],
+    "pastWorks": [
+      "コロンビーナやアイノなどナド・クライから加わった『原神』キャラクターたちをワンフェス2026[冬]で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-genshin-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "3defd70240": {
+    "name": "zp1",
+    "x": [
+      "ZP147087634"
+    ],
+    "pastWorks": [
+      "今回ワンフェスの初参加で出し物は アークシステムワークスさんのブレイブルーセントラルフィクションからEsになります。 15,000円で販売予定ですのでみなさんよろしくお願いします。"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/3093741/"
+      },
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "3e849fce48": {
+    "name": "部品取車庫",
+    "x": [
+      "he_04ring"
+    ],
+    "pastWorks": [
+      "ブラックバス人魚ちゃん完成〜 当日はカニ人もバイトに来るので見に来とくれ〜。人滅",
+      "「戦闘態勢のフリーレン」「ミミックにかまれるフリーレン」「脱出用ゴーレム」などをワンフェスの会場で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-sousou-frieren-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "3ec900804e": {
+    "name": "L.M.U-23",
+    "x": [
+      "hidarichan"
+    ],
+    "pastWorks": [
+      "■7/28ワンダーフェスティバル ■放課後リボル部(7-19-02) ■1/12 フルアクション ソルジャーレギオン ■価格∶15,000円 これまで立体化に恵まれなかった着ぐ…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "3f2195754a": {
+    "name": "モデルパッショナ",
+    "x": [
+      "t_kashi2"
+    ],
+    "pastWorks": [
+      "wf2018夏、アズールレーンより、平海モクセイラビットverの展示作品できましたー！！（彩色は遊姫）未組立ガレージキット、ホワイトレジン54パーツ、16000円になります。卓…",
+      "WF2020冬のモデルパッショナの新作、水着武蔵最終再臨これにて完成です！未組立ガレージキット（ホワイトレジン） 全長25センチ 27パーツ 価格16000円 準備数約50でご…",
+      "FGOより水着BB第二再臨ver完成しましたー！！ねむいぞーヾ(o´∀｀"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "3fc5676ef1": {
+    "name": "ミリメートルモデリング",
+    "x": [
+      "millime_kura"
+    ],
+    "pastWorks": [
+      "「キュアミラクル・ミニ」原型完成しました！ベース、ポニテ含まない全高で9ｃｍ位です。大きさ比較用にぷちきゃら! のハッピーさんと並べてみました。ポニテの玉はビーズを封入予定。価…",
+      "２月１０日開催のWF、ミリメートルモデリングの卓番は6-13-13になります。 前回発掘在庫だったミニセイバー、意外に好評だったので２０個再販します。 本命作品が不許諾の場合の…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "405dc2afea": {
+    "name": "A.N.S.Works FA",
+    "x": [
+      "ans_works_"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2026[冬]の成人向けエリアのアイテムいろいろ",
+      "18歳以下入場禁止なワンダーフェスティバル 2025[冬]の成人向けエリアのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/09",
+        "url": "https://gigazine.net/news/20260209-over19-wf2026w/"
+      },
+      {
+        "label": "GIGAZINE 2025/02/12",
+        "url": "https://gigazine.net/news/20250212-adult-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "41dc432e63": {
+    "name": "合同会社 WSPT ジャパン",
+    "confidence": "low"
+  },
+  "44e41edbbd": {
+    "name": "うるしふぃーるど",
+    "x": [
+      "urushi0707"
+    ],
+    "pastWorks": [
+      "妖艶な聖女トリーナや超強そうな純血騎士アンスバッハなど立体化されたELDEN RINGのキャラクターたちを撮影してきた",
+      "俺より強いやつに会いに行ったら世界を放浪する格闘家も夢見る猫娘も暗器使いの女剣士もワンフェス2024[夏]に集まっていました"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-elden-ring-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-fighting-game-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "463ad9a79a": {
+    "name": "アトリエ ITO",
+    "x": [
+      "ikesoko"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル 2023[夏]で見かけた多種多様なアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "473f493bec": {
+    "name": "ジュネス 202",
+    "x": [
+      "kimishin"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル 2023[夏]で見かけた多種多様なアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "477fece406": {
+    "name": "クレイマン",
+    "x": [
+      "claymanlabo"
+    ],
+    "pastWorks": [
+      "情報解禁。クレイマン×ＲＣベルグ 新企画 7/24ＷＦ当日ＲＣベルグ卓にて「螺旋可動フレームNo.PHB-01」先行販売します。成型色はダーググレー",
+      "可動盆栽ニュース 2/10幕張メッセ開催のWFにチョイプラ可動盆栽の製品サンプルをキャビコ(4-23-02)にて展示致します。添付は参考画像です。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/15",
+        "url": "https://gigazine.net/news/20160715-wf2016s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "4bfbb215cc": {
+    "name": "オジサンホンポ",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2680085/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "4c9246698e": {
+    "name": "ＪＡＪＡＮ",
+    "confidence": "low"
+  },
+  "4cb95febf3": {
+    "name": "ぺこぽこ",
+    "x": [
+      "10zibutton"
+    ],
+    "pastWorks": [
+      "今回ぺこぽこブースでのお品書きです。 新作）掃除機ロボ 8000円 やかん君 2500円 ケトルちゃん 2500円 炭アイロンロボ 3000円 タコヤキロボ 5000円 ストー…",
+      "やかん君とケトルちゃんが、ストーブロボと合体しました。 夢の共演です。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/07/28",
+        "url": "https://gigazine.net/news/20190728-gerat-geist-serie-wf2019s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "4f8edaf2e0": {
+    "name": "アリヌと sai の工作部屋",
+    "x": [
+      "___sai___"
+    ],
+    "pastWorks": [
+      "もはや子どものなりたい職業第4位に輝くVTuberたちをワンダーフェスティバル 2025[冬]の会場で見つけたよまとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-vtuber-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "502a87293b": {
+    "name": "アーカム工房",
+    "x": [
+      "nyan_nyan_mfmf"
+    ],
+    "pastWorks": [
+      "ワンフェス2019冬の新作 『FGOGO』よりエイプリルフールに手を振ってさよならしたロマニ・アーキマンです。 未塗装・未組立てガレージキット 販売価格3,000円 WF5-0…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "503fb955d8": {
+    "name": "Ａｒｓｅｎａｌ Ｄ．ｉ",
+    "x": [
+      "takatinp"
+    ],
+    "pastWorks": [
+      "妖艶な聖女トリーナや超強そうな純血騎士アンスバッハなど立体化されたELDEN RINGのキャラクターたちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-elden-ring-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "504da1b1cf": {
+    "name": "アイメイ",
+    "x": [
+      "hanteenau"
+    ],
+    "pastWorks": [
+      "コナミの人気音ゲー「popn’ music」筐体のミニチュアや本当にポップンをプレイできるミニコントローラーなどポップン愛に溢れた展示をワンフェス 2026[冬]会場で発見",
+      "めっちゃギリギリだけど、ポップンワイド液晶筐体フィギュア完成！ ボタン押せるようになりました。",
+      "ワンフェス2026冬に出展の、照光式ポプコンチャーム制作が全数終わりましたので、今回もCroＷＮさん( @bomb_drop )にお願いし、検品を行って全て問題ないことを確認し…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-popn-music-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "52342cd28e": {
+    "name": "カトウ工房",
+    "x": [
+      "katou_koubou"
+    ],
+    "pastWorks": [
+      "ワンフェス出展 カトウ工房 卓番号:5-23-04 「planevia」 頭骨・昆虫・海洋生物・古生物をモチーフにしたピューター製アクセサリーを販売します。 本体素材:ピュータ…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "530d27b107": {
+    "name": "Torinos",
+    "x": [
+      "tori20017"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル 2023[夏]で見かけた多種多様なアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "53623e3588": {
+    "name": "Foret",
+    "x": [
+      "Steampunk_Foret"
+    ],
+    "pastWorks": [
+      "「飛空艇乗りの腕時計?製造番号023?」 にお持ちします！ 風力感知器、温度計、方位磁針、ルーペ、水平器搭載",
+      "【Foret】卓番［8-24-15］ ☆物語のペンダントオブジェシリーズ（一点物５種） ＊床暖房機能付きネズミの家 ＊うさぎの運命の歯車?カチカチ山 ＊潜水艇乗組員のネズミ ＊…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "56c1a1fbd0": {
+    "name": "みかんかっぱ",
+    "x": [
+      "mikankappa"
+    ],
+    "pastWorks": [
+      "7/28のワンフェスで塗装治具を販売します！ 説明書出演はYAMAさん( @yama823 )ところのみかんかっぱちゃんです！ 塗装治具を使って沢山みかんかっぱを塗装しよう！！…",
+      "エヴァンゲリオン放送30周年記念の「エヴァワンフェス」で造形作品の数々を見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-eva-wf2025s/"
+      },
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "5756808b0a": {
+    "name": "印内サービスエリア",
+    "x": [
+      "innai_sa"
+    ],
+    "pastWorks": [
+      "今週末は2019冬のワンフェスですね！ 報告が遅くなりましたが印内サービスエリアも出ます！ 4-14-02となっております。グラブルのシャルのレジンキット、スズメ、フクロウグッ…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "578e02abea": {
+    "name": "farbe",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/3093740/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "58d77ca4c7": {
+    "name": "メカッパル",
+    "x": [
+      "mekappal"
+    ],
+    "pastWorks": [
+      "エヴァンゲリオン放送30周年記念の「エヴァワンフェス」で造形作品の数々を見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-eva-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "5909e4e521": {
+    "name": "もっちゃん",
+    "x": [
+      "WST_bf"
+    ],
+    "pastWorks": [
+      "もはや子どものなりたい職業第4位に輝くVTuberたちをワンダーフェスティバル 2025[冬]の会場で見つけたよまとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-vtuber-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "5957a217e0": {
+    "name": "Yawn rabbits",
+    "xUnverified": [
+      "momofusa800"
+    ],
+    "pastWorks": [
+      "【WF告知〕キャスター クー・フーリン水着ver.彩色見本完成。 なんか、その、とてもセクシーに仕上がってしまいました…！ 要組立塗装レジンキット￥12.000 卓番4-16-…",
+      "（お知らせ1）新作ロビンフッド水着ver.完成しました！ 2/9ワンダーフェスティバル2020冬、Yawn rabbits卓番8-23-3にてガレージキットを展示販売します。 …",
+      "【WF告知②】 水着アビゲイル・ウィリアムズ1/8 ￥9000 礼装の水着アビーです。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "5aa483674f": {
+    "name": "REFLECT",
+    "x": [
+      "mitsumasamune"
+    ],
+    "pastWorks": [
+      "遅れすぎましたがワンフェス告知です！宅番7ー15ー05 REFLECT 今回は再販二体に新規でマリを販売します！当日はなるべくお釣りのない用お願いしまづ????",
+      "「超リアルな復讐者ドール」「浮遊感のある隠者」「なぜか大人気のリブラ」などELDEN RING NIGHTREIGNの立体作品をワンフェスで撮影してきた",
+      "魔女ラニ・金仮面卿・星砕きのラダーンなどエルデンリングのキャラクターがワンダーフェスティバル 2023[冬]に勢ぞろい"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-elden-ring-nightreign-wf2026w/"
+      },
+      {
+        "label": "GIGAZINE 2023/02/12",
+        "url": "https://gigazine.net/news/20230212-elden-ring-wf2023w/"
+      },
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "5abb165d56": {
+    "name": "ＡＴＥＬＩＥＲ ＨＩＲＯ",
+    "x": [
+      "hiro16"
+    ],
+    "pastWorks": [
+      "展示見本が完成いたしましたのでご報告いたします。 ATELIER HIROの新作となりますグランブルーファンタジー より「コルワ」 です。 どうぞよろしくお願いいたします。",
+      "冬ワンフェスの新作となります ＦＧＯ 武蔵 です。 イベント当日までおつきあいのほど、よろしくお願いいたします。",
+      "＜WFお知らせ＞ ワンフェス初出となります ローズクイーン です。 詳しくは まで イベント当日までおつきあいのほど、どうぞよろしくお願いいたします。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "5b66ae5555": {
+    "name": "DNG",
+    "x": [
+      "modeodng"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2026[冬]の成人向けエリアのアイテムいろいろ",
+      "18歳以下入場禁止なワンダーフェスティバル 2024[冬]成人向けエリアのアイテムいろいろ",
+      "18歳以下入場禁止なワンダーフェスティバル 2023[夏]成人向けゾーンのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/09",
+        "url": "https://gigazine.net/news/20260209-over19-wf2026w/"
+      },
+      {
+        "label": "GIGAZINE 2024/02/13",
+        "url": "https://gigazine.net/news/20240213-adult-area-wf2024w/"
+      },
+      {
+        "label": "GIGAZINE 2023/07/31",
+        "url": "https://gigazine.net/news/20230731-adult-zone-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "5caaee386a": {
+    "name": "aurochs（オーロックス）",
+    "confidence": "low"
+  },
+  "5d53a66903": {
+    "name": "とだ勝之",
+    "x": [
+      "katsudoren"
+    ],
+    "pastWorks": [
+      "【出展情報】明日開催のワンダーフェスティバル（No.6-17-08・とだ勝之） 合金工具鋼SKD11、ステンレス鋼SUS630で作られたミニチュア工具11種類！ ハサミは切れ味…",
+      "ワンフェスの書類来た！ これが届くまで何か手続き忘れてないかドキドキする(^^;) 実測可能ミニチュアノギスや、SKD11、SUS316などでできたミニチュア工具販売します。 …",
+      "【ワンフェス7-14-14】ワンフェスでSKD11、SUS630などで作られたミニチュア"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/15",
+        "url": "https://gigazine.net/news/20160715-wf2016s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "5e997f4373": {
+    "name": "拡大図",
+    "x": [
+      "kakusyuuta2"
+    ],
+    "pastWorks": [
+      "あの「秘密法人デスメイカー」のキャラクターを立体化したフィギュアたちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-himitsuhoujin-deathmaker-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "5f0a25aa01": {
+    "name": "かいじゅう団地",
+    "x": [
+      "rokujo333"
+    ],
+    "pastWorks": [
+      "ウルトラマンシリーズ60周年記念で光の戦士や怪獣がワンフェス2026[冬]にこれでもかと集結した「ウルトラ怪獣ワンフェス」をのぞいてきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-ultra-kaijuu-wonfes-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "5f17260847": {
+    "name": "システムサービス株式会社",
+    "confidence": "low"
+  },
+  "5f30a857c6": {
+    "name": "芝元デザインラボラトリー",
+    "x": [
+      "vuK5exZ2Rff9ElW"
+    ],
+    "pastWorks": [
+      "人類キリン化計画発動、ワンフェス会場に「ダビデキリン」「キリンNゲージ」「弓を引くキリン」「キリンの球根」などキリンづくしなブースが現れる"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-giraffe-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "601f079692": {
+    "name": "株式会社九縁舎",
+    "confidence": "low"
+  },
+  "610c052f0a": {
+    "name": "ふぉるとねいしょん",
+    "x": [
+      "89fortunation"
+    ],
+    "pastWorks": [
+      "スカサハ彩色完了したので告知！ スカサハ水着ver. 8000円 ジェネ 8000円 以上2点を販売します どちらも台座は付属しませんがデカールが付属します",
+      "「式典の余興と参りましょうか」 夏ワンフェスの新作、比叡完成しました！ wf2018sにて13000円で販売します 瞳デカール付きです！ ワンフェスでは初デジタル原型となりまし…",
+      "「過ぎた栄光を再び手にするまで勇往邁進を止めてはならん！各員！奮励努力せよ！」 三笠完成です！ wf2019wにて15000円で販売"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "61458a03d7": {
+    "name": "ミロ",
+    "x": [
+      "vanillalove1013"
+    ],
+    "pastWorks": [
+      "日本人形の老舗が作った兎田ぺこら等身大フィギュアやお嬢様になりたい壱百満天原サロメなど大人気のVTuberをワンダーフェスティバル 2023[冬]で見てきましたわ～！まとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/02/12",
+        "url": "https://gigazine.net/news/20230212-vtuber-wf2023w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "6179bbc943": {
+    "name": "YOLOPARK",
+    "x": [
+      "yolopark"
+    ],
+    "website": "https://yolopark.com/",
+    "instagram": "https://www.instagram.com/yolopark.official",
+    "youtube": "https://www.youtube.com/yolopark",
+    "desc": {
+      "ja": "トランスフォーマー、ミニオンズ、エヴァ等の公式ライセンスモデルキット・玩具。",
+      "en": "Licensed model kits/toys for Transformers, Minions, Evangelion, etc."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://yolopark.com/"
+    ]
+  },
+  "618c792436": {
+    "name": "青銅ＣＩＲＣＵＳ",
+    "xUnverified": [
+      "bronzecircus",
+      "MOVE_delSol"
+    ],
+    "pastWorks": [
+      "1/7「U-556」 ・表情差分2種 ・瞳デカール＆ネオジム磁石＆ディティールアップ用金属チェーン付属 ＊コートはコンパチではなく接着です 5-10-06『青銅CIRCUS』に…",
+      "まだ製作途中ですが、青銅CIRCUS(8-28-2)ワンフェス新作「めぐみん」です。見どころは服の隙間との事。 サイズは１/９ほどで９０００円、改修再販無しで今回のみ販売です。…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "61b8209ce0": {
+    "name": "電脳大工",
+    "x": [
+      "denno_daiku"
+    ],
+    "pastWorks": [
+      "ワンフェス、4-14-5でお待ちしています。 ガチャもあるよ。",
+      "バステトとアヌビス 専用台座",
+      "九尾のソフビを( @Candie_Bolton )さんがカスタムペイントしてくれました！ワンフェス「5-36-5」ブースにて販売されます！クリア素体に素晴らしい塗装をしていただ…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/10",
+        "url": "https://gigazine.net/news/20190210-animal-characters-wf2019w/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "634296e03d": {
+    "name": "KADOKAWA 電撃ホビーウェブ",
+    "x": [
+      "hobby_magazine"
+    ],
+    "website": "https://hobby.dengeki.com/",
+    "youtube": "https://www.youtube.com/channel/UC2JfVSEarh0d4VI4X1BfxnQ",
+    "desc": {
+      "ja": "KADOKAWAのホビー情報サイト・誌。新作フィギュア・プラモ情報や関連グッズ。",
+      "en": "KADOKAWA hobby news site/magazine covering figures and model kits."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://hobby.dengeki.com/"
+    ]
+  },
+  "64b9ffb646": {
+    "name": "VISPO",
+    "x": [
+      "Vispo_katagiri"
+    ],
+    "pastWorks": [
+      "【Vispo&CREA MODE】① 卓番:6-24-10 【佐倉双葉 怪盗ver. 】¥15000 ワンフェスで新作販売いたします、どうぞよろしくお願いいたします(^^) サ…",
+      "WFに展示出来たら―と言う事で素体が ほぼ完成のオリキャラ「ソ－二オ」さん 身体のバランスは出来てる感じなので 後は衣装とか髪とかその他小物とかです オリキャラは今後はハッキリ…",
+      "Vispo & CREA MODE① 卓番:8-17-09 合同 【メリナ 2nd ver.】CREA M"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/10",
+        "url": "https://gigazine.net/news/20170210-wf2017w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "66210a5c91": {
+    "name": "KyotoFigure",
+    "x": [
+      "KyotoFigure2014"
+    ],
+    "pastWorks": [
+      "夏ワンフェスの新作「生しらす丼にカトラス」が完成致しました！価格はどんぶり付きで一人前10,000円です。過去の再販も持って行きますので宜しくお願い致します(^ ^)",
+      "ワンフェス2016冬に参加致します。 新作はガルパンより秋山優花里￥6,000-です。 過去の再販も少量持って行きますので宜しくお願い致します！",
+      "ガルパン劇場版より「カチューシャ大洗女子Ver.」完成しました。 パケ絵はわのすけさん( @lorefolk502 )に仕上げて頂きました！"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      },
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "66f4388181": {
+    "name": "海洋堂高知／南国堂",
+    "x": [
+      "sofubifun"
+    ],
+    "website": "https://www.kaiyodo.co.jp/",
+    "desc": {
+      "ja": "海洋堂高知と造形ユニット南国堂（ソフビレガシー）。ソフビや針金フィギュア等。",
+      "en": "Kaiyodo Kochi and the Nangokudo sculpting unit (Sofubi Legacy): soft vinyl and wire-armature figures."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://www.value-press.com/pressrelease/349030"
+    ]
+  },
+  "6869c447cf": {
+    "name": "満足村",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2492302/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "688fb1a88a": {
+    "name": "TOYVERSE",
+    "confidence": "low"
+  },
+  "689679db10": {
+    "name": "EYEDEA",
+    "x": [
+      "eyedea_idea"
+    ],
+    "pastWorks": [
+      "コロンビーナやアイノなどナド・クライから加わった『原神』キャラクターたちをワンフェス2026[冬]で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-genshin-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "69decd367b": {
+    "name": "Wondersmith",
+    "x": [
+      "WonderSmith777"
+    ],
+    "pastWorks": [
+      "「竜ポーズのマルシル＆ファリン」や「キメラになったファリン」など「ダンジョン飯」の立体作品たちを撮影してきた",
+      "「戦闘態勢のフリーレン」「ミミックにかまれるフリーレン」「脱出用ゴーレム」などをワンフェスの会場で見てきた"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2680087/"
+      },
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-sousou-frieren-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-dungeon-meshi-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "6a2d6ebd91": {
+    "name": "８３℃",
+    "x": [
+      "hatsuminn"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル 2023[夏]で見かけた多種多様なアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "6aa924e9d1": {
+    "name": "株式会社マイルストン",
+    "website": "https://www.mile-stone.jp/",
+    "desc": {
+      "ja": "グッドスマイルカンパニーグループ。52TOYS BEASTBOX等を扱う。",
+      "en": "Good Smile Company group firm distributing overseas brands such as 52TOYS BEASTBOX."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://www.mile-stone.jp/en"
+    ]
+  },
+  "6b4776be4e": {
+    "name": "VERTEX",
+    "confidence": "low"
+  },
+  "6b4e5c1662": {
+    "name": "じんべい",
+    "x": [
+      "zinbei415"
+    ],
+    "pastWorks": [
+      "「スト6」「餓狼伝説」「DOA6」など人気格ゲーに登場するキャラクターがワンダーフェスティバル2025[夏]に大集合"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/28",
+        "url": "https://gigazine.net/news/20250728-fighting-game-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "6bf4188178": {
+    "name": "Yu-dai",
+    "x": [
+      "YUDAI30"
+    ],
+    "pastWorks": [
+      "もはや子どものなりたい職業第4位に輝くVTuberたちをワンダーフェスティバル 2025[冬]の会場で見つけたよまとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-vtuber-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "6c4e9901b3": {
+    "name": "怪獣映画館",
+    "x": [
+      "kaijueigakan"
+    ],
+    "pastWorks": [
+      "ウルトラマンシリーズ60周年記念で光の戦士や怪獣がワンフェス2026[冬]にこれでもかと集結した「ウルトラ怪獣ワンフェス」をのぞいてきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-ultra-kaijuu-wonfes-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "6c70fd29e4": {
+    "name": "TcDoLL",
+    "x": [
+      "gkeeperjp"
+    ],
+    "pastWorks": [
+      "ワンフェス版権物60cmドール用 島風衣装です。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2015/07/21",
+        "url": "https://gigazine.net/news/20150721-wf2015s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "6e9c3393e2": {
+    "name": "CROSSOVER！",
+    "x": [
+      "ma_o_ji"
+    ],
+    "pastWorks": [
+      "纏流子＆神衣・鮮血、人衣一体ラブラブフィギュア完成したよー！2/19のWFにて卓番8-29-07「CROSSOVER！」で販売します！瞳デカール付きだよ！よろしく！",
+      "「ブッ壊してやるよ、何もかもなァ！！」 キルラキル「纏流子 神衣純潔ver.」 完成ー！ 7/30のWFにて6-33-03 「CROSSOVER！」で販売します！(\\15,00…",
+      "可動トガヒミコ完成しましたー！コスチュームは着脱可能です！2/10のワンフェスにて卓番8-17-12『CROSSOVER！』で販売しますー！ ※未"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/02/12",
+        "url": "https://gigazine.net/news/20230212-vtuber-wf2023w/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "6ebef6e5e5": {
+    "name": "月下麗人",
+    "x": [
+      "design_misaki"
+    ],
+    "pastWorks": [
+      "ワンフェス6-16-12 月下麗人です。 剣真魔流 ￥5000(左) 蛇真魔流 ￥5000(右) 無塗装ガレージキット ※作例:あどべく様 牙真魔流 弐形態 ￥5000 狂真魔…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "6f0c217a86": {
+    "name": "M.M modeling",
+    "xUnverified": [
+      "masamune_MHF"
+    ],
+    "pastWorks": [
+      "「全呪開放、加減は無しだ…絶望に挑むがいい。」 クーフーリンオルタ(魔獣形態)可動フィギュア完成しました‼️ 2/9幕張メッセ ワンフェスにて カラーレジンキットとして販売しま…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "71c3dcc1cf": {
+    "name": "シンバレード",
+    "xUnverified": [
+      "mishima_2292"
+    ],
+    "pastWorks": [
+      "wf2019sへ参加いたします???? 【シンバレード 5-34-06】 ???? 星宮いちご 6000円 ????[プリプリウサミン+]安部菜々 13000円 (未塗装、未組…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "723316b6a4": {
+    "name": "スーパーバイザー",
+    "x": [
+      "s_visor"
+    ],
+    "pastWorks": [
+      "Charlotte (シャーロット)友利奈緒のワンフェス2015夏用のフィギュア製作終わりました。 …",
+      "[検索用] ワンダーフェスティバル2015夏(7月26日)、 [卓番号 5-18-03 スーパーバイザー] 、艦これ 春雨改フィギュアとなります。宜しくお願いします。",
+      "ワンフェス2017夏に販売予定のFGO マシュ・ハロウィンver.キット(未塗装未組立)です。 （続きはfixiaで）"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "72ad54ccbe": {
+    "name": "ハリシッタラ",
+    "x": [
+      "noconocoGR"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2025[冬]の成人向けエリアのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/12",
+        "url": "https://gigazine.net/news/20250212-adult-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "73a1ea09d8": {
+    "name": "土管ハウジングセンター名古屋",
+    "x": [
+      "nakedkaiow"
+    ],
+    "pastWorks": [
+      "天龍改二 販売価格は１２０００円 剣や耳（？）等はデジタル造形です。 前髪のみ業者抜きのクリアレジン、そのほかはホワイトレジン製で手流しのため気泡が多々あり、申し訳ありませんが…",
+      "龍田改二 販売価格は１２０００円 円盤や薙刀等はデジタル造形です。 前髪のみ業者抜きのクリアレジン、そのほかは手流しのホワイトレジン製です。 卓番5-34-13 土管ハウジング…",
+      "コロンビーナやアイノなどナド・クライから加わった『原神』キャラクターたちをワンフェス2026[冬]"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-genshin-wf2026w/"
+      },
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-sousou-frieren-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "75154cec9b": {
+    "name": "コブラ会",
+    "x": [
+      "cobrakai_y2j"
+    ],
+    "pastWorks": [
+      "2月9日幕張メッセで開催されるワンダーフェスティバル２０２０冬 用の新作 今ゾン先生のツイッターの「ヘッダーの女の子」完成しました！ お品書き等はまた後程～",
+      "18歳以下入場禁止なワンダーフェスティバル 2025[夏]の成人向けエリアのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/28",
+        "url": "https://gigazine.net/news/20250728-adult-wf2025s/"
+      },
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "7532829c90": {
+    "name": "ウルトラマンメビウス：特撮アーカイブ",
+    "desc": {
+      "ja": "ウルトラマンメビウスの特撮アーカイブ展示。",
+      "en": "Tokusatsu archive exhibit for Ultraman Mebius."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://hobby.dengeki.com/news/3269840/"
+    ]
+  },
+  "768fa236e5": {
+    "name": "造魔殿",
+    "pastWorks": [
+      "『艦隊これくしょん -艦これ-』足柄改二や"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2680086/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "76fe3326d6": {
+    "name": "APEX-TOYS",
+    "x": [
+      "APEX_TOYS"
+    ],
+    "website": "https://www.apex-toys.com/",
+    "desc": {
+      "ja": "上海拠点のフィギュアブランド。「ペルソナ3 リロード」「ペルソナ5 ロイヤル」等のスケールフィギュアを展開。",
+      "en": "Shanghai-based figure brand; makes Persona 3 Reload / Persona 5 Royal scale figures."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://www.siliconera.com/apex-toys-will-make-persona-3-5-protagonist-figures/"
+    ]
+  },
+  "775215fe84": {
+    "name": "株式会社増田屋コーポレーション",
+    "desc": {
+      "ja": "増田屋齋藤貿易。復刻「ソフビ手踊り」シリーズ（アントラー／レッドキング等）。",
+      "en": "Reissues of 1966 \"Sofubi Teodori\" kaiju soft vinyl toys."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://www.gamespark.jp/release/prtimes/20260626/296701.html"
+    ]
+  },
+  "78a811e66e": {
+    "name": "株式会社プレックス",
+    "desc": {
+      "ja": "PLEX。ソフビ「ミニソフビクロニクル」や大怪獣シリーズ等。",
+      "en": "PLEX; soft vinyl lines like Mini Sofubi Chronicle and Daikaiju series."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://www.toy-people.com/jp/?tag=plex"
+    ]
+  },
+  "79ad59cecf": {
+    "name": "Y4K PRODUCTS",
+    "confidence": "low"
+  },
+  "7aff29b0f9": {
+    "name": "花らいおん",
+    "x": [
+      "craft_hana_lion"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル 2023[夏]で見かけた多種多様なアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "7c3f72051e": {
+    "name": "オメガ団",
+    "x": [
+      "kei_bonnoutei"
+    ],
+    "pastWorks": [
+      "ワンフェスの新作ですが「1/12オーク」です。 （Ｒ18画像有注意） いわゆるオーク姦が可能。 TINAMI R18画像はfgの方にあります。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2015/07/23",
+        "url": "https://gigazine.net/news/20150723-wf2015s-matome2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "7c56f42931": {
+    "name": "MADE IN NAGOYA",
+    "confidence": "low"
+  },
+  "7d4a652736": {
+    "name": "ULTRAZONE",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2680085/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "7d4c6e0752": {
+    "name": "Ｓｔｕｄｉｏ ＭＨ５",
+    "x": [
+      "StudioMH5"
+    ],
+    "pastWorks": [
+      "「戦闘態勢のフリーレン」「ミミックにかまれるフリーレン」「脱出用ゴーレム」などをワンフェスの会場で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-sousou-frieren-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "7dec21b3ce": {
+    "name": "グラビアンスキー",
+    "x": [
+      "gravureansuki"
+    ],
+    "pastWorks": [
+      "ワンフェスの告知です。卓番号4-05-13ディーラー名グラビアンスキーにて「甲鉄城のカバネリ」より菖蒲（あやめ）を出品します。よろしくお願いします。<(_ _)>＃WF2017W",
+      "ワンフェス2020冬の新作フィギュア、アルトリア・ペンドラゴン（オルタ）が完成しました。 卓番号は7－13－08 価格は10000円",
+      "「戦闘態勢のフリーレン」「ミミックにかまれるフリーレン」「脱出用ゴーレム」などをワンフェスの会場で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-sousou-frieren-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "7e3e54a5d2": {
+    "name": "GSI クレオス ホビー部",
+    "x": [
+      "creoshobby_info",
+      "creoshobbyek"
+    ],
+    "website": "https://www.mr-hobby.com/",
+    "youtube": "https://www.youtube.com/channel/UCoQJ1LDUU8EPUtJA1Lgn39Q",
+    "desc": {
+      "ja": "Mr.ホビーブランドの塗料・工具・プラモデル、EOS等。",
+      "en": "Mr.HOBBY paints, tools and model kits by GSI Creos."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.mr-hobby.com/"
+    ]
+  },
+  "7e616b4a9b": {
+    "name": "BLOKEES",
+    "website": "https://blokees.com/",
+    "desc": {
+      "ja": "変形・可動モデルキット（トランスフォーマー、エヴァ、ウルトラマン等）。",
+      "en": "Poseable model kits (Transformers, Evangelion, Ultraman, etc.)."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://blokees.com/"
+    ]
+  },
+  "7f4dccef7a": {
+    "name": "トイズキャビン",
+    "x": [
+      "TOYSCABIN"
+    ],
+    "pastWorks": [
+      "【11月新製品のご紹介】 「R-TYPE 1/180次元戦闘機コレクション 500円」 伝説のシューティングが、Cトイで降臨‼️ R-TYPE最新作の主役機＆パワーアップメカが…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-r-type-cupsule-toys-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "7fa4a83d97": {
+    "name": "スタジオ・ハーフ・アイ",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/3093671/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "80fdbfc37d": {
+    "name": "しろつめ工房",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2680087/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "82669e7a5a": {
+    "name": "SORIMATIKA",
+    "x": [
+      "yononaka_poison"
+    ],
+    "pastWorks": [
+      "「超リアルな復讐者ドール」「浮遊感のある隠者」「なぜか大人気のリブラ」などELDEN RING NIGHTREIGNの立体作品をワンフェスで撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-elden-ring-nightreign-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "82f9be98c0": {
+    "name": "アゾンインターナショナル",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2492300/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "8474bb21f6": {
+    "name": "ナイトウモデルズ",
+    "xUnverified": [
+      "ammonaitoh"
+    ],
+    "pastWorks": [
+      "ワンフェス2017Summer新作、TVアニメ「幼女戦記」より1/20ターニャ・デグレチャフの完成品見本出来ました！6-09-04「ナイトウモデルズ」にて3000円にてキット販…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "84816d5db9": {
+    "name": "Hermit Crab",
+    "xUnverified": [
+      "yadokari1"
+    ],
+    "pastWorks": [
+      "WF新作「FGO 静謐のハサン」になります。 今回もKONさん（ @figuephoto ）に撮影して頂きました！ 価格 12,000円 個数 50個 「8-26-02 Her…",
+      "WF2018w新作「FGO メルトリリス」になります。 1/8スケール（全高36cm） 価格 ￥30000- 複製 「RCベルグ様」 「5-08-01 Hermit Crab」…",
+      "WF2020w新作ドールズフロントラインより「ネゲヴ 幼き流離人」になります。 ￥20,000－"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "8492a51f98": {
+    "name": "CAMELOT",
+    "desc": {
+      "ja": "CAMELOT（成人向けフィギュア）。",
+      "en": "CAMELOT (adult figures)."
+    },
+    "confidence": "low"
+  },
+  "8511d7d0ef": {
+    "name": "Hermeow Shop",
+    "confidence": "low"
+  },
+  "85f4279236": {
+    "name": "カーブでコケタ",
+    "xUnverified": [
+      "tyoltuki4545"
+    ],
+    "pastWorks": [
+      "WF2016冬にメダロットで出展します 卓番７-０８-１０ カーブでコケタ ・アークビートル （販売） ・スイマーメイツ （販売） ・ギガファント （展示のみ） ・ウィンドクラ…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome2/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "869d1468b5": {
+    "name": "ART STORM ／ FEWTURE MODELS",
+    "confidence": "high",
+    "x": [
+      "fewturemodels"
+    ],
+    "website": "https://artstorm.co.jp/",
+    "desc": {
+      "ja": "株式会社アート・ストーム。FEWTURE MODELS、ACTION TOYS、EX合金、POSE+（ポーズプラス）などのフィギュアブランドを展開し、イベント「スーパーフェスティバル」も主催。",
+      "en": "Art Storm Co., Ltd. — runs figure brands such as FEWTURE MODELS, ACTION TOYS, EX Gokin and POSE+, and organizes the Super Festival event."
+    },
+    "sources": [
+      "https://wonfes.jp/specialsite/dealer_img_032/032-2043.jpg"
+    ]
+  },
+  "878a50356e": {
+    "name": "レジムス",
+    "confidence": "low"
+  },
+  "87e35951bc": {
+    "name": "TAMASHII NATIONS",
+    "x": [
+      "t_features",
+      "gundam_tamashii"
+    ],
+    "website": "https://tamashiiweb.com/",
+    "desc": {
+      "ja": "バンダイスピリッツの可動フィギュアブランド（S.H.Figuarts等）。",
+      "en": "Bandai Spirits collectible brand (S.H.Figuarts etc.)."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://tamashiiweb.com/"
+    ]
+  },
+  "891126cc88": {
+    "name": "デザインココ",
+    "x": [
+      "designcoco_t"
+    ],
+    "website": "https://coco-store.jp/",
+    "instagram": "https://www.instagram.com/design_coco__",
+    "desc": {
+      "ja": "原型制作会社。1/7スケールフィギュア等の自社ホビーをCOCOストアで展開。",
+      "en": "Prototype sculpting company selling its own 1/7 scale figures via COCO Store."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://coco-store.jp/"
+    ]
+  },
+  "89ed0dd657": {
+    "name": "株式会社リットーミュージック",
+    "x": [
+      "rittormusicnews"
+    ],
+    "website": "https://www.rittor-music.co.jp/",
+    "instagram": "https://www.instagram.com/rittormusic/",
+    "youtube": "https://www.youtube.com/user/RittorMusicVIDEO",
+    "desc": {
+      "ja": "音楽・趣味書出版社（立東舎）。書籍を販売。",
+      "en": "Publisher (imprint Rittosha); sells books."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://www.rittor-music.co.jp/"
+    ]
+  },
+  "8ad308cdcf": {
+    "name": "Cerberus Project TM",
+    "x": [
+      "bellday"
+    ],
+    "pastWorks": [
+      "「竜ポーズのマルシル＆ファリン」や「キメラになったファリン」など「ダンジョン飯」の立体作品たちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/3093741/"
+      },
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-dungeon-meshi-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "8b06676dba": {
+    "name": "はるきくりえーしょん",
+    "xUnverified": [
+      "haruki_creation"
+    ],
+    "pastWorks": [
+      "ドラゴン塗りました、ワンフェス【はるきくりえーしょん・卓番5-09-08】でキットとソフビ販売します ・レジンキット…￥5000 ・ソフビ…￥2500 ・ソフビキット…￥200…",
+      "2月19日(日) 開催のワンダーフェスティバル2017[冬]に参加します。 卓番号【5-28-10】ディーラー名『はるきくりえーしょん』です。 よろしくお願いします。",
+      "「ひぽぽ玉」が完成しました。 7/29開催のワンダーフェスティバル2018［夏］ 4-16-15「はるきくりえーしょん」様"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/10",
+        "url": "https://gigazine.net/news/20170210-wf2017w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "8b2b01a165": {
+    "name": "P.B.Builders",
+    "x": [
+      "p_b_builders"
+    ],
+    "pastWorks": [
+      "「R-TYPE」次元戦闘機の180分の1スケールモデルが500円のカプセルトイで登場＆ワンフェス2025[夏]のSTG自機まとめ、夏の幕張でやさしく迎えてくれるのは海鳥達だけな…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-r-type-cupsule-toys-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "8be7be05c2": {
+    "name": "星環重工",
+    "x": [
+      "PlanetRing_Inc"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-summary-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "8d46ee0af5": {
+    "name": "自作ライダー",
+    "x": [
+      "Tony_0210"
+    ],
+    "pastWorks": [
+      "Fate/Grand Orderよりライダー/アストルフォ完成しました で展示販売します 塗装は製作代行の遊姫さん( @ghostPrincess_ )にお願いしました とても…",
+      "よりセイバー/モードレッドです にて展示販売します 頭頂部約190mm レジンキット 9000円 塗装は製作代行の遊姫さんによるものです とてもかっこいいのでぜひ見に来てくださ…",
+      "2/9 幕張メッセで行われるワンフェス2020冬 に参加します からは羽黒改二を展示販売します"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "8d74face0a": {
+    "name": "Daedalus Factory",
+    "xUnverified": [
+      "rna_ney"
+    ],
+    "pastWorks": [
+      "[WF2016夏]「Daedalus Factory」の卓番号は8-13-07になりました。TIGER&BUNNYより新作1/6アクセサリー・ねんどろ髪パーツ、その他胸像中心に…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2016/07/15",
+        "url": "https://gigazine.net/news/20160715-wf2016s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "8e63088e4c": {
+    "name": "あそぶね",
+    "x": [
+      "asobune"
+    ],
+    "pastWorks": [
+      "ＷＦ2019夏新作その2 オリジナル瓶詰フィギュア【花と兎】 (女子と男子の二種類・全長65mm・塗装済完成品・一瓶2000円) 久々の瓶詰フィギュアです！配色もいろいろなので…",
+      "新作完成しました！ 刀剣乱舞【前田と秋田と平野】 未塗装未組立キット32パーツ/デカール付/7500円 WF2016夏【あそぶね】(7-21-12)にて展示販売します！ …"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "8f24c5a438": {
+    "name": "FTWR TOY",
+    "x": [
+      "FxTxWxR"
+    ],
+    "pastWorks": [
+      "ワンフェス2017冬 FTWRTOY ゾンビケシゴム新作「イケニエゾンビ」に付くオマケの48mm角シールです。今回はシルコレ仲間のハルさんにお願いして印刷して頂きました。昔なが…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/02/10",
+        "url": "https://gigazine.net/news/20170210-wf2017w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "90563bdc5a": {
+    "name": "げんれい工房",
+    "x": [
+      "Genrei_studio"
+    ],
+    "pastWorks": [
+      "【試作】ナルトかボルトか良く解らない物 一体どっちなんだってば●！ 次回ワンフェスで展示予定（非売品）"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "908b7dad75": {
+    "name": "がらん道",
+    "x": [
+      "garanway0817"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2024[夏]の成人向けエリアのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/30",
+        "url": "https://gigazine.net/news/20240730-adult-area-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "90a2a8a196": {
+    "name": "ダブアロ",
+    "x": [
+      "ll_aro"
+    ],
+    "pastWorks": [
+      "もはや子どものなりたい職業第4位に輝くVTuberたちをワンダーフェスティバル 2025[冬]の会場で見つけたよまとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-vtuber-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "91e1cb2c1a": {
+    "name": "ディナーチップス",
+    "xUnverified": [
+      "naoyoshi738"
+    ],
+    "pastWorks": [
+      "つくしあきひと様のオリジナルキャラ、ヒャッカちゃんをWF2017Sで販売します。 卓番：5-03-06 ディーラー：ディナーチップス",
+      "メイドインアビスの作者つくしあきひと様のオリジナルキャラ、「ヒャッカちゃん(ロンリーホーリーX)」をWF2018Wで販売します。 卓番：5-02-17 ディーラー名：ディナーチ…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "925ce1cd29": {
+    "name": "ストルック",
+    "x": [
+      "takurou19930322"
+    ],
+    "pastWorks": [
+      "《告知》 2月18日のワンフェス2018wにて、ガレージキット2点を販売致します！ ・ほしのゆめみ“冬の正座ver” 価格10000円 個数30セット ・霜月みぞれ(オリジナル…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "92aa988f9e": {
+    "name": "村瀬材木店",
+    "xUnverified": [
+      "Latimeriaa"
+    ],
+    "pastWorks": [
+      "【お知らせ】 7月28日幕張メッセにて開催のワンダーフェスティバル2019（夏）に参加します!! 村瀬材木店 卓番 4‐08‐08 ウオメカ新作のマグロとデメキンの塗装完成品・…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "9328c2bd67": {
+    "name": "蘇生工房３ON",
+    "x": [
+      "3on66511580"
+    ],
+    "pastWorks": [
+      "エヴァンゲリオン放送30周年記念の「エヴァワンフェス」で造形作品の数々を見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-eva-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "93766f411d": {
+    "name": "T's system.",
+    "x": [
+      "tm____"
+    ],
+    "pastWorks": [
+      "コロンビーナやアイノなどナド・クライから加わった『原神』キャラクターたちをワンフェス2026[冬]で見てきた"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/3093740/"
+      },
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2899428/"
+      },
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2492302/"
+      },
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-genshin-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "93ceb9a5a3": {
+    "name": "うみうし",
+    "x": [
+      "tw_poko"
+    ],
+    "pastWorks": [
+      "「うみうし堂」の今年のwf2019冬の出し物ですが、新作「のびのびさん」になります。立ちバージョンとお座りバージョンの2種類。「とうふくん」の方は白とうふストラップを持って行き…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "94f4e24b68": {
+    "name": "フジヤマサンカク",
+    "x": [
+      "To_Ga_Rashi_chk"
+    ],
+    "pastWorks": [
+      "WF2015Sで出展するU-511 ユ－ちゃん 展示品が無事完成しました！ 詳細は後ほど、今日の夜くらい",
+      "サンプル完成！WF2016Sにて展示、販売します。 業者抜き21パーツ。価格は￥12,000を予定中 上着を軍服風に。折角なので陸軍カラーで塗りました。 …"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2899428/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      },
+      {
+        "label": "GIGAZINE 2015/07/23",
+        "url": "https://gigazine.net/news/20150723-wf2015s-matome2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "9510ad7f97": {
+    "name": "猫地蔵",
+    "x": [
+      "nekojizo_yosshi",
+      "nekojizo_mori"
+    ],
+    "pastWorks": [
+      "【ワンフェス告知】 ウッドブック鴻池剛より『ぽんた』 塗装済完成品とレジンキットで出品します。 卓番:5-29-03 ディーラー:猫地蔵 どうぞ宜しくお願い致します。",
+      "【ワンフェス告知】 『正座キリン』 塗装済完成品とレジンキットで出品します。 卓番:5-29-03 ディーラー:猫地蔵 どうぞ宜しくお願い致します。",
+      "【ワンフェス告知】 オリジナル・妖怪シリーズ『鎌鼬』 塗装済完成品で出品します。 卓番:5-29-03 ディーラー:猫地蔵 どうぞ宜しくお願い致します。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/10",
+        "url": "https://gigazine.net/news/20170210-wf2017w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/15",
+        "url": "https://gigazine.net/news/20160715-wf2016s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "9542c1977d": {
+    "name": "Underdog Squad",
+    "x": [
+      "na_poli"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル 2023[夏]で見かけた多種多様なアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "96ea13f300": {
+    "name": "デモリションマン",
+    "pastWorks": [
+      "告知マンです 2/10 ワンダーフェスティバルで女を売るヤツします デモリションマン 卓番7-36-5です オリジナル 『Liz』¥8000 オリジナル 『Sway』¥1000…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "9785d309a6": {
+    "name": "ガンドール",
+    "xUnverified": [
+      "azusarei"
+    ],
+    "pastWorks": [
+      "メイドインアビス「んなぁ～」と着替え中？のナナチついに完成です！2月18日幕張メッセで行われるワンダーフェスティバルにて販売致します。ディーラー名：ガンドール、配置は4-15-…",
+      "新作！”メイドインアビス プルシュカ ”完成致しました！ワンダーフェスティバル2018夏 ガンドール 4-27-05にて販売致します。 首の傾きを変えるとまた違った表情になりま…",
+      "新作！”プリンセス・プリンシパル ちせ ”完成しました！ワンダーフェス"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "98713d8149": {
+    "name": "ｎａｍｏｊｉ",
+    "xUnverified": [
+      "haino503"
+    ],
+    "pastWorks": [
+      "明日のワンフェスで刀剣乱舞「ころもち 大倶利伽羅」のガレージキット(¥5,000-)を販売します！ 卓番7-12-05【namoji】 宜しくお願いします♪"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome2/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "99b83705d8": {
+    "name": "R.GLATT-CC",
+    "xUnverified": [
+      "rglattcc"
+    ],
+    "pastWorks": [
+      "宝石の国から、ダイヤモンド胸像完成しました！ 7/29のワンフェスは8-16-08 R.GLATT-CCとなります。 永遠の輝きを貴女に！ 詳細はホムペで⇒",
+      "R.GALTT-CCワンフェスの新作は、宝石の国よりボルツです！ やはりダイヤと来たらボルツですよね～ ブースは7-24-08 R.GLATT-CCとなります。 イベントの詳細…",
+      "ボルツの追加写真です！ 2/10のワンフェスのブースは7-24-08 R.GLATT-CCとなります。 詳細はこちら⇒"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2492302/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "9c275d2f85": {
+    "name": "崩鬼友祢",
+    "x": [
+      "ver367478800"
+    ],
+    "pastWorks": [
+      "「超リアルな復讐者ドール」「浮遊感のある隠者」「なぜか大人気のリブラ」などELDEN RING NIGHTREIGNの立体作品をワンフェスで撮影してきた",
+      "妖艶な聖女トリーナや超強そうな純血騎士アンスバッハなど立体化されたELDEN RINGのキャラクターたちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-elden-ring-nightreign-wf2026w/"
+      },
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-elden-ring-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "9d115e9660": {
+    "name": "スノー☆キャット",
+    "xUnverified": [
+      "oto_jun"
+    ],
+    "pastWorks": [
+      "［ＷＦ告知］卓6－27－05スノー☆キャットの新作は太子さん( @taishi__nw )のところの［かめちゃん］になります。よろしくお願いします！"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/3093741/"
+      },
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "9d763b2588": {
+    "name": "DOLK",
+    "x": [
+      "DOLKSTATION",
+      "dolk_usa"
+    ],
+    "website": "https://dolk.jp/",
+    "instagram": "https://www.instagram.com/dolkstation/",
+    "youtube": "https://www.youtube.com/channel/UCcTvQrf7kyTcfQitKe3fVBQ",
+    "desc": {
+      "ja": "ドール・ドール用品の専門店DOLK STATION。キャストドール等。",
+      "en": "Doll specialty shop DOLK STATION; cast dolls and accessories."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://dolk.jp/"
+    ]
+  },
+  "9e069ae16a": {
+    "name": "あきみかん",
+    "x": [
+      "kizakiaoi"
+    ],
+    "pastWorks": [
+      "あきみかん 4-25-11 2/9開催のWF2020冬頒布物告知 1/3 および より 【新作】佐天涙子 - 水着ver 【新作】御坂美琴 & 食蜂操祈 - 水着ver"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "9f5319fe0b": {
+    "name": "MADHANDS",
+    "x": [
+      "madhands_tweet"
+    ],
+    "pastWorks": [
+      "【 完成！ 】命がけで戦ってこそ意味がある！（開幕）ハドーケンッ！！！ ロックマンＸ４から爆炎の武道家・マグマード ドラグーン！ D-Artsエックス・ゼロと対峙させよ！〔6-…",
+      "【 完成！】可動カラーレジン『ＵＧＯＫＡＷＡ！』 ◇月光装備・発掘キリンＵ装備◇ カプコン様から許諾を頂き、ワンフェスにて販売を致します。 〔６－３３－０６・ＭＡＤＨＡＮＤＳ …",
+      "【解禁】『 ミュトス ver,BLACK +SPパーツ 』ZOFプロジェクトの柱はゼロの挑"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      },
+      {
+        "label": "GIGAZINE 2015/07/21",
+        "url": "https://gigazine.net/news/20150721-wf2015s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "9f88c008a1": {
+    "name": "Ｇ－Ｒｕｇ",
+    "x": [
+      "harigilly"
+    ],
+    "pastWorks": [
+      "妖艶な聖女トリーナや超強そうな純血騎士アンスバッハなど立体化されたELDEN RINGのキャラクターたちを撮影してきた",
+      "魔女ラニ・金仮面卿・星砕きのラダーンなどエルデンリングのキャラクターがワンダーフェスティバル 2023[冬]に勢ぞろい"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-elden-ring-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2023/02/12",
+        "url": "https://gigazine.net/news/20230212-elden-ring-wf2023w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "a23da70fbf": {
+    "name": "放課後リボル部",
+    "x": [
+      "hidarichan"
+    ],
+    "pastWorks": [
+      "■7/28ワンダーフェスティバル ■放課後リボル部(7-19-02) ■1/12 フルアクション ソルジャーレギオン ■価格∶15,000円 これまで立体化に恵まれなかった着ぐ…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "a2e418a3dc": {
+    "name": "かにさら亭",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2492302/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "a4c93dc119": {
+    "name": "ほわいとぼっくす",
+    "x": [
+      "jun_kibako"
+    ],
+    "pastWorks": [
+      "7/26開催のWF2015夏の新作「加賀 バニーガールVer.」完成しました！6-23-04「ほわいとぼっくす」にて販売予定です。 よろしくお願いします～。",
+      "「グランブルーファンタジー」よりジェシカ完成しました。5-29-01「ほわいとぼっくす」にて￥12,000で販売しますのでよろしくお願いします。",
+      "もはや子どものなりたい職業第4位に輝くVTuberたちをワンダーフェスティバル 2025[冬]の会場で見つけたよまとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-vtuber-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome2/"
+      },
+      {
+        "label": "GIGAZINE 2015/07/21",
+        "url": "https://gigazine.net/news/20150721-wf2015s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "a4c986a85e": {
+    "name": "干潟為四",
+    "x": [
+      "naruyotame4"
+    ],
+    "pastWorks": [
+      "エヴァンゲリオン放送30周年記念の「エヴァワンフェス」で造形作品の数々を見てきた",
+      "魔女ラニ・金仮面卿・星砕きのラダーンなどエルデンリングのキャラクターがワンダーフェスティバル 2023[冬]に勢ぞろい"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-eva-wf2025s/"
+      },
+      {
+        "label": "GIGAZINE 2023/02/12",
+        "url": "https://gigazine.net/news/20230212-elden-ring-wf2023w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "a5124b144e": {
+    "name": "たろー商会",
+    "x": [
+      "taro_syoukai"
+    ],
+    "pastWorks": [
+      "告知 ワンダーフェスティバル2018冬 もしもの時のお守りがわりに 『必勝サイコロ』 ※当日版権商品になります たろー商会 卓番8-17-01 %s%@!<%U%'%9%F%"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "a57ebea736": {
+    "name": "Arrtx",
+    "x": [
+      "ArrtxArt"
+    ],
+    "website": "https://www.arrtx.com/",
+    "instagram": "https://www.instagram.com/arrtxart/",
+    "youtube": "https://www.youtube.com/@arrtxglobal",
+    "desc": {
+      "ja": "アクリルペイントマーカーを中心としたアートサプライメーカー。",
+      "en": "Art supply brand known for acrylic paint markers."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.arrtx.com/"
+    ]
+  },
+  "a781e7d30f": {
+    "name": "Rinne",
+    "x": [
+      "atm_colors"
+    ],
+    "pastWorks": [
+      "エヴァンゲリオン放送30周年記念の「エヴァワンフェス」で造形作品の数々を見てきた",
+      "『カードキャプターさくら』木之本桜（ナース服Ver）"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2680086/"
+      },
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-eva-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "a97f12dd90": {
+    "name": "コスパ",
+    "x": [
+      "cospa_inc"
+    ],
+    "website": "https://www.cospa.com/cospa/",
+    "instagram": "https://www.instagram.com/cospa_inc/",
+    "youtube": "https://www.youtube.com/channel/UCIgZp1yJ1KbEtU7BspasUhA",
+    "desc": {
+      "ja": "アニメ・特撮系のアパレル・雑貨を展開するキャラクターグッズメーカー。",
+      "en": "Character apparel and goods maker (anime and tokusatsu licenses)."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.cospa.com/cospa/"
+    ]
+  },
+  "a9a18ad92c": {
+    "name": "グリズリーパンダ",
+    "x": [
+      "GRIZZRYPANDA"
+    ],
+    "pastWorks": [
+      "今月26日開催のワンフェスで刀剣乱舞、 三日月様のキット「真剣おじいちゃん」「内番おじいちゃん」販売します フィギュアの祭典、ワンフェスは見るだけでもすっごく楽しいよーぜひぜひ…",
+      "もうすぐ開催ワンフェスで[キュアソード]販売しますー 例のププププリキュア♪のEDにやられました ･ﾟ･(･ω`･人･´ω･) まこぴーかわいい！大好き！ まだまだ作りたい娘で…",
+      "私のキットは瞳デカール付きです。 難しい目を描けなくても大丈夫♪ 眉は凹モールドになっています。この溝に塗料"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/10",
+        "url": "https://gigazine.net/news/20170210-wf2017w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "aa0227b5a9": {
+    "name": "川魚料理",
+    "x": [
+      "kawazakana_a"
+    ],
+    "pastWorks": [
+      "「超リアルな復讐者ドール」「浮遊感のある隠者」「なぜか大人気のリブラ」などELDEN RING NIGHTREIGNの立体作品をワンフェスで撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-elden-ring-nightreign-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "aac9145dcc": {
+    "name": "女囚卍固め",
+    "x": [
+      "jyosyumanzi"
+    ],
+    "pastWorks": [
+      "2019.2.10開催ワンフェス2019w参加します。 「女囚卍固め」 卓番5-09-03 黒咲練導作品から 先生 13000円 おばさんR 14000円 愛場と長谷川 260…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "aaca0c0475": {
+    "name": "金平糖工房",
+    "x": [
+      "mark00ac"
+    ],
+    "pastWorks": [
+      "撮影していただいたのであらためて紹介です！ VOICEROID紲星あかりちゃんのフィギュア完成しました?(*´ω`*) ZBrushを使ったデジタル原型、出力後レジンに置換して…",
+      "しまりんも完成！お団子差し替え式！ こっちもあらためて撮影するのでまた見て！！",
+      "【新作】 SHIROBAKO 矢野エリカ (1/7サイズ) レジンキット ¥12,000 24日のWFにて金平糖工房(5-17-01)で販売します。 よろしくお願いします。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ab4154a7c4": {
+    "name": "ＭＡＳＴＥＲ ＫＥＹ",
+    "x": [
+      "hayato_M_key"
+    ],
+    "pastWorks": [
+      "コロンビーナやアイノなどナド・クライから加わった『原神』キャラクターたちをワンフェス2026[冬]で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-genshin-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ab5405af12": {
+    "name": "軽音堂",
+    "x": [
+      "keiondo"
+    ],
+    "pastWorks": [
+      "ワンフェス２０１６冬告知 大槍葦人さんのイラスト展 『9 NINE』カタログ表紙の女の子 （続きはfixiaで）",
+      "ワンフェス告知 新作：メガネさん「黒」３００ｍｍ ２００００円 再販：メガネさん「龍の髭」４００ｍｍ ２９０００円 あとCHOCOさんと竹山さんと今泉さんの色々持ってきてもらい…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ab8ad64774": {
+    "name": "鉄虎竜",
+    "x": [
+      "neiji8"
+    ],
+    "pastWorks": [
+      "オリジナルのデスサイズ完成しました、とりあえず1枚 後程細かくUPします",
+      "２月１０日ｗｆで販売のオリジナル ディアボーフィメールⅡの塗装見本です、色は気にせずオリジナルなので好き勝手塗ってください 販売ブースは５-１１‐１０鉄虎竜です大きさは１/８で…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "abb0eff8cb": {
+    "name": "ガイアノーツ",
+    "x": [
+      "gaianotes"
+    ],
+    "pastWorks": [
+      "ワンフェス夏で販売する新色の偏光カラー。画像だとわかりにくいですが、グリーンからパープルに変化するのが左「プリズムアレクサンドライト」。ブルーからレッドに変化するのが右の「プリ…",
+      "【ワンフェス情報】 プリズムシリーズ最新色「メタリックプリズム ムーンゴールドシルバー」誕生！ゴールドからシルバーへ変化するカラーです。手前が黒、奥が白下地の上から塗装。 ワン…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "abb1c0eee6": {
+    "name": "ｂｂｄｄ",
+    "x": [
+      "bbdd800w"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2023[夏]成人向けゾーンのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/07/31",
+        "url": "https://gigazine.net/news/20230731-adult-zone-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ac0b00f9ca": {
+    "name": "じゃんぼたにし",
+    "x": [
+      "messa_ka"
+    ],
+    "pastWorks": [
+      "ワンフェス新製品：もろ武将隊（仮）。 もろくん、もろ馬、もろ兜各１に選択式の前立（弦月・蛙）が付属。未組立レジンキャスト製。 もろくん・蛙デザイン及びもろ馬コンセプトデザインは…",
+      "【キュルルちゃん_版権新作】卓番：5-01-02 ちびサーバル・カラカル付き かばんちゃんは別売ですが…一緒に並べたらいい雰囲気です 帽子は着脱可能です じゃんぼたにしのワンフ…",
+      "新作(2/2)_ﾜﾝﾌｪｽ2019冬 かばんちゃん（けものフレンズ）できました～！ 帽子は着脱でき"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2015/07/21",
+        "url": "https://gigazine.net/news/20150721-wf2015s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ada773c7c7": {
+    "name": "黒龍工房",
+    "confidence": "low"
+  },
+  "adab6ed6d1": {
+    "name": "マジカルジョイント",
+    "confidence": "low"
+  },
+  "aedbbf87a3": {
+    "name": "植物少女園",
+    "x": [
+      "shokuen"
+    ],
+    "pastWorks": [
+      "7/26のワンフェスにて、「魍魎の匣」 匣入り加菜子のレジンキットを再販します。詳細はこちらをご覧下さい→",
+      "7/26のワンフェスにて、「解放少女sin」大空翔子のカラーレジンキットを再販します。詳細はこちらをご覧下さい→",
+      "2/19（日）開催、ワンダーフェスティバル2017冬の出し物です。植物少女園 [卓番：5-03-11] その他、企業ブースでの展示情報など、詳細はこちらにて→"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "af0f5fbec4": {
+    "name": "CROCK OF GOLD",
+    "x": [
+      "watanabe_sawada"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2025[冬]の成人向けエリアのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/12",
+        "url": "https://gigazine.net/news/20250212-adult-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "afe003f117": {
+    "name": "PURE",
+    "x": [
+      "PURE_0731"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2025[冬]の成人向けエリアのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/12",
+        "url": "https://gigazine.net/news/20250212-adult-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "aff8b96f01": {
+    "name": "斎藤塗料株式会社",
+    "desc": {
+      "ja": "斎藤塗料株式会社。塗料メーカー。",
+      "en": "Saito Toryo, paint maker."
+    },
+    "confidence": "low"
+  },
+  "b0a94b3de0": {
+    "name": "Piece",
+    "x": [
+      "piece_dealer"
+    ],
+    "pastWorks": [
+      "7作目「ヤマネ」 最初は普通に椅子で寝てる子だったのですが それじゃつまらんと原作のティーポットに押し込まれるくだりから イメージを膨らませてデザインしました。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2015/07/21",
+        "url": "https://gigazine.net/news/20150721-wf2015s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "b12660b3c0": {
+    "name": "鶴の館",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2899427/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "b6801b2744": {
+    "name": "株式会社グランゼーラ",
+    "website": "http://www.granzella.co.jp/",
+    "desc": {
+      "ja": "株式会社グランゼーラ。ゲーム・フィギュア関連事業。",
+      "en": "Granzella Inc., game and figure related business."
+    },
+    "confidence": "low"
+  },
+  "b8a4276530": {
+    "name": "o k a y u",
+    "x": [
+      "okamori_morizo"
+    ],
+    "pastWorks": [
+      "それは食うか食われるか、冒険者から料理までがワンフェス2024 [夏]で立体化した「ダンジョン飯」まとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-dungeon-meshi-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "b8b6e89cc8": {
+    "name": "ふらっと☆ぶらっと",
+    "x": [
+      "flat_brat"
+    ],
+    "pastWorks": [
+      "ギンコと愉快な仲間たち完成！ヽ(´▽｀)/",
+      "塗装でミス連発でしたが、なんとか完成しました。『からかい上手の高木さん～雨宿り～』。WFにて￥3,000-で販売します。よろぴく！",
+      "「竜ポーズのマルシル＆ファリン」や「キメラになったファリン」など「ダンジョン飯」の立体作品たちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-dungeon-meshi-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      },
+      {
+        "label": "GIGAZINE 2015/07/23",
+        "url": "https://gigazine.net/news/20150723-wf2015s-matome2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "b900da6227": {
+    "name": "muscuto",
+    "x": [
+      "muscuto"
+    ],
+    "pastWorks": [
+      "1/6 リサ & インフィニットコランダム ^~^! (pso2)",
+      "机の上で簡単に撮影してみました。正式の写真は後日更新します。wf2015sで販売予定の製品であり、resin castキットで14000円で販売されます。25個限",
+      "1/72 A.I.Sフルアクション、カラーレジンキット。 WF2017W 12000円発売予定。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      },
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ba92882c99": {
+    "name": "amps/fast",
+    "x": [
+      "amps_info"
+    ],
+    "pastWorks": [
+      "コロンビーナやアイノなどナド・クライから加わった『原神』キャラクターたちをワンフェス2026[冬]で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-genshin-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "bb22f6f6d1": {
+    "name": "へらさぎ湿地",
+    "x": [
+      "herasagi_shitti"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル2019夏 お品書き ●新作 メンシスの悪夢の狂犬 ¥3,000- ●再販 エーブリエタースの先触れ ¥6,000- 子供キノコ ¥12,000-"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "bb31c38ea5": {
+    "name": "ウルトラ研究室",
+    "x": [
+      "Ultra_East_"
+    ],
+    "pastWorks": [
+      "ウルトラマンシリーズ60周年記念で光の戦士や怪獣がワンフェス2026[冬]にこれでもかと集結した「ウルトラ怪獣ワンフェス」をのぞいてきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-ultra-kaijuu-wonfes-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "bb66c06c38": {
+    "name": "ゼットソークロノコ",
+    "confidence": "low"
+  },
+  "bcf103b015": {
+    "name": "シアノアクリレート",
+    "x": [
+      "akari_ai12"
+    ],
+    "pastWorks": [
+      "コロンビーナやアイノなどナド・クライから加わった『原神』キャラクターたちをワンフェス2026[冬]で見てきた",
+      "『ウマ娘』アーモンドアイなど",
+      "『ウマ娘』アーモンドアイ"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2899427/"
+      },
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-genshin-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "be0383b16f": {
+    "name": "株式会社 ADK エモーションズ",
+    "desc": {
+      "ja": "広告会社ADKのキャラクター・ライセンス関連会社。",
+      "en": "Character licensing affiliate of ADK."
+    },
+    "confidence": "low"
+  },
+  "bee3248e98": {
+    "name": "肉男爵倶楽部",
+    "xUnverified": [
+      "crest774"
+    ],
+    "pastWorks": [
+      "2017.02.19 [Wonder Festival 2017 winter] 7-10-02 [肉男爵倶楽部] 1/8 scale 「ELLE REBOOT」"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "bf823b88e2": {
+    "name": "アーニトル",
+    "xUnverified": [
+      "ahnitol",
+      "unamuu2014"
+    ],
+    "pastWorks": [
+      "貝猫商事、再度の宣伝でお騒がせ致します。 来る７月３０日に幕張メッセにて開催されますワンダーフェスティバルに 貝猫商事は「ＴＡＮＤＥＭ ＴＷＩＮ」名義で参加致します。 今回はつ…",
+      "アーニトル5-19-04 カニようじ置き１０００円 猫ようじ置き５００円 バイク猫５００円 持ちあげ猫５００円 楊枝拾い猫１０００円 コブラ６０００円 。便利グッズ「プルタブフ…",
+      "2/10幕張メッセ ワンダーフェスティバル 「アーニトル」卓番５－０"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c01a3f0e67": {
+    "name": "すぺあている",
+    "x": [
+      "setuki_sp"
+    ],
+    "pastWorks": [
+      "WF２０１５Sに参加します。 卓番 4-13-01 写真に紫がでないので青っぽいですが 新作はネクストパープルになります。 今回もZBRUSHでつくってみました。",
+      "WF２０１７Wに参加します。 卓番 4-11-01 新作はネクストブラックになります。 よろしくお願いします。",
+      "【WF出展情報】 卓番7-20-05 すぺあているで出展します 新作 金潟 すぐみ(25000円） 再販 州天頃 椎奈(25000円） 再販 相河 愛花(16000円） 再販 …"
+    ],
+    "links": [
+      {
+        "label": "Game*Spark",
+        "url": "https://www.gamespark.jp/article/2026/02/23/163115.html"
+      },
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      },
+      {
+        "label": "GIGAZINE 2015/07/23",
+        "url": "https://gigazine.net/news/20150723-wf2015s-matome2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c0456e8eda": {
+    "name": "ムテキボイラー",
+    "x": [
+      "yoitomakase"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-summary-wf2024s/"
+      },
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c06e3485c9": {
+    "name": "HEADLONG",
+    "xUnverified": [
+      "AkaoHeadlong"
+    ],
+    "pastWorks": [
+      "ワンフェスの新作です。 「鬼スカル」マグネット、全高60ｍｍほどです。 左が原型、成型品は右のアイボリーになります。 HEADLONG 卓番号【5-20-11】"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c0e83ad4ef": {
+    "name": "シェリフ堂",
+    "xUnverified": [
+      "syerihu"
+    ],
+    "pastWorks": [
+      "ＷＦで頒布する瑞鳳が完成しました！ 5-15-01 シェリフ堂です",
+      "えっちゃんこと謎のヒロインＸオルタ完成しました。 夏ＷＦ5-21-13「シェリフ堂」にてキットを10000円で頒布します、ネクロカリバーの刀身はクリア成形にしようと思ったけど無…",
+      "ビリビリのっどっかんかーん！! 水着フランちゃん完成しました、週末のワンフェス5-06-08シェリフ堂にて組立キットを11000円で頒布します、やりたい事全部詰め込みましたのて…"
+    ],
+    "links": [
+      {
+        "label": "Game*Spark",
+        "url": "https://www.gamespark.jp/article/2026/02/23/163115.html"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c3137517bd": {
+    "name": "Ｍ。（エムマル）",
+    "xUnverified": [
+      "egu_maru"
+    ],
+    "pastWorks": [
+      "WF2020W、M。(エムマル)8-14-02 グレイ、キングプロテア「Fate/Grand Order」完成。CHANxCO氏のイラストを元にしています。当日はよろしくお願い…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c3261508d4": {
+    "name": "X-PLUS",
+    "desc": {
+      "ja": "「大怪獣シリーズ」「ギガンティックシリーズ」などの完成品スタチュー・ソフビを販売。",
+      "en": "Sells finished statues and soft vinyl such as the Daikaiju and Gigantic series (many made by PLEX)."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://www.atpress.ne.jp/news/131934"
+    ]
+  },
+  "c3a982e3df": {
+    "name": "momo+",
+    "x": [
+      "Momo_Studio1"
+    ],
+    "pastWorks": [
+      "コロンビーナやアイノなどナド・クライから加わった『原神』キャラクターたちをワンフェス2026[冬]で見てきた",
+      "「竜ポーズのマルシル＆ファリン」や「キメラになったファリン」など「ダンジョン飯」の立体作品たちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-genshin-wf2026w/"
+      },
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-dungeon-meshi-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c50efe4305": {
+    "name": "コスパ",
+    "x": [
+      "cospa_inc"
+    ],
+    "website": "https://www.cospa.com/cospa/",
+    "instagram": "https://www.instagram.com/cospa_inc/",
+    "desc": {
+      "ja": "ウルトラ関連アパレル・雑貨を販売。",
+      "en": "Sells Ultra-related apparel and goods."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.cospa.com/cospa/",
+      "https://www.inside-games.jp/article/2026/12/16/192801.html"
+    ]
+  },
+  "c52238282c": {
+    "name": "あらあらこまった堂",
+    "xUnverified": [
+      "fzr_araken"
+    ],
+    "pastWorks": [
+      "ワンフェス情報：3Dプリントで出力したフル可動ラジコン1/16スケール「九七式中戦車チハ」を展示することになりました～！「あらあらこまった堂」5-16-13にて！",
+      "ワンフェス2016夏、卓番確定「あらあらこまった堂」7-23-12。 オイラはガルパン1/35新作色々！詳細はあともう少し！(;'∀')",
+      "【カニオミニチュアズ・ワンフェスのお知らせ】 一般販売でも絶賛発売中 山下しゅんや先生デザインのオリジナル1/20レジンキット 『1/20 ビキニアーマーよし子』 こちらもワン…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/15",
+        "url": "https://gigazine.net/news/20160715-wf2016s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2015/07/23",
+        "url": "https://gigazine.net/news/20150723-wf2015s-matome2/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c6c413a4b7": {
+    "name": "フィギュア王",
+    "desc": {
+      "ja": "フィギュア専門誌。展示・販売。",
+      "en": "Figure magazine; exhibit and sales."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://hobby.dengeki.com/news/3269840/"
+    ]
+  },
+  "c767927b56": {
+    "name": "Glasses Sheep",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2492302/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c7c7ccea6a": {
+    "name": "かたち屋さん",
+    "x": [
+      "katachiya_san"
+    ],
+    "pastWorks": [
+      "ざっとですがサフ吹き終わりました。 かたち屋さん ワンダーフェスティバル2018s TARO新作 『太鼓坊』 ￥8000 パーツ数は15パーツです。 よろしくお願いします。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c839bf150e": {
+    "name": "あみあみホビーキャンプ SP",
+    "website": "https://www.amiami.jp/",
+    "desc": {
+      "ja": "あみあみホビーキャンプの特別ブース（成人向け含む）。",
+      "en": "Special AmiAmi Hobby Camp booth (includes adult items)."
+    },
+    "confidence": "low"
+  },
+  "c857321b5f": {
+    "name": "イワシ金属化",
+    "x": [
+      "nagiasa61"
+    ],
+    "pastWorks": [
+      "「新作」伊勢エビ（大） 大型だけに高額＆受注製作になっちゃいます。スイマセン・・・ でも触るのはタダなので遊びに来て下さーい！ ￥45,000（値引きｱﾘ）",
+      "カニ戦車シリーズ ワンフェスに、看板用Ｍ1ガニを連れて行くか検討中。",
+      "寒いぞー！朝一からイワシスプーン作ってます。 朝市？！"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/10",
+        "url": "https://gigazine.net/news/20170210-wf2017w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c8af548b41": {
+    "name": "D-Works",
+    "x": [
+      "dworks20143738"
+    ],
+    "pastWorks": [
+      "俺より強いやつに会いに行ったら世界を放浪する格闘家も夢見る猫娘も暗器使いの女剣士もワンフェス2024[夏]に集まっていました"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-fighting-game-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c8dfe7bc7b": {
+    "name": "CRAFT JOWS",
+    "x": [
+      "CraftJows0404"
+    ],
+    "pastWorks": [
+      "寿司なのか恐竜なのか「寿司ノサウルス」がワンフェス会場に襲来"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-sushi-dinosaur-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "c9a50399b4": {
+    "name": "CtrlZ",
+    "x": [
+      "tumoridx"
+    ],
+    "pastWorks": [
+      "2/19ワンフェスの新作はFGOから酒呑童子です。 未塗装、未組立てのキット販売をします。 複製はRCベルグ様。価格は13,000円になります。 卓番4-13-11 「CtrlZ」",
+      "【告知】ワンフェス2020冬 Fate/Grand Orderから 英霊祭装ジャンヌ・オルタ完成しました。 WF2020wにて未塗装、未組立のキット販売予定です。 1/8スケー…",
+      "妖艶な聖女トリーナや超強そうな純血騎士アンスバッハなど立体化されたELDEN RINGのキャラクターたちを撮"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-elden-ring-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "cb15ce2280": {
+    "name": "GS 重工",
+    "x": [
+      "B5rEf"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2024[夏]の成人向けエリアのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/30",
+        "url": "https://gigazine.net/news/20240730-adult-area-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "cd025e52d5": {
+    "name": "セラタイ堂",
+    "x": [
+      "maxmcu"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル 2023[夏]で見かけた多種多様なアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2492302/"
+      },
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "cd31b20e88": {
+    "name": "オーウェンの隣席",
+    "x": [
+      "itsukiyue"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2023[夏]成人向けゾーンのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/07/31",
+        "url": "https://gigazine.net/news/20230731-adult-zone-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "cd9adba276": {
+    "name": "ねこみんと。",
+    "x": [
+      "nek0m1nt"
+    ],
+    "pastWorks": [
+      "アルトリア ペンドラゴンのアップの写真です。",
+      "セイバーのアップの写真です。",
+      "WFのねこみんと(場所4-08-05)の新作のみんとちゃんです。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ce64d8bf1d": {
+    "name": "黒船わーくす",
+    "x": [
+      "kurokurohune"
+    ],
+    "pastWorks": [
+      "邪神兵を討ち取った鉄巨神の6組のクリエイターによる塗装作例はこんな感じ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-galient-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ce95ff9b1e": {
+    "name": "マルアン商会",
+    "x": [
+      "maruanshoukai"
+    ],
+    "pastWorks": [
+      "江戸のサーバルをシールにしました。 明日のワンダーフェスティバルで販売します。 場所はmeemieサンの卓5-9-4です。 マルアン商会の出店はありません(落ちたので)。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "cec06fe905": {
+    "name": "ノリモータース",
+    "xUnverified": [
+      "noriat"
+    ],
+    "pastWorks": [
+      "【WF2018夏告知】「6-24-09」ノリモータース 装甲騎兵ボトムズ ビッグバトルより 新作 1/35 エクルビス 価格 10,000円 レジン製組立キット 可動モデル よ…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "cf6a3628d6": {
+    "name": "怪奇里紗",
+    "x": [
+      "kaiki_risa"
+    ],
+    "pastWorks": [
+      "葛飾北斎の立体お岩提灯です????LEDとボタン電池を組込んでスイッチを押すと点滅しながら蝋燭の様に光る仕掛けになっています。完成品を7月28日のワンフェスで販売致します。卓番…",
+      "鳥山石燕のぬっぺっぽうを立体化してみました。今磨きが終わったのでこれから複製します✨( •̀ᴗ•́ ) 完成品と未塗装キットをワンフェスで販売予定です。見に来ていだけましたら嬉…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "d078870024": {
+    "name": "東京フィギュア",
+    "confidence": "low"
+  },
+  "d2526f0be4": {
+    "name": "KAME HOUSE",
+    "xUnverified": [
+      "tokoro10_"
+    ],
+    "pastWorks": [
+      "WF2020wの展示品！ KAME HOUSE：6-19-01 【新作展示】 ボンドルド仮面 メイドインアビスより黎明卿ボンドルドの仮面を展示します。Guider2でABS出力…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "d3a7145268": {
+    "name": "エポキシパフェ",
+    "xUnverified": [
+      "MARraiser"
+    ],
+    "pastWorks": [
+      "『Fate/GrandOrder』より 「セイバーとジャンヌ」 7月30日ワンダーフェスティバル2017s 【エポキシパフェ：5-09-02】にて 新作キットの販売と展示を致し…",
+      "『Fate/GrandOrder』より 「ぐだおとマシュ」 7月30日ワンダーフェスティバル2017s 【エポキシパフェ：5-09-02】にて 新作キットの販売と展示を致します…",
+      "おかあさん！！！！！ 『fate/apocrypha』より 黒のアサシン ジャック・ザ・リッパー 明"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "d4262be68c": {
+    "name": "未来戦車創造堂",
+    "x": [
+      "marmot_t"
+    ],
+    "pastWorks": [
+      "憎めない雰囲気を漂わせる「スナックバス江」の森田たちをワンダーフェスティバル 2024[冬]で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/02/12",
+        "url": "https://gigazine.net/news/20240212-basue-wf2024w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "d4756a9384": {
+    "name": "ツブラヤストア",
+    "x": [
+      "tsuburayaprod"
+    ],
+    "website": "https://store.m-78.jp",
+    "desc": {
+      "ja": "円谷プロ直営のストア。ウルトラマン関連グッズ。",
+      "en": "Tsuburaya Productions' direct store; Ultraman goods."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://m-78.jp/",
+      "https://wonfes.jp/specialsite/news/news-23042/"
+    ]
+  },
+  "d56cb6e85a": {
+    "name": "地球防衛軍秘密基地本部",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2492300/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "d5a7d28e7a": {
+    "name": "凛花館",
+    "x": [
+      "figzune"
+    ],
+    "pastWorks": [
+      "もはや子どものなりたい職業第4位に輝くVTuberたちをワンダーフェスティバル 2025[冬]の会場で見つけたよまとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-vtuber-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "d6b8bba99a": {
+    "name": "Ｒ１７？",
+    "x": [
+      "r17mamo"
+    ],
+    "pastWorks": [
+      "18歳以下入場禁止なワンダーフェスティバル 2024[冬]成人向けエリアのアイテムいろいろ",
+      "18歳以下入場禁止なワンダーフェスティバル 2023[夏]成人向けゾーンのアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/02/13",
+        "url": "https://gigazine.net/news/20240213-adult-area-wf2024w/"
+      },
+      {
+        "label": "GIGAZINE 2023/07/31",
+        "url": "https://gigazine.net/news/20230731-adult-zone-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "d76b881d6e": {
+    "name": "錠マヱ×ネストグラフィックス",
+    "desc": {
+      "ja": "怪獣アート系。展示・販売・サイン会予定。",
+      "en": "Kaiju art; exhibit, sales and autograph session planned."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。サイン会あり。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7). Signing session planned."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://hobby.dengeki.com/news/3269840/"
+    ]
+  },
+  "d8459f8cad": {
+    "name": "Leather 5160",
+    "x": [
+      "Leather5160"
+    ],
+    "pastWorks": [
+      "【告知】7/29(日) ワンダーフェスティバル夏 卓番号 6-25-12 本革の魔導書 『十二芒星』 『十芒星』 魔導師様求む！！"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "d858e9e204": {
+    "name": "アスパラベーコン",
+    "xUnverified": [
+      "type91_aonisai"
+    ],
+    "pastWorks": [
+      "2/9のワンダーフェスティバル2020冬のアスパラベーコン(卓番5-16-13)で販売予定の新作の『高雄 競泳水着Ver.』の原型となります。 自家複製の白レジン製未完成キット…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "d9ad35f50d": {
+    "name": "星環重工 / 聖斯基",
+    "desc": {
+      "ja": "中国のモデルブランド。星環重工はSF系ハードサーフェス模型、聖斯基（SOSKILL）は組立モデル。",
+      "en": "Chinese model brands: Starring Heavy Industry (sci-fi hard-surface kits) and SOSKILL (assembly models)."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://www.toy-people.com/jp/?p=107187"
+    ]
+  },
+  "d9ce69de73": {
+    "name": "肉の万世",
+    "desc": {
+      "ja": "肉の万世。キッチンカーでカツサンド等の飲食販売。",
+      "en": "Bansei; katsu sandwiches from a food truck."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://hobby.dengeki.com/news/3269840/"
+    ]
+  },
+  "db71675c83": {
+    "name": "二次元分離帯",
+    "xUnverified": [
+      "mi_z_no"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル2020冬 8-28-08 二次元分離帯 『RTほしがりおじさんのつぶやき』より、がい子くじん先生です。 未塗装キット3体セットで5000円です。よろしく…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "dc86f18205": {
+    "name": "もんじゃ地獄",
+    "x": [
+      "KINNIKU_chihiro"
+    ],
+    "pastWorks": [
+      "「竜ポーズのマルシル＆ファリン」や「キメラになったファリン」など「ダンジョン飯」の立体作品たちを撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-dungeon-meshi-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ddb31f2691": {
+    "name": "さんど模型",
+    "xUnverified": [
+      "s_sunagawa"
+    ],
+    "pastWorks": [
+      "2/9のワンフェス出展情報です。 5-36-08 さんど模型 オリジナル『ドラネッツ』シリーズ新作 『ドラネッツ たつ型』 キットと組済み完成品を販売します。 初の四脚です。お…",
+      "2/10(日)のワンダーフェスティバルでドラゴン型ペットロボットのフィギュアを販売します。 ドラゴンを飼いたいけど火を吹くのが怖い！という方にオススメ。 いろんな性格の子がいる…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "dde5622d39": {
+    "name": "Wonderful Works",
+    "desc": {
+      "ja": "Wonderful Works。ワンフェス向けオリジナル企画（過去にも出展）。",
+      "en": "Wonderful Works; has exhibited original projects at past WFs."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://hobby.dengeki.com/event/3092930/"
+    ]
+  },
+  "ddffdf0a1b": {
+    "name": "ぅらめしぃ～わっほい！",
+    "xUnverified": [
+      "gmkan79",
+      "OYUYAORANGISTA"
+    ],
+    "pastWorks": [
+      "由比ヶ浜結衣ちゃんを製作しました！ワンフェスにてディーラー「ぅらめしぃ～わっほい！（卓番8-16-02）」より展示、キット販売いたします。よろしくお願いします！",
+      "くららちゃんデコマス来ました！ 「ぅらめしぃ～わっほい！」様にて展示、販売します。 卓番４-15-02 13000円 素晴らしいクオリティになっていますので、ぜひ！"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      },
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "de3b17a62e": {
+    "name": "有幻堂",
+    "x": [
+      "eppbf"
+    ],
+    "pastWorks": [
+      "ワンフェスにて少数ですが販売するといいます。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "df6f6bc792": {
+    "name": "gillgill",
+    "x": [
+      "tsukachuma",
+      "getem5420"
+    ],
+    "pastWorks": [
+      "ワンフェスにて『寺田克也版妖鳥シレーヌ』塗装見本展示します！ GILLGILL8-30-02にて展示しますので近くを通った時にでも見ていってください。よろしくお願いします (m…",
+      "インキュバス塗装できました。 悪魔っぽく濡れたかな。 2月19日開催のワンダーフェスティバルにてキット頒布致します。 ディーラー名 GILLGILL【5-15-01】",
+      "今週末に開催されるワンフェス2017に 5-15-01GillGillで参加します。 「世界のかたつむり」５種、未塗装キットを持っていきます。 宜しくお願い"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "df92726430": {
+    "name": "エンバートイズ",
+    "desc": {
+      "ja": "エンバートイズ。ロボ・怪獣系フィギュア。",
+      "en": "Embertoys; robot/monster figures."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7)."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://hobby.dengeki.com/news/3269840/"
+    ]
+  },
+  "e05e7a25a4": {
+    "name": "ねんど星人",
+    "x": [
+      "nendoseizin1987"
+    ],
+    "pastWorks": [
+      "6-19-14 ワンフェス告知です 夏といえば恐竜！ティラノ完成品あります ・ティラノサウル レジンキット12000円(複製業者さんにお願いしました) ・ティラノ完成品(図鑑ぽ…",
+      "僕の卓は「4-24-04」です！ お品書きは ゴジラ(ヘッドモデル)7000円 GMK ゴジラ(30cm)35000円 燼滅刃ディノバルド(ヘッドモデル)13000円 スピノサ…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e206fcf05c": {
+    "name": "FUANTASSICK",
+    "pastWorks": [
+      "ワンダーフェスティバルでます。 4-26-06 FUANTASSICK フーディ着た女の子 ¥13.000 いつもの女の子 ¥5.000 よしなに！！"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e2d56f0918": {
+    "name": "STUDIO GAZERO",
+    "x": [
+      "StudioGazero"
+    ],
+    "pastWorks": [
+      "塗装見本が出来上がりました。 機動警察パトレイバー 劇場版より ■GAZERO arrange PATLABOR AV-98イングラム1号機 （未塗装未組立キット） STUDI…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e2f4274fd4": {
+    "name": "水深 23cm",
+    "pastWorks": [
+      "『アイカツ！』新条ひなきなども注目を集めていました",
+      "『アイカツ！』新条ひ"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2899427/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e2f7ce0dd7": {
+    "name": "12Modelers",
+    "x": [
+      "12Modelers"
+    ],
+    "pastWorks": [
+      "ウルトラマンシリーズ60周年記念で光の戦士や怪獣がワンフェス2026[冬]にこれでもかと集結した「ウルトラ怪獣ワンフェス」をのぞいてきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-ultra-kaijuu-wonfes-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e4acfdbce4": {
+    "name": "一気通缶",
+    "x": [
+      "ikki_2_can"
+    ],
+    "pastWorks": [
+      "コロンビーナやアイノなどナド・クライから加わった『原神』キャラクターたちをワンフェス2026[冬]で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-genshin-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e4d92683c5": {
+    "name": "33 番造船所",
+    "x": [
+      "33rdshipyard"
+    ],
+    "pastWorks": [
+      "「ずんだどん」が立体になってワンフェス会場に出没、圧倒的迫力で飯を食えと迫る"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-zundamon-zundadon-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e58cd8d4da": {
+    "name": "ベアポケット",
+    "x": [
+      "shintarofantom"
+    ],
+    "pastWorks": [
+      "エヴァンゲリオン放送30周年記念の「エヴァワンフェス」で造形作品の数々を見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-eva-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e65659905d": {
+    "name": "ヤツメウナギ",
+    "xUnverified": [
+      "unagi88"
+    ],
+    "pastWorks": [
+      "7/26 WF会場 8-11-01 ヤツメウナギ にて 「蟇郡苛と満艦飾マコ」 頒布します。個数は１２。 この数が多いんだか少ないんだか自分でもよく分からない。 （余ってた箱の…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2015/07/23",
+        "url": "https://gigazine.net/news/20150723-wf2015s-matome2/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e715262635": {
+    "name": "（株）海洋堂",
+    "x": [
+      "kaiyodo_PR",
+      "HLO_kaiyodo"
+    ],
+    "website": "https://www.kaiyodo.co.jp/",
+    "instagram": "https://www.instagram.com/kaiyodo_pr/",
+    "youtube": "https://www.youtube.com/channel/UC2xvK69N55bmY3S9_kjBplg",
+    "desc": {
+      "ja": "フィギュア・食玩・ガレージキットの老舗メーカーで、ワンフェス主催。",
+      "en": "Veteran figure/capsule-toy/garage-kit maker and organizer of Wonder Festival."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.kaiyodo.co.jp/"
+    ]
+  },
+  "e7f8241fb1": {
+    "name": "おいしい B 液",
+    "x": [
+      "JUN_INF"
+    ],
+    "pastWorks": [
+      "コロンビーナやアイノなどナド・クライから加わった『原神』キャラクターたちをワンフェス2026[冬]で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-genshin-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e81a99d8c7": {
+    "name": "MRRYN",
+    "x": [
+      "magicmashroom1"
+    ],
+    "pastWorks": [
+      "ワンパンマンより「布の表現と表情が秀逸な戦慄のタツマキ」＆「筋肉がカッコよすぎるぷりぷりプリズナー」が立体化してワンフェス会場に登場"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-onepunchman-tatsumaki-prisoner-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e844683eb9": {
+    "name": "フリー フォーリン",
+    "xUnverified": [
+      "pettyrx56"
+    ],
+    "pastWorks": [
+      "告知① 氏原作 より”ミオ＆15式2型(サメ)” 2体セットで￥12000 フリー フォーリン 6-29-02 メカと女の子、両方作りたい欲張りさんはぜひ。 よろしくお願いしま…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "e9211a7cf0": {
+    "name": "サカマタ商事",
+    "x": [
+      "hage_chang"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル2020冬 サカマタ商事、新製品のご提案。 皆様のデスクにミクロのロマンを。 144/1 scale action model ミジンコ",
+      "water flea 3000/1 scale acti"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ea585e6319": {
+    "name": "AMBIVALENT",
+    "x": [
+      "jack_tthk"
+    ],
+    "pastWorks": [
+      "告知します。トキさん思ってたよりヤバいかわいく仕上がりましたっ！ 2/18のワンフェスにて販売します。 6-30-03 AMBIVALENT よろしくお願いします。",
+      "「マジ光栄に思いなさい、マジすごいから」 FGOより 無事完成しました！ 2/9 で販売いたします。 未塗装未組立キット 価格15000円 ディーラー名 AMBIVALENT …",
+      "祭りなのだろう？くっはっはっは。吾は茨木童子、祭りをも陵辱する者である。 FGOより茨木ちゃん！WF2018Wの新作です。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      },
+      {
+        "label": "GIGAZINE 2020/02/07",
+        "url": "https://gigazine.net/news/20200207-wf2020w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ea7ee899c7": {
+    "name": "アルゴファイルジャパン株式会社",
+    "confidence": "low"
+  },
+  "eba85d8b3c": {
+    "name": "クダフ ロミ",
+    "x": [
+      "KUDAFU_ROMI"
+    ],
+    "pastWorks": [
+      "ビオランテ第二形態SD 11.5cm程、未組立未塗装。 こちらもよろしくお願いいたします。",
+      "ビオランテ なんとか販売まで持っていけそうです。 未組立未塗装レジンキット ¥43000 よろしくお願いします〜。 (ゴジラと電飾キットは付属しません)",
+      "ビオランテ第二形態 TYPE2 1/450 26cm ※ゴジラは付属しません よろしくお願いいたします おそらく極少、"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      },
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      },
+      {
+        "label": "GIGAZINE 2015/07/23",
+        "url": "https://gigazine.net/news/20150723-wf2015s-matome2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ec3e7fab17": {
+    "name": "パテ・ブリンガー",
+    "x": [
+      "pateburi"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-summary-wf2024s/"
+      },
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ecda9d58b0": {
+    "name": "楽ＲＡＫＵ銀工房",
+    "xUnverified": [
+      "raku_raku_m"
+    ],
+    "pastWorks": [
+      "ワンフェス2018夏、6-18-05楽RAKU銀工房にてエリア88アスラン共和国政府内戦終結記念銀貨を販売します。 表面にはアスラン王家紋章、裏面にはサキ・ヴァシュタールの肖像…",
+      "ワンフェス2019冬の楽RAKU銀工房卓番は6-23-08となりました。 版権枠は FGO：悪魔マシュ、ジャックザリッパー 境ホラ：黒嬢白嬢 ボカロ：初音ミク アルペジオ：霧の…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/07/27",
+        "url": "https://gigazine.net/news/20180727-wf2018s-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "edfd4073cd": {
+    "name": "赤身堂",
+    "x": [
+      "akami1028"
+    ],
+    "pastWorks": [
+      "憎めない雰囲気を漂わせる「スナックバス江」の森田たちをワンダーフェスティバル 2024[冬]で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/02/12",
+        "url": "https://gigazine.net/news/20240212-basue-wf2024w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ef1d5a8f80": {
+    "name": "KumaKuma",
+    "x": [
+      "KUMAKUMA7230"
+    ],
+    "pastWorks": [
+      "2018ワンフェス冬 ご注文はうさぎですか？ ココアちゃん塗装完成しました??",
+      "今回2019Wワンフェスへ参加する アールレーン Z35です???? よろしくお願いします！ スケール: 1/6 (高さ約28cm) 原型: Daco 塗装: kumakuma…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      },
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "ef73e57199": {
+    "name": "たな絵画",
+    "x": [
+      "tanakaiga"
+    ],
+    "pastWorks": [
+      "ワンフェス初参加しますー(卓番7-04-15) ■変形ロボットフユク ■ボストーク号のマトリョーシカ ■ストラップ 以上の販売を予定しています。 ■フル可動ロボ「オリンピア号」…",
+      "たな絵画設計のロボとしては2体目となる量産機、オリンピア号。ロボットなのに人物彫像のような肉体美が特長的なスタイル。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/02/17",
+        "url": "https://gigazine.net/news/20170217-wf2017w-matome-2/"
+      },
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "efcb341325": {
+    "name": "あずれい",
+    "x": [
+      "azu_re_i"
+    ],
+    "pastWorks": [
+      "7-09-01 無職転生から1/8ロキシー(7000円) ヒロインズの半身像(5000円,4000円,4000円) お守り(1000円) 全て白色レジン未組立です"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2016/07/22",
+        "url": "https://gigazine.net/news/20160722-wf2016s-matome-2/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f03faba150": {
+    "name": "カフェコンレチェ",
+    "x": [
+      "Cafe_con_dealer"
+    ],
+    "pastWorks": [
+      "「竜ポーズのマルシル＆ファリン」や「キメラになったファリン」など「ダンジョン飯」の立体作品たちを撮影してきた",
+      "それは食うか食われるか、冒険者から料理までがワンフェス2024 [夏]で立体化した「ダンジョン飯」まとめ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-dungeon-meshi-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-dungeon-meshi-wf2024s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f0bf8e72b8": {
+    "name": "ぎゃらくてぃかてりおす",
+    "x": [
+      "ULTIMODE"
+    ],
+    "pastWorks": [
+      "リヨ梶田フィギュア、生産完了しましたー！ 明日のワンフェスで￥2000で販売します。 卓番は6-10-17 ぎゃらくてぃかてりおすでお待ちしてます！！（^人^）",
+      "ワンダーフェスティバル 2023[夏]で見かけた多種多様なアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      },
+      {
+        "label": "GIGAZINE 2017/07/28",
+        "url": "https://gigazine.net/news/20170728-wf2017s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f0f9596af1": {
+    "name": "RKB 毎日放送（空想労働シリーズサラリーマン）",
+    "desc": {
+      "ja": "福岡の放送局RKB毎日放送。「空想労働シリーズ」のサラリーマン関連商品を出展。",
+      "en": "Fukuoka broadcaster RKB Mainichi Broadcasting, exhibiting its \"Sararyman\" (office worker) item from the Kuso Rodo series."
+    },
+    "confidence": "low"
+  },
+  "f177567890": {
+    "name": "湯谷商店",
+    "x": [
+      "yutani75"
+    ],
+    "pastWorks": [
+      "Wonder Festival 2018 Winter 手塚治虫『ブッダ』よりシッダルタ c手塚プロダクション ブース名:PARALYZING TOYZ ブース番号:5-23-10",
+      "Wonder Festival 2018 Winter 手塚治虫『ブッダ』よりブラフマン 新作になります。 c手塚プロダクション ブース名:PARALYZING TOYZ ブー…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2018/02/16",
+        "url": "https://gigazine.net/news/20180216-wf2018w-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f27f249865": {
+    "name": "蒼のスキマ",
+    "x": [
+      "Aoto46"
+    ],
+    "pastWorks": [
+      "「ドカ食いダイスキ！ もちづきさん」の食いしん坊フィギュアは小物もドカ盛り",
+      "「戦闘態勢のフリーレン」「ミミックにかまれるフリーレン」「脱出用ゴーレム」などをワンフェスの会場で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-dokaguidaisuki-mochidukisan-wf2025s/"
+      },
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-sousou-frieren-wf2025w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f37f06a7d4": {
+    "name": "ちはるいちば",
+    "x": [
+      "chiharu_ichiba"
+    ],
+    "pastWorks": [
+      "コロンビーナやアイノなどナド・クライから加わった『原神』キャラクターたちをワンフェス2026[冬]で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-genshin-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f40862b36b": {
+    "name": "ヒロフス",
+    "x": [
+      "hirofus"
+    ],
+    "pastWorks": [
+      "「R-TYPE」次元戦闘機の180分の1スケールモデルが500円のカプセルトイで登場＆ワンフェス2025[夏]のSTG自機まとめ、夏の幕張でやさしく迎えてくれるのは海鳥達だけな…",
+      "エヴァンゲリオン放送30周年記念の「エヴァワンフェス」で造形作品の数々を見てきた",
+      "「スト6」「餓狼伝説」「DOA6」など人気格ゲーに登場するキャラクターがワンダーフェスティバル2025[夏]に大集合"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/07/28",
+        "url": "https://gigazine.net/news/20250728-fighting-game-wf2025s/"
+      },
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-r-type-cupsule-toys-wf2025s/"
+      },
+      {
+        "label": "GIGAZINE 2025/07/27",
+        "url": "https://gigazine.net/news/20250727-eva-wf2025s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f4717a4523": {
+    "name": "一期一会のハイジンクス",
+    "xUnverified": [
+      "kugahiroki"
+    ],
+    "pastWorks": [
+      "「一期一会のハイジンクス」はワンフェス2016冬 8-29-05 でリニューアル版の瑞鶴を出します。 端っこのエリアですが、お時間ありましたらお立ち寄りください 明日詳細につい…"
+    ],
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2492302/"
+      },
+      {
+        "label": "GIGAZINE 2016/02/05",
+        "url": "https://gigazine.net/news/20160205-wf2016w-matome2/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f488f69d6a": {
+    "name": "ATOMIC-BOM",
+    "x": [
+      "SuzuAtomicbom"
+    ],
+    "pastWorks": [
+      "ドレスのアスカ販売します。",
+      "「戦闘態勢のフリーレン」「ミミックにかまれるフリーレン」「脱出用ゴーレム」などをワンフェスの会場で見てきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2025/02/09",
+        "url": "https://gigazine.net/news/20250209-sousou-frieren-wf2025w/"
+      },
+      {
+        "label": "GIGAZINE 2019/07/26",
+        "url": "https://gigazine.net/news/20190726-wf2019s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f4dfdf662b": {
+    "name": "白山羊堂",
+    "x": [
+      "siroyagi_gordon"
+    ],
+    "pastWorks": [
+      "「超リアルな復讐者ドール」「浮遊感のある隠者」「なぜか大人気のリブラ」などELDEN RING NIGHTREIGNの立体作品をワンフェスで撮影してきた"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2026/02/08",
+        "url": "https://gigazine.net/news/20260208-elden-ring-nightreign-wf2026w/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f8bfea9975": {
+    "name": "メルボックス",
+    "xUnverified": [
+      "ZAN_NEKOTAMA"
+    ],
+    "pastWorks": [
+      "告知です。 ディーラー番号6-23-02 メルボックス 島田愛里寿のキットです。福田も少し再版です。"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2017/02/10",
+        "url": "https://gigazine.net/news/20170210-wf2017w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f90b3a2723": {
+    "name": "チキンルーム",
+    "x": [
+      "norworks2015"
+    ],
+    "pastWorks": [
+      "ワンフェス2015 ディーラー名:チキンルーム 卓番:4-07-01 「七つの大罪 バン」 約1/8スケール 高さ約26センチ デカイです。 数量少なめですのでよろしくお願いし…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2015/07/21",
+        "url": "https://gigazine.net/news/20150721-wf2015s-matome/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f964fb3293": {
+    "name": "ラストダンジョン",
+    "pastWorks": [
+      "WFで頒布予定の奇形ペストマスク防護服さんができました(＾ω＾)高さは約22㎝、全5パーツガレージキットでの販売になります。お値段は1体7000円ですが２体セットで12000円…"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2019/02/08",
+        "url": "https://gigazine.net/news/20190208-wf2019w-matome/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f9ba8143d8": {
+    "name": "文明失格",
+    "x": [
+      "zeon_ahamkara"
+    ],
+    "pastWorks": [
+      "ワンダーフェスティバル 2023[夏]で見かけた多種多様なアイテムいろいろ"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2023/08/01",
+        "url": "https://gigazine.net/news/20230801-others-wf2023s/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "f9d432ee20": {
+    "name": "日本工学院八王子専門学校 フィギュア造形科",
+    "website": "https://www.neec.ac.jp/",
+    "desc": {
+      "ja": "2027年4月新設のフィギュア造形科（4年制）。",
+      "en": "Figure sculpting department opening April 2027."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000029.000168477.html"
+    ]
+  },
+  "fa129aac4e": {
+    "name": "大阪芸術大学",
+    "links": [
+      {
+        "label": "電撃ホビーウェブ",
+        "url": "https://hobby.dengeki.com/event/2680085/"
+      }
+    ],
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "fbf6ee5df9": {
+    "name": "シンビンプロモーション株式会社",
+    "desc": {
+      "ja": "展示・販売・サイン会予定。",
+      "en": "Exhibit, sales and autograph session planned."
+    },
+    "wfInfo": {
+      "ja": "「帰ってきたウルトラ怪獣ワンフェス」エリア（7ホール）への出展が発表されています。サイン会あり。",
+      "en": "Announced as an exhibitor in the \"Return of Ultra Kaiju WF\" area (Hall 7). Signing session planned."
+    },
+    "confidence": "low",
+    "sources": [
+      "https://hobby.dengeki.com/news/3269840/"
+    ]
+  },
+  "ff9911a4ce": {
+    "name": "TOMOPREPA&b-konno",
+    "xUnverified": [
+      "tomoprepa"
+    ],
+    "links": [
+      {
+        "label": "GIGAZINE 2024/07/28",
+        "url": "https://gigazine.net/news/20240728-summary-wf2024s/"
+      },
+      {
+        "label": "GIGAZINE 2023/07/30",
+        "url": "https://gigazine.net/news/20230730-junk-head-wf2023s/"
+      }
+    ],
+    "confidence": "medium",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  }
+}

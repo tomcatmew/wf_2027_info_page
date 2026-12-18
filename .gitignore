@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# generated at build time (npm run data)
+/public/data/
+
+# local tooling
+/.claude/
+
+# tesseract.js language data cache
+*.traineddata

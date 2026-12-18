@@ -1,9 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
-  partialPrefetching: true,
+  experimental: {
+    globalNotFound: true,
+  },
+  // Detail pages read the generated dataset from disk; make sure it ships with the server output.
+  outputFileTracingIncludes: {
+    "/*": ["./public/data/exhibitors.json"],
+  },
   turbopack: {
     rules: {
       "*.css": {
@@ -11,6 +16,14 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
+  },
+  async headers() {
+    return [
+      {
+        source: "/data/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=300, stale-while-revalidate=86400" }],
+      },
+    ];
   },
 };
 

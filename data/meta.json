@@ -1,0 +1,40 @@
+{
+  "event": {
+    "name": {
+      "ja": "ワンダーフェスティバル2027[冬]",
+      "en": "Wonder Festival 2027 [Winter]"
+    },
+    "dates": [
+      "2027-02-13",
+      "2027-02-14"
+    ],
+    "venue": {
+      "ja": "幕張メッセ 国際展示場 1〜8ホール",
+      "en": "Makuhari Messe International Exhibition Halls 1–8"
+    }
+  },
+  "baselineDate": "2026-12-18",
+  "sources": {
+    "pdf:ディーラーリスト_WF2027W.pdf": {
+      "url": "https://wonfes.jp/specialsite/app/wp-content/themes/2027w/img/common/%E3%83%86%E3%82%99%E3%82%A3%E3%83%BC%E3%83%A9%E3%83%BC%E3%83%AA%E3%82%B9%E3%83%88_WF2027W.pdf",
+      "hash": "a22fde1102b55a5a3f7ba5b72bdfdd60c2e00ce52fe0ddb91f68e1fa88ebf73e",
+      "fetchedAt": "2026-12-18T10:19:53.277Z",
+      "label": "ディーラーリスト_WF2027W.pdf"
+    }
+  },
+  "boothNumbersPublished": false,
+  "officialSearchAvailable": false,
+  "counts": {
+    "total": 2522,
+    "general": 2377,
+    "adult": 74,
+    "corporate": 56,
+    "ultra": 15,
+    "sundayOnly": 639,
+    "withX": 207,
+    "withBooth": 0
+  },
+  "lastOfficialCheck": "2026-12-18T10:45:45.960Z",
+  "listCreatedLabel": "2026年11月26日",
+  "lastScan": "2026-12-18T10:45:45.960Z"
+}

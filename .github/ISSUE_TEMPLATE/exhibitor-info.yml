@@ -1,0 +1,31 @@
+name: Exhibitor info / 出展者情報の提供
+description: Suggest an X account, website or product info for an exhibitor / 出展者のX・サイト・頒布物の情報を提供
+labels: ["exhibitor-info"]
+body:
+  - type: input
+    id: exhibitor
+    attributes:
+      label: Exhibitor name and ID / 出展者名とID
+      placeholder: "アーセナルモケイ (028db5c64c)"
+    validations:
+      required: true
+  - type: input
+    id: x
+    attributes:
+      label: X (Twitter) account / Xアカウント
+      placeholder: "@handle"
+  - type: input
+    id: website
+    attributes:
+      label: Website / Webサイト
+  - type: textarea
+    id: products
+    attributes:
+      label: What they will sell or exhibit at WF2027W / WF2027冬で頒布・展示するもの
+  - type: textarea
+    id: source
+    attributes:
+      label: Source / 情報源
+      description: Link to the post or page that confirms it / 確認できる投稿やページのURL
+    validations:
+      required: true

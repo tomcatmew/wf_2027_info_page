@@ -1,0 +1,141 @@
+/**
+ * Merge scanner data, curated research, X state and past appearances into the
+ * public dataset the website reads: public/data/exhibitors.json
+ * Runs automatically before `next dev` / `next build`.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import type { Exhibitor, PastAppearance, PublicData, XPost } from "../src/lib/types";
+import { DATA_DIR, loadCurated, loadExhibitors, loadMeta, loadNews, loadXState, readJson, ROOT } from "./lib/store";
+
+const exhibitors = loadExhibitors();
+const curated = loadCurated();
+const xState = loadXState();
+const meta = loadMeta();
+const news = loadNews();
+const past = readJson<Record<string, PastAppearance[]>>(path.join(DATA_DIR, "past.json"), {});
+const ocr = readJson<Record<string, { handles: string[]; urls: string[]; okUrls?: string[] }>>(path.join(DATA_DIR, "ocr.json"), {});
+
+/** OCR handles that are generic words or common misreads rather than an account. */
+const GENERIC = /^(atelier|studio|works?|official|figures?|garage|garagekit|twitter|instagram|youtube|pixiv|booth|shop|store|mail|gmail|info|jack|wonfes|wonderfestival)$/i;
+
+/** Images (official current + past) of an exhibitor. */
+const imagesOf = (id: string, current?: string) => [current, ...(past[id] ?? []).map((p) => p.image)].filter(Boolean) as string[];
+
+// A handle printed on images of many different exhibitors is not specific to one of them.
+const handleOwners = new Map<string, Set<string>>();
+for (const e of exhibitors) {
+  for (const img of imagesOf(e.id, e.official?.image)) {
+    for (const h of ocr[img]?.handles ?? []) {
+      const k = h.toLowerCase();
+      handleOwners.set(k, (handleOwners.get(k) ?? new Set()).add(e.id));
+    }
+  }
+}
+
+function autoLinks(id: string, current?: string) {
+  const counts = new Map<string, { handle: string; image: string; n: number }>();
+  let web: { url: string; image: string } | undefined;
+  for (const img of imagesOf(id, current)) {
+    const r = ocr[img];
+    if (!r) continue;
+    for (const h of r.handles) {
+      const k = h.toLowerCase();
+      const c = counts.get(k);
+      if (c) c.n++;
+      else counts.set(k, { handle: h, image: img, n: 1 });
+    }
+    if (!web && r.okUrls?.length) web = { url: r.okUrls[0], image: img };
+  }
+  const xAuto = [...counts.entries()]
+    .filter(([k, c]) => c.handle.length >= 5 && (c.handle.length >= 6 || c.n >= 2) && !GENERIC.test(k) && (handleOwners.get(k)?.size ?? 0) <= 2)
+    .sort((a, b) => b[1].n - a[1].n)
+    .map(([, c]) => ({ handle: c.handle, image: c.image, source: "ocr" as const }));
+  return { xAuto: xAuto.length ? xAuto : undefined, web };
+}
+
+/** Full-width ASCII (Ａｒｓｅｎａｌ) → half-width for readability; Japanese text is untouched. */
+export function displayName(name: string): string {
+  return name
+    .replace(/[\uff01-\uff5e]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0))
+    .replace(/\u3000/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function mergeAuto(research: string[] | undefined, ocrList: Exhibitor["xAuto"], verified: string[]): Exhibitor["xAuto"] {
+  const seen = new Set(verified.map((h) => h.toLowerCase()));
+  const list: NonNullable<Exhibitor["xAuto"]> = [];
+  for (const h of research ?? []) {
+    const handle = h.replace(/^@/, "");
+    if (!seen.has(handle.toLowerCase())) list.push({ handle, source: "research" });
+    seen.add(handle.toLowerCase());
+  }
+  for (const o of ocrList ?? []) {
+    if (!seen.has(o.handle.toLowerCase())) list.push(o);
+    seen.add(o.handle.toLowerCase());
+  }
+  return list.length ? list : undefined;
+}
+
+const out: Exhibitor[] = exhibitors.map((e, rank) => {
+  const c = curated[e.id] ?? {};
+  const handles = (c.x ?? []).map((h) => h.replace(/^@/, ""));
+  const states = handles.map((h) => xState[h.toLowerCase()]).filter(Boolean);
+  const profile = states[0]?.profile;
+  const posts: XPost[] = states
+    .flatMap((s) => s.posts ?? [])
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+    .slice(0, 6);
+  const auto = autoLinks(e.id, e.official?.image);
+  const rec: Exhibitor = {
+    id: e.id,
+    name: displayName(e.name),
+    officialName: displayName(e.name) !== e.name ? e.name : undefined,
+    zone: e.zone,
+    days: e.days,
+    halls: e.halls,
+    cats: e.categories,
+    kana: e.kana,
+    rank,
+    booth: e.official?.booth,
+    hall: e.official?.hall,
+    image: e.official?.image,
+    titles: e.official?.titles,
+    genres: e.official?.genres,
+    x: handles.length ? handles : undefined,
+    // Unverified candidates (research leads, OCR of official images) not already confirmed.
+    xAuto: mergeAuto(c.xUnverified, auto.xAuto, handles),
+    website: c.website,
+    webAuto: c.website ? undefined : auto.web,
+    boothShop: c.boothShop,
+    pixiv: c.pixiv,
+    instagram: c.instagram,
+    youtube: c.youtube,
+    shop: c.shop,
+    links: c.links,
+    desc: c.desc,
+    wfInfo: c.wfInfo,
+    pastWorks: c.pastWorks,
+    tags: c.tags,
+    avatar: profile?.avatar,
+    displayName: profile?.name,
+    bio: profile?.bio,
+    followers: profile?.followers,
+    posts: posts.length ? posts : undefined,
+    past: past[e.id]?.length ? past[e.id] : undefined,
+    firstSeen: e.firstSeen,
+    lastUpdated: e.lastUpdated,
+    updates: e.updates?.length ? e.updates.slice(0, 8) : undefined,
+    withdrawn: e.withdrawn || undefined,
+  };
+  // Drop undefined keys to keep the payload small.
+  return Object.fromEntries(Object.entries(rec).filter(([, v]) => v !== undefined)) as unknown as Exhibitor;
+});
+
+const data: PublicData = { generatedAt: new Date().toISOString(), meta, exhibitors: out, news };
+const target = path.join(ROOT, "public", "data", "exhibitors.json");
+// Compact output for the browser.
+fs.mkdirSync(path.dirname(target), { recursive: true });
+fs.writeFileSync(target, JSON.stringify(data));
+console.log(`public/data/exhibitors.json: ${out.length} exhibitors, ${(fs.statSync(target).size / 1024).toFixed(0)} KiB`);
