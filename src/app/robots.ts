@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/constants";
 
 export default function robots(): MetadataRoute.Robots {
-  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://wf2027-info-page.vercel.app";
-  return { rules: [{ userAgent: "*", allow: "/", disallow: ["/ja/favorites", "/en/favorites"] }], sitemap: `${base}/sitemap.xml` };
+  return { rules: [{ userAgent: "*", allow: "/", disallow: ["/ja/favorites", "/en/favorites"] }], sitemap: `${SITE_URL}/sitemap.xml` };
 }

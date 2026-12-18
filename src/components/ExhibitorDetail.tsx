@@ -20,7 +20,7 @@ import {
   Store,
   Tag,
 } from "lucide-react";
-import { CATEGORIES, DAYS, REPO_URL, ZONES } from "@/lib/constants";
+import { CATEGORIES, DAYS, REPO_URL, SITE_URL, ZONES } from "@/lib/constants";
 import { pick } from "@/lib/i18n";
 import { computeLabels, coverOf } from "@/lib/search";
 import type { Exhibitor } from "@/lib/types";
@@ -110,7 +110,7 @@ export function ExhibitorDetail({
   const desc = pick(lang, e.desc);
   const wfInfo = pick(lang, e.wfInfo);
   const pagePath = `/${lang}/exhibitors/${e.id}`;
-  const pageUrl = `${process.env.NEXT_PUBLIC_SITE_URL ?? ""}${pagePath}`;
+  const pageUrl = `${SITE_URL}${pagePath}`;
   const quoted = `"${e.name}"`;
   const searches = [
     { label: t("detail.searchX"), href: `https://x.com/search?q=${encodeURIComponent(`${quoted} (ワンフェス OR WF2027 OR #WF2027W)`)}&f=live`, icon: <XLogo className="size-3.5" /> },

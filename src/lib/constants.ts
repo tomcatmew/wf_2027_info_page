@@ -5,6 +5,8 @@ export const DEFAULT_LOCALE: Locale = "ja";
 
 export const SITE_NAME = { ja: "WF2027冬 ナビ", en: "WF2027 Winter Navi" };
 export const REPO_URL = "https://github.com/tomcatmew/wf_2027_info_page";
+/** Production URL (override with NEXT_PUBLIC_SITE_URL, e.g. for a custom domain). */
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://wf2027infopage.vercel.app").replace(/\/$/, "");
 export const OFFICIAL_SITE = "https://wonfes.jp/specialsite/";
 export const OFFICIAL_X = "WF_officialinfo";
 

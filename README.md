@@ -1,7 +1,9 @@
 # WF2027 Winter Navi — ワンダーフェスティバル2027[冬] 出展者ナビ
 
 An unofficial, bilingual (日本語 / English) guide to **every exhibitor at Wonder Festival 2027 [Winter]**
-(Feb 13–14, 2027 · Makuhari Messe Halls 1–8). Built with Next.js and designed to be hosted on Vercel.
+(Feb 13–14, 2027 · Makuhari Messe Halls 1–8). Built with Next.js and hosted on Vercel.
+
+**Live site: https://wf2027infopage.vercel.app** ([日本語](https://wf2027infopage.vercel.app/ja) · [English](https://wf2027infopage.vercel.app/en))
 
 - **All 2,522 exhibitors** from the official dealer list (general / adult / Sunday-only / corporate zones and the
   "Return of Ultra Kaiju WF" area), with zone, day, hall range, exhibit type and the official 五十音 order.
@@ -69,7 +71,8 @@ npm run typecheck && npm run lint
 
 1. Import this GitHub repository in Vercel (framework preset: Next.js, no settings needed —
    `npm run build` regenerates the dataset first).
-2. Optional: set `NEXT_PUBLIC_SITE_URL` to your production URL (used for sitemap / Open Graph).
+2. The production URL defaults to https://wf2027infopage.vercel.app (`SITE_URL` in `src/lib/constants.ts`, used for the
+   sitemap, robots.txt and Open Graph). If you add a custom domain, set `NEXT_PUBLIC_SITE_URL` in Vercel.
 3. Every push to `main` — including the nightly data commits — redeploys automatically.
 
 ## Nightly scan (GitHub Actions)

@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/constants";
 import { getPublicData } from "@/lib/server-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://wf2027-info-page.vercel.app";
+  const base = SITE_URL;
   const { exhibitors } = getPublicData();
   const pages = ["", "/map", "/about"].flatMap((p) => ["ja", "en"].map((l) => ({ url: `${base}/${l}${p}`, changeFrequency: "daily" as const })));
   const details = exhibitors

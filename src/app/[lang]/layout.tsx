@@ -6,6 +6,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { I18nProvider } from "@/components/I18nProvider";
 import { MobileTabBar } from "@/components/MobileTabBar";
+import { SITE_URL } from "@/lib/constants";
 import { isLocale, translate } from "@/lib/i18n";
 import { getPublicData } from "@/lib/server-data";
 import type { Locale } from "@/lib/types";
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   const l: Locale = isLocale(lang) ? lang : "ja";
   const title = translate(l, "site.name");
   return {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://wf2027-info-page.vercel.app"),
+    metadataBase: new URL(SITE_URL),
     title: { default: `${title} | ${translate(l, "hero.title")}`, template: `%s | ${title}` },
     description: translate(l, "site.description"),
     alternates: { languages: { ja: "/ja", en: "/en" } },
