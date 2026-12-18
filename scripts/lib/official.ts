@@ -147,8 +147,34 @@ export async function fetchDealerSearch(base = SPECIAL_SITE, maxPages = 120): Pr
   return all;
 }
 
-/** Official news through the WordPress REST API. */
+/** Official news: WordPress REST API, falling back to the /news/ HTML page (the API may refuse some networks). */
 export async function fetchOfficialNews(base = SPECIAL_SITE, perPage = 20): Promise<NewsItem[]> {
+  try {
+    return await fetchNewsApi(base, perPage);
+  } catch {
+    return fetchNewsHtml(base);
+  }
+}
+
+export function parseNewsHtml(html: string): NewsItem[] {
+  const items: NewsItem[] = [];
+  for (const block of html.split(/<li class="c-archive03__item">/).slice(1)) {
+    const url = block.match(/<a href="([^"]+)"/)?.[1];
+    const date = block.match(/c-meta01__date">\s*(\d{4})\.(\d{1,2})\.(\d{1,2})/);
+    const title = block.match(/c-archive03__item-title">([\s\S]*?)<\/p>/)?.[1];
+    if (!url || !title) continue;
+    const id = url.match(/news-(\d+)/)?.[1] ?? url;
+    const iso = date ? `${date[1]}-${date[2].padStart(2, "0")}-${date[3].padStart(2, "0")}T00:00:00` : "";
+    items.push({ id, title: decodeEntities(title.replace(/<[^>]+>/g, "")).trim(), url, date: iso });
+  }
+  return items;
+}
+
+async function fetchNewsHtml(base: string): Promise<NewsItem[]> {
+  return parseNewsHtml(await fetchText(new URL("news/", base).toString()));
+}
+
+async function fetchNewsApi(base: string, perPage: number): Promise<NewsItem[]> {
   const url = new URL(`wp-json/wp/v2/posts?per_page=${perPage}&_fields=id,date,modified,link,title`, base).toString();
   const json = JSON.parse(await fetchText(url)) as {
     id: number;
