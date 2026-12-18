@@ -1,8 +1,11 @@
 {
   "00a472e05a": {
-    "ja": "アーマードコアのガレージキット（当日版権）",
-    "en": "Armored Core garage kit (on-the-day licence).",
+    "ja": "アーマードコアのガレージキット（FROM許諾済）",
+    "en": "Armored Core garage kit (licensed by FromSoftware)",
     "posts": [
+      "2133771516445659556",
+      "2133767673834275150",
+      "2133479218793377912",
       "2133152407156875460"
     ]
   },
@@ -97,17 +100,19 @@
     ]
   },
   "503fb955d8": {
-    "ja": "鉄拳8 新作「州光」、再販「三島平八」「麗奈」のガレージキット",
-    "en": "Tekken 8 garage kits: new Kunimitsu, reissues of Heihachi Mishima and Lei.",
+    "ja": "鉄拳8の新作「州光」と再販「三島平八」「麗奈」ガレキ。",
+    "en": "Tekken 8 garage kits: new Kunimitsu plus reissues of Heihachi Mishima and Lei.",
     "posts": [
-      "2133801026096714085"
+      "2133801026096714085",
+      "2133622778297532790"
     ]
   },
   "57d3beee79": {
-    "ja": "メカ農園シリーズ第2弾の変形メカ「ナス・スラスター」",
-    "en": "Nasu Thruster, the second transforming mech in the Mecha Farm series.",
+    "ja": "メカ農園第2弾の変形ロボ「ナス・スラスター」を販売。",
+    "en": "Sells the second Mecha Farm transforming robot, Nasu Thruster (E-01).",
     "posts": [
       "2127235920688791598",
+      "2115398184831005136",
       "2108394614722043991"
     ]
   },
@@ -136,9 +141,10 @@
     ]
   },
   "7b19c7b5ca": {
-    "ja": "ゴジラ1994（福岡激闘）未塗装キット（結晶体ベース付き）、GMKゴジラ＆ギドラ展示",
-    "en": "Unpainted Godzilla 1994 kit with crystal base; GMK Godzilla & Ghidorah display.",
+    "ja": "ゴジラ1994福岡激闘ガレキを販売、GMKゴジラ&ギドラ巨大版を展示。",
+    "en": "Sells Godzilla 1994 Fukuoka garage kit; exhibits giant GMK Godzilla and Ghidorah.",
     "posts": [
+      "2131372107070345711",
       "2131241186593776067",
       "2130830814992904479"
     ]
@@ -256,8 +262,8 @@
     ]
   },
   "31dcd1f52b": {
-    "ja": "アーマード・コア関連のマグネット、コースター、武器フィギュア等（日曜のみ参加）。",
-    "en": "Armored Core goods: magnets, wooden coaster, weapon figures and more (Sunday only).",
+    "ja": "日曜のみ参加。アーマードコア関連のマグネット・コースター・武器フィギュア等を頒布。",
+    "en": "Sunday only: Armored Core magnets, coaster, weapon figure set and more, all licensed.",
     "posts": [
       "2133581854737629470",
       "2133359748900864318",
@@ -266,7 +272,10 @@
       "2133224846758928766",
       "2133223979032998385",
       "2133222229123199051",
-      "2133221403512176958"
+      "2133221403512176958",
+      "2132315705404244115",
+      "2131308608046715161",
+      "2131231828921188411"
     ]
   },
   "36267c2d13": {
@@ -280,10 +289,16 @@
     ]
   },
   "3a093ea059": {
-    "ja": "ヴィネット風コウ・風りりむ（約9cm、各6,000円）を再販。通販なし。",
-    "en": "Reissue of Kou and Ririmu vignettes (about 9 cm, ¥6,000 each); no mail order.",
+    "ja": "ヴィネット風コウ・風りりむ（各約9cm、¥6,000）を再販。通販なし。",
+    "en": "Reissue of Vinette-style Kou and Ririmu (about 9cm, ¥6,000 each); no mail order.",
     "posts": [
-      "2133146502361141659"
+      "2133746651764506936",
+      "2133725946285039898",
+      "2133146502361141659",
+      "2132849921099518090",
+      "2132815865812787491",
+      "2132790103928086584",
+      "2132104818751836590"
     ]
   },
   "51b460efb4": {
@@ -354,10 +369,21 @@
     ]
   },
   "a97f12dd90": {
-    "ja": "幼女戦記Ⅱ ターニャ桐生刺繍パーカー、アクスタ、ワークシャツを先行販売。",
-    "en": "Early sale of Saga of Tanya II embroidered zip hoodie, acrylic stand and work shirt.",
+    "ja": "幼女戦記Ⅱのターニャ桐生刺繍ワークシャツをコスパブースで先行販売。",
+    "en": "Youjo Senki II Tanya Kiryu-embroidered work shirt pre-sold at the Cospa booth.",
     "posts": [
-      "2133493947419034058"
+      "2133759155852972116",
+      "2133525087261479210",
+      "2133504380364271988",
+      "2133500197313351952",
+      "2133499945701519849",
+      "2133499694068445674",
+      "2133496711071031468",
+      "2133496530980270264",
+      "2133496330282819995",
+      "2133495364682682680",
+      "2133493947419034058",
+      "2133493400485945540"
     ]
   },
   "aedbbf87a3": {
@@ -490,10 +516,13 @@
     ]
   },
   "3e152dd255": {
-    "ja": "1/24 TYPE-J9 グリフォンとオプションパーツセット（日曜のみ）",
-    "en": "1/24 TYPE-J9 Griffon and its option parts set (Sunday only).",
+    "ja": "日曜のみ。1/24 TYPE-J9 グリフォンとオプションパーツセット。",
+    "en": "Sunday only: 1/24 TYPE-J9 Griffon and its option parts set.",
     "posts": [
-      "2133234547575931209"
+      "2133432996468326756",
+      "2133234547575931209",
+      "2127127667698983246",
+      "2121944254406652195"
     ]
   },
   "4fe087418a": {
@@ -504,11 +533,12 @@
     ]
   },
   "5312a8e97e": {
-    "ja": "本好きの下剋上のローゼマイン、FGO葛飾北斎（制服姿）のレジンキット",
-    "en": "Resin kits of Rozemyne (Ascendance of a Bookworm) and FGO Katsushika Hokusai in uniform.",
+    "ja": "本好きの下剋上ローゼマインとFGO葛飾北斎のレジンキット。",
+    "en": "Resin kits of Rosemary from Honzuki no Gekokujo and Katsushika Hokusai from FGO.",
     "posts": [
       "2133041701703020633",
-      "2132969527013245277"
+      "2132969527013245277",
+      "2128276464823054546"
     ]
   },
   "5d28d984e2": {
@@ -550,19 +580,15 @@
     ]
   },
   "7d4c6e0752": {
-    "ja": "鳴潮の1/6リリー（替え表情パーツ付き）、ウマ娘の新作2点と再販4点、水着千咲の彩色展示など",
-    "en": "1/6 Lily (Wuthering Waves) with swappable faces, Umamusume figures (2 new, 4 reissues), and the painted swimsuit Chisaki.",
+    "ja": "ウマ娘の新作・再販フィギュアと1/6鳴潮リリーの新作。",
+    "en": "Umamusume new and reissue figures plus a new 1/6 Wuthering Waves Lily kit.",
     "posts": [
       "2133856086285537465",
       "2133497716357677107",
       "2133145786863251892",
       "2133142080860086640",
-      "2124133858434240858",
-      "2123980931858043138",
-      "2123028949265789198",
-      "2121936534408720608",
-      "2121832296034750685",
-      "2121576343167254571",
+      "2131366078492364973",
+      "2131321781260886519",
       "2121368219722396064",
       "2120087365419188292"
     ]
@@ -605,10 +631,21 @@
     ]
   },
   "c50efe4305": {
-    "ja": "幼女戦記Ⅱのターニャ桐生刺繍パーカー、アクスタ、第二〇三魔導大隊ワークシャツ（先行販売）",
-    "en": "Saga of Tanya II merch: embroidered zip hoodie, acrylic stand and workshirt, pre-sale at the booth.",
+    "ja": "幼女戦記Ⅱのターニャ桐生刺繍ワークシャツをコスパブースで先行販売。",
+    "en": "Youjo Senki II Tanya Kiryu-embroidered work shirt pre-sold at the Cospa booth.",
     "posts": [
-      "2133493947419034058"
+      "2133759155852972116",
+      "2133525087261479210",
+      "2133504380364271988",
+      "2133500197313351952",
+      "2133499945701519849",
+      "2133499694068445674",
+      "2133496711071031468",
+      "2133496530980270264",
+      "2133496330282819995",
+      "2133495364682682680",
+      "2133493947419034058",
+      "2133493400485945540"
     ]
   },
   "ca0619e39a": {
@@ -1120,6 +1157,172 @@
       "2132040076389646405",
       "2126130385176412577",
       "2124445930460160194"
+    ]
+  },
+  "6a95cab8c2": {
+    "ja": "1/1000アリゾナ級用ディティールアップパーツセット（当日版権）を出品予定",
+    "en": "Plans to sell a 1/1000 Arizona-class detail-up parts set (licensed on the day).",
+    "posts": [
+      "2132409368692007392",
+      "2130566922853040568",
+      "2126170011433861167"
+    ]
+  },
+  "7db0c7f977": {
+    "ja": "対魔忍幼稚園シリーズの新作3点（ユキカゼたん・凛子たん・不知火たん）",
+    "en": "Three new Taimanin Kindergarten figures: Yukikaze, Rinko and Shiranui.",
+    "posts": [
+      "2132068447437869165",
+      "2126625231569911870",
+      "2121537153931043186",
+      "2114232522695700612"
+    ]
+  },
+  "83c51a0433": {
+    "ja": "ブルトン・グリーザのソフビ指人形セット、ウルトラ怪獣指人形、ハメツ(天界)別ver.",
+    "en": "Bulton/Gließe soft vinyl finger puppet set, Ultra kaiju finger puppets and a Hametsu (Tenkai) variant.",
+    "posts": [
+      "2131303577104863489",
+      "2130652177375068466",
+      "2130285010486018483",
+      "2129537117076459725",
+      "2128069066250400144",
+      "2121151065764856258",
+      "2120177078201094511",
+      "2108072648010084827"
+    ]
+  },
+  "8dc573dff2": {
+    "ja": "円谷プロ許諾のメカゴモラ（ウルトラ銀河伝説外伝）デフォルメキット",
+    "en": "Deformed Mecha Gomora kit (Ultra Galaxy Legend Gaiden, Tsuburaya-licensed).",
+    "posts": [
+      "2130700521011105944"
+    ]
+  },
+  "ce50a28bb1": {
+    "ja": "ウルトラマンオメガのミコト（オオヘビヌシノミコト）レジンキット",
+    "en": "Mikoto (Oohebinushi no Mikoto) resin kit from Ultraman Omega.",
+    "posts": [
+      "2130986307845538178",
+      "2125272672217301027"
+    ]
+  },
+  "ef3b58b2ad": {
+    "ja": "許諾済みキット各種と幼女戦記（漫画版）再販品（最後）、日曜のみ出展",
+    "en": "Licensed kits plus the last Youjo Senki (manga) reissues; Sunday only.",
+    "posts": [
+      "2133892501094490254",
+      "2133557741771956632",
+      "2133189053940121970",
+      "2132832583348318444",
+      "2132117405245837733",
+      "2131898612569542729",
+      "2131668257912574374",
+      "2130249956267291108",
+      "2129372190114193417",
+      "2129172058366157158",
+      "2128132051585159435"
+    ]
+  },
+  "a7c3572fc0": {
+    "ja": "万象とオベサの研究個体を販売予定（調整中）",
+    "en": "Plans to sell Bansho and Obesa \"research specimens\" (still being adjusted).",
+    "posts": [
+      "2129160026401194281",
+      "2123544495262400791",
+      "2123544086665994520",
+      "2123183273430147444",
+      "2119632042938007830",
+      "2119334785206440313"
+    ]
+  },
+  "3d16b5c513": {
+    "ja": "幽霊をワンフェスで販売予定",
+    "en": "Plans to sell Ghost (幽霊) at WF.",
+    "posts": [
+      "2129246108945957010",
+      "2129217068264530225",
+      "2128881633889747019",
+      "2123398148139917383"
+    ]
+  },
+  "a499f8c511": {
+    "ja": "ひとくちサイズのミニチュア・ジオラマ完成品を展示販売",
+    "en": "Exhibits and sells bite-sized miniature diorama finished pieces.",
+    "posts": [
+      "2133164535670612253",
+      "2132852877546954828",
+      "2132487231294341141",
+      "2108581036708012382"
+    ]
+  },
+  "80fdbfc37d": {
+    "ja": "新作ファインモーション礼装（当日版権）。",
+    "en": "New Fine Motion formal-outfit kit (tojitsu hanken).",
+    "posts": [
+      "2133144574851969056"
+    ]
+  },
+  "932da1052d": {
+    "ja": "ほの暮しの庭のアメちゃんガレキ（パウダーと枝付き）を頒布。",
+    "en": "Distributes the Hono-kurashi no Niwa candy garage kit with diorama powder and twig.",
+    "posts": [
+      "2130287239439810638",
+      "2129230760544727502",
+      "2119395137038188732",
+      "2111961228105101735"
+    ]
+  },
+  "9beef2dad2": {
+    "ja": "ペンダントトップ再販3点と戌神ころねのキーチャーム。",
+    "en": "Three reissued pendant tops and a new Inugami Korone key charm.",
+    "posts": [
+      "2131566870490980652",
+      "2131037571157537253"
+    ]
+  },
+  "ac897db201": {
+    "ja": "ゲッP-XXと74式ロボの3Dプリント品を頒布。",
+    "en": "Distributes 3D-printed Getter P-XX and Type 74 Robo.",
+    "posts": [
+      "2128476721871819067"
+    ]
+  },
+  "b8336e4c2a": {
+    "ja": "不破さんの原型を展示（販売なし）。",
+    "en": "Exhibits the Fuwa-san prototype (not for sale).",
+    "posts": [
+      "2133835699346636957",
+      "2125559700087546319",
+      "2125558506296320210"
+    ]
+  },
+  "bcae60f91f": {
+    "ja": "ゴジラ対ヘドラポスターとヘドゴジ40cm再販。",
+    "en": "Godzilla vs Hedorah Poster kit and a reissue of the 40cm Hedo-Godzilla.",
+    "posts": [
+      "2133735537320325294",
+      "2133547115066606011",
+      "2133545891344826759",
+      "2130269947972788313"
+    ]
+  },
+  "cebf0050b5": {
+    "ja": "ウルトラマンティガのマノン星人ソフビ（22cm）を両日販売。",
+    "en": "Ultraman Tiga Manon-seijin sofubi (22cm) sold on both days.",
+    "posts": [
+      "2130299349389521010"
+    ]
+  },
+  "ddc5a2df45": {
+    "ja": "ラブライブ！スーパースター！！桜小路きな子の当日版権キット。",
+    "en": "Licensed kit of Sakurakoji Kinako from Love Live! Superstar!!.",
+    "posts": [
+      "2133876924674101505",
+      "2131237580171837855",
+      "2125428147416183119",
+      "2116097226179272839",
+      "2105626957639729468"
     ]
   }
 }

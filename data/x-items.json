@@ -8798,5 +8798,1390 @@
       "ja": "他イベント（トレフェスO／となモ）の許諾・お品書き告知。",
       "en": "Licence/menu notice for other events (TFO25 / Tonamo)."
     }
+  },
+  "2121218201199485414": {
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き・出展告知で、ワンフェス出品情報ではない。",
+      "en": "Menu or booth notice for Design Festa 64, not a WF2027 item."
+    }
+  },
+  "2112454598246179111": {
+    "items": [],
+    "summary": {
+      "ja": "ソフビQ向けの新作と再販の告知で、ワンフェス出品情報ではない。",
+      "en": "Soft vinyl Q event new work and reissues; not WF2027."
+    }
+  },
+  "2133876068193009947": {
+    "items": [],
+    "summary": {
+      "ja": "てづバ（12/19-20大阪）のお品書き。ワンフェス出品情報ではない。",
+      "en": "Menu for Tezuba (Osaka, Dec 19-20), not WF2027."
+    }
+  },
+  "2126524859195047958": {
+    "items": [],
+    "summary": {
+      "ja": "通販・店舗販売に関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Online or retail shop news; no WF2027 items."
+    }
+  },
+  "2128048271541326081": {
+    "items": [],
+    "summary": {
+      "ja": "通販・店舗販売に関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Online or retail shop news; no WF2027 items."
+    }
+  },
+  "2133785815310610727": {
+    "items": [],
+    "summary": {
+      "ja": "シカフェス21（12/19）のお品書き告知で、ワンフェス出品情報ではない。",
+      "en": "Menu notice for Shika Fes 21 on Dec 19; not WF2027."
+    }
+  },
+  "2133582207361122670": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2131731696995500513": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2121220997991088423": {
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き・出展告知で、ワンフェス出品情報ではない。",
+      "en": "Menu or booth notice for Design Festa 64, not a WF2027 item."
+    }
+  },
+  "2129246108945957010": {
+    "items": [],
+    "summary": {
+      "ja": "WTC（ワンダートイコンベンション）の購入制限と価格の告知で、ワンフェスではない。",
+      "en": "Purchase limits and price for Wonder Toy Convention, not WF2027."
+    }
+  },
+  "2129217068264530225": {
+    "items": [],
+    "summary": {
+      "ja": "WTCでの新作販売の告知で、ワンフェスではない。",
+      "en": "New item for Wonder Toy Convention, not WF2027."
+    }
+  },
+  "2128881633889747019": {
+    "items": [],
+    "summary": {
+      "ja": "WTCのお品書き告知で、ワンフェスではない。",
+      "en": "Menu notice for Wonder Toy Convention, not WF2027."
+    }
+  },
+  "2123398148139917383": {
+    "items": [
+      {
+        "name": "幽霊",
+        "note": "クリマ・ワンフェスで販売予定"
+      }
+    ],
+    "summary": {
+      "ja": "DEATH・幽霊のBASE抽選販売と、幽霊をクリマ・ワンフェスで販売予定。",
+      "en": "Lottery sales of DEATH/Ghost on BASE; Ghost also planned for WF."
+    }
+  },
+  "2122908016840478899": {
+    "items": [],
+    "summary": {
+      "ja": "通販・店舗販売に関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Online or retail shop news; no WF2027 items."
+    }
+  },
+  "2109408224076251340": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2118990661169066468": {
+    "items": [],
+    "summary": {
+      "ja": "ホビラン35の御礼と、次回は来年冬のワンフェスに出る旨の投稿。出品物は未定。",
+      "en": "Thanks after Hobby Round 35; says the next event is WF Winter, no items named."
+    }
+  },
+  "2116883628764594329": {
+    "items": [],
+    "summary": {
+      "ja": "ホビーラウンド35のお品書きで、ワンフェスではない。",
+      "en": "Hobby Round 35 menu, not WF2027."
+    }
+  },
+  "2108787687725617324": {
+    "items": [],
+    "summary": {
+      "ja": "カリフェス2026の価格訂正で、ワンフェスではない。",
+      "en": "Price correction for Kari Fes 2026, not WF2027."
+    }
+  },
+  "2108526747285369030": {
+    "items": [],
+    "summary": {
+      "ja": "カリフェス2026のお品書きで、ワンフェスではない。",
+      "en": "Menu for Kari Fes 2026, not WF2027."
+    }
+  },
+  "2132917284855493096": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2130566922853040568": {
+    "items": [
+      {
+        "name": "1/1000 アリゾナ級用ディティールアップパーツセット（当日版権）",
+        "note": "TFO25での販売は中止、ワンフェス2027冬で許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "アリゾナ級用ディティールアップパーツセットはTFO25中止、ワンフェス2027冬で当日版権許諾済み。",
+      "en": "Arizona-class detail-up set cancelled at TFO25; licensed for WF2027 Winter."
+    }
+  },
+  "2126170011433861167": {
+    "items": [],
+    "summary": {
+      "ja": "トレジャーフェスタ・オンライン25での当日版権許諾商品の一覧で、ワンフェスではない。",
+      "en": "Licensed item list for Treasure Festa Online 25, not WF2027."
+    }
+  },
+  "2133155558727589973": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの版権許諾が下りたとの報告。商品名は未公開で、土曜日中心の出展予定。",
+      "en": "Reports WF licence approval; item not named, mainly Saturday."
+    }
+  },
+  "2131936909501006225": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2126625231569911870": {
+    "items": [
+      {
+        "name": "対魔忍幼稚園 ユキカゼたん",
+        "note": "新作"
+      },
+      {
+        "name": "対魔忍幼稚園 凛子たん",
+        "note": "新作"
+      },
+      {
+        "name": "対魔忍幼稚園 不知火たん",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス2027冬で申請した版権が全て許諾され、対魔忍幼稚園シリーズ新作3点を出す。",
+      "en": "All applied licences approved; three new Taimanin Kindergarten figures for WF2027W."
+    }
+  },
+  "2121537153931043186": {
+    "items": [],
+    "summary": {
+      "ja": "創作イラスト・ストーリーの投稿で、出品情報ではない。",
+      "en": "Illustration/story post; no items."
+    }
+  },
+  "2122998907798200719": {
+    "items": [],
+    "summary": {
+      "ja": "となりのモケイフェスティバル10の出展告知で、ワンフェスではない。",
+      "en": "Notice for Tonari no Model Festival 10, not WF2027."
+    }
+  },
+  "2131303577104863489": {
+    "items": [
+      {
+        "name": "ウルトラマンZ ブルトン・グリーザ第一形態 ソフビ指人形セット（当日版権）",
+        "note": "塗装版と青系の未塗装キット版を販売"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス2027冬でブルトン・グリーザ第一形態のソフビ指人形セットが許諾された。",
+      "en": "Licence approved for a Bulton / Gließe form 1 soft vinyl finger puppet set at WF2027W."
+    }
+  },
+  "2130285010486018483": {
+    "items": [
+      {
+        "name": "ウルトラ怪獣 ソフビ指人形（当日版権）",
+        "note": "詳細は後日"
+      }
+    ],
+    "summary": {
+      "ja": "ウルトラ怪獣ソフビ指人形の当日版権が許諾された。",
+      "en": "Licence approved for Ultra kaiju soft vinyl finger puppets."
+    }
+  },
+  "2129537117076459725": {
+    "items": [
+      {
+        "name": "ハメツ(天界) 別バージョン",
+        "note": "ワンフェス向けに予定"
+      }
+    ],
+    "summary": {
+      "ja": "年内最後の通販告知。ハメツ天界の別verをワンフェスで予定。",
+      "en": "Last online sale of the year; a different Hametsu (Tenkai) version is planned for WF."
+    }
+  },
+  "2128069066250400144": {
+    "items": [
+      {
+        "name": "ハメツ(天界) 別バージョン",
+        "note": "ワンフェス向けに予定、左右にレジン製の羽"
+      }
+    ],
+    "summary": {
+      "ja": "ワンダートイコンベンションのお品書きで、ハメツ(天界)の別バージョンをワンフェスで予定。",
+      "en": "WTC menu; another Hametsu (Tenkai) version is planned for WF."
+    }
+  },
+  "2121151065764856258": {
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64の出展まとめ（ブース借用・販売内容）で、ワンフェス出品情報ではない。",
+      "en": "Design Festa 64 booth summary; not a WF2027 item."
+    }
+  },
+  "2120177078201094511": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス本申請を完了。許諾されれば怪獣の指人形を販売予定。",
+      "en": "Final WF application filed; will sell kaiju finger puppets if approved."
+    }
+  },
+  "2108072648010084827": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの申請結果の途中報告。出品物は不明。",
+      "en": "Interim WF application status; items not named."
+    }
+  },
+  "2130700521011105944": {
+    "items": [
+      {
+        "name": "メカゴモラ（ウルトラ銀河伝説外伝）キット",
+        "note": "手のひらサイズのデフォルメ、当日版権"
+      }
+    ],
+    "summary": {
+      "ja": "円谷プロの版権許諾を得て、デフォルメしたメカゴモラをキット化する。",
+      "en": "Licence approved to kit a deformed Mecha Gomora (Tsuburaya)."
+    }
+  },
+  "2131633395671216349": {
+    "items": [],
+    "summary": {
+      "ja": "HMJ大阪での出展告知で、ワンフェスではない。",
+      "en": "HMJ Osaka booth notice, not WF2027."
+    }
+  },
+  "2129043597936980171": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2128490923193761988": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2126948573774569841": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2126877937345712501": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2126522281971294683": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2125791547673461184": {
+    "items": [],
+    "summary": {
+      "ja": "通販・店舗販売に関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Online or retail shop news; no WF2027 items."
+    }
+  },
+  "2125165493460107462": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2120859380203782534": {
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き・出展告知で、ワンフェス出品情報ではない。",
+      "en": "Menu or booth notice for Design Festa 64, not a WF2027 item."
+    }
+  },
+  "2120477853515227338": {
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き・出展告知で、ワンフェス出品情報ではない。",
+      "en": "Menu or booth notice for Design Festa 64, not a WF2027 item."
+    }
+  },
+  "2120122321751203858": {
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き・出展告知で、ワンフェス出品情報ではない。",
+      "en": "Menu or booth notice for Design Festa 64, not a WF2027 item."
+    }
+  },
+  "2120075032902988165": {
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き・出展告知で、ワンフェス出品情報ではない。",
+      "en": "Menu or booth notice for Design Festa 64, not a WF2027 item."
+    }
+  },
+  "2130632175427195380": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2128795096347005251": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2126498477677187435": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2125202670910664739": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2118145595106029597": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2133352255671955564": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2132265553465405950": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2132060181525872891": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2131656865041752553": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2128260150280777870": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2133880195824472195": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2133135987303932354": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2131718687162012130": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2129501105029878094": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2129112399999595004": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2128418340976886227": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス2027冬に両日参加し、オリジナルと許諾キットを販売予定。",
+      "en": "Attends both days of WF2027W with originals and licensed kits; items unnamed."
+    }
+  },
+  "2128413819882086578": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2125167161048191466": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2124047935176622309": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2123953789594141028": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2123772682642870677": {
+    "items": [],
+    "summary": {
+      "ja": "制作進捗の投稿で、ワンフェス出品物は明示されていない。",
+      "en": "Work-in-progress post; no WF2027 item is named."
+    }
+  },
+  "2133164535670612253": {
+    "items": [],
+    "summary": {
+      "ja": "通販・店舗販売に関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Online or retail shop news; no WF2027 items."
+    }
+  },
+  "2132852877546954828": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2132487231294341141": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2129160026401194281": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2123544495262400791": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2123544086665994520": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2119632042938007830": {
+    "items": [
+      {
+        "name": "万象とオベサの研究個体",
+        "note": "瓶入りでも取り出しても楽しめる、調整中"
+      }
+    ],
+    "summary": {
+      "ja": "万象とオベサの研究個体をワンフェスで販売できるよう調整中。",
+      "en": "Adjusting the Bansho/Obesa research specimens for sale at WF."
+    }
+  },
+  "2133779010530455789": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2112901897812341158": {
+    "items": [],
+    "summary": {
+      "ja": "他イベントに関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Post about another event; no WF2027 items."
+    }
+  },
+  "2130986307845538178": {
+    "items": [
+      {
+        "name": "ミコト レジンキット（ウルトラマンオメガ 伝説蛇獣オオヘビヌシノミコト）",
+        "note": "全身可動"
+      }
+    ],
+    "summary": {
+      "ja": "ウルトラWF向け新作として、ミコト（ウルトラマンオメガ）レジンキットを製作。",
+      "en": "New Ultra WF kit: Mikoto resin kit from Ultraman Omega."
+    }
+  },
+  "2120841160340218351": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2128761228499570797": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2127311669651185794": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2123687800189161933": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2126523633149624816": {
+    "items": [],
+    "summary": {
+      "ja": "通販・店舗販売に関する投稿で、ワンフェス出品情報ではない。",
+      "en": "Online or retail shop news; no WF2027 items."
+    }
+  },
+  "2132415311349731786": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2129546400153370970": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2129098355825672246": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2122238245933068633": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2131550017894932497": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2131539622568325547": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2131537811899851139": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2131533222370820467": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2131530219068805618": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2130803181391396952": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2130795309672681723": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2130294309471785272": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2133189053940121970": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2130249956267291108": {
+    "items": [
+      {
+        "name": "幼女戦記（漫画版） 再販品",
+        "note": "今回で終売予定、日曜（2日目）のみ出展"
+      }
+    ],
+    "summary": {
+      "ja": "冬ワンフェス申請の版権が全て許諾。幼女戦記再販品は今回で終売、2日目のみ出展。",
+      "en": "All WF Winter licences approved; Youjo Senki reissues sold for the last time; Day 2 only."
+    }
+  },
+  "2129172058366157158": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2127172599688134893": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出品とは関係のない投稿。",
+      "en": "Unrelated post with no WF2027 items."
+    }
+  },
+  "2128522082640429374": {
+    "items": [],
+    "summary": {
+      "ja": "ガチャ等の1回500円に関する投稿。",
+      "en": "Post about a 500-yen single play."
+    }
+  },
+  "2124398909317698023": {
+    "items": [],
+    "summary": {
+      "ja": "ビックカメラでアイマス30MSを購入した話。",
+      "en": "Retail purchase chatter about an idolmaster 30MS kit at Bic Camera."
+    }
+  },
+  "2123022019931586653": {
+    "items": [],
+    "summary": {
+      "ja": "食事の感想。",
+      "en": "A meal impression post."
+    }
+  },
+  "2109596628877488145": {
+    "items": [],
+    "summary": {
+      "ja": "ソフビイベントSofviQ Vol.6の開催告知。",
+      "en": "Announcement of the SofviQ Vol.6 sofubi event."
+    }
+  },
+  "2131313605924852052": {
+    "items": [],
+    "summary": {
+      "ja": "当日版権の許諾を得た新作をチラ見せ。品名は未公開。",
+      "en": "Teases a newly licensed (tojitsu hanken) work; the item is not named."
+    }
+  },
+  "2124299264503509251": {
+    "items": [],
+    "summary": {
+      "ja": "マシーネンクリーガーの新作アイディアスケッチ。",
+      "en": "Idea sketch of a new Maschinen Krieger design; no event mentioned."
+    }
+  },
+  "2130117519247819068": {
+    "items": [],
+    "summary": {
+      "ja": "東京コミコンでのピコピコ ヘドラ販売告知。",
+      "en": "Announces the Pico Pico Hedorah sale at Tokyo Comic Con."
+    }
+  },
+  "2130117302830145678": {
+    "items": [],
+    "summary": {
+      "ja": "東京コミコン限定のTMNTピコピコ版の販売告知。",
+      "en": "Announces the Tokyo Comic Con exclusive TMNT x Pico Pico set."
+    }
+  },
+  "2124760215572648077": {
+    "items": [],
+    "summary": {
+      "ja": "TMNTピコピコ版のウェブストア発売告知。",
+      "en": "Announces the web store release of the TMNT Pico Pico set."
+    }
+  },
+  "2123662212636041477": {
+    "items": [],
+    "summary": {
+      "ja": "東京コミコン限定TMNTピコピコ版の告知。",
+      "en": "Announces the Tokyo Comic Con exclusive TMNT Pico Pico set."
+    }
+  },
+  "2122887546476831200": {
+    "items": [],
+    "summary": {
+      "ja": "TMNTピコピコ版の発売告知。",
+      "en": "Announces the release of the TMNT Pico Pico set."
+    }
+  },
+  "2118508399445066052": {
+    "items": [],
+    "summary": {
+      "ja": "ホビーラウンド35への出展告知。",
+      "en": "Announces exhibiting at Hobby Round 35."
+    }
+  },
+  "2132026095809798534": {
+    "items": [],
+    "summary": {
+      "ja": "12/31のプラモ交流会最終回の参加者募集。",
+      "en": "Recruits participants for the final 12/31 plastic model meetup."
+    }
+  },
+  "2133746651764506936": {
+    "items": [],
+    "summary": {
+      "ja": "当日版権制度についての意見。",
+      "en": "Opinion on the tojitsu hanken licensing system."
+    }
+  },
+  "2133725946285039898": {
+    "items": [],
+    "summary": {
+      "ja": "当日版権への批判に対する意見。",
+      "en": "Opinion on criticism of tojitsu hanken."
+    }
+  },
+  "2132849921099518090": {
+    "items": [],
+    "summary": {
+      "ja": "イベント案内を受け新作を検討中という話。",
+      "en": "Says new original work is needed given event guidelines; no item named."
+    }
+  },
+  "2132790103928086584": {
+    "items": [],
+    "summary": {
+      "ja": "トリッカルの再販はしない予定との話。",
+      "en": "Says a past kit will not be reissued; no WF item named."
+    }
+  },
+  "2120143579381391571": {
+    "items": [],
+    "summary": {
+      "ja": "冬WFの当日版権本申請を完了した報告。",
+      "en": "Reports completing the main tojitsu hanken application for WF Winter."
+    }
+  },
+  "2125514331827904595": {
+    "items": [],
+    "summary": {
+      "ja": "コミシティのお品書き。",
+      "en": "Menu for COMIC CITY, not WF."
+    }
+  },
+  "2125469920511340548": {
+    "items": [],
+    "summary": {
+      "ja": "COMIC CITY東京のお品書き。",
+      "en": "Menu for COMIC CITY Tokyo, not WF."
+    }
+  },
+  "2133796850960592974": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス当日版権が全て許諾された報告。品名は後日。",
+      "en": "Reports all WF tojitsu hanken approved; items to be shown later."
+    }
+  },
+  "2128778424248566094": {
+    "items": [],
+    "summary": {
+      "ja": "ドールアイ新色の納品告知。",
+      "en": "Announces a new doll eye color delivered to a shop."
+    }
+  },
+  "2122180638845677722": {
+    "items": [],
+    "summary": {
+      "ja": "夜トゥの予約完了の投稿。",
+      "en": "Chit-chat about a completed reservation."
+    }
+  },
+  "2121970084826804663": {
+    "items": [],
+    "summary": {
+      "ja": "予約日への期待の投稿。",
+      "en": "Chit-chat about a reservation day."
+    }
+  },
+  "2116055043862675846": {
+    "items": [],
+    "summary": {
+      "ja": "AKガーデン向けドールアイのお品書き。",
+      "en": "Menu of doll eyes for AK Garden, not WF."
+    }
+  },
+  "2123340517618618628": {
+    "items": [],
+    "summary": {
+      "ja": "1月発売のプラモ収納ケースの告知。",
+      "en": "Announces a storage case released in January."
+    }
+  },
+  "2119731729355125170": {
+    "items": [],
+    "summary": {
+      "ja": "無限ブラシヤスリの販売告知。",
+      "en": "Announces a sanding brush tool sold at retail."
+    }
+  },
+  "2129167007799181352": {
+    "items": [],
+    "summary": {
+      "ja": "ハセガワのキット予約の投稿。",
+      "en": "Post about reserving a Hasegawa kit."
+    }
+  },
+  "2130847820974624884": {
+    "items": [],
+    "summary": {
+      "ja": "東京コミコンでの帝都物語ソフビ販売告知。",
+      "en": "Announces Teito Monogatari jumbo sofubi at Tokyo Comic Con."
+    }
+  },
+  "2128722685836644496": {
+    "items": [],
+    "summary": {
+      "ja": "東京コミコン出展のお品書き。",
+      "en": "Menu for Tokyo Comic Con."
+    }
+  },
+  "2124672725876867155": {
+    "items": [],
+    "summary": {
+      "ja": "創作ソフビ決起集会のくじ引き告知。",
+      "en": "Announces a lottery at the Sofubi Kekkishuukai."
+    }
+  },
+  "2124664674948129031": {
+    "items": [],
+    "summary": {
+      "ja": "創作ソフビ決起集会の卓番告知。",
+      "en": "Table number for the Sofubi Kekkishuukai."
+    }
+  },
+  "2123367719718588888": {
+    "items": [],
+    "summary": {
+      "ja": "創作ソフビ決起集会の商品一覧。",
+      "en": "Product list for the Sofubi Kekkishuukai."
+    }
+  },
+  "2123026404686352390": {
+    "items": [],
+    "summary": {
+      "ja": "ハニーバニーの新作ワンオフ紹介。",
+      "en": "Introduces a new one-off Honey Bunny sofubi."
+    }
+  },
+  "2122598881829806579": {
+    "items": [],
+    "summary": {
+      "ja": "ハニーバニーの新作ワンオフ紹介。",
+      "en": "Introduces a new one-off Honey Bunny sofubi."
+    }
+  },
+  "2122234762140279227": {
+    "items": [],
+    "summary": {
+      "ja": "ハニーバニーの新作ワンオフ紹介。",
+      "en": "Introduces a new one-off Honey Bunny sofubi."
+    }
+  },
+  "2122221314878668979": {
+    "items": [],
+    "summary": {
+      "ja": "新作缶バッジの紹介。",
+      "en": "Introduces new handmade badges."
+    }
+  },
+  "2119257851130785989": {
+    "items": [],
+    "summary": {
+      "ja": "創作ソフビ決起集会への参加告知。",
+      "en": "Announces participation in the Sofubi Kekkishuukai."
+    }
+  },
+  "2118881881823596638": {
+    "items": [],
+    "summary": {
+      "ja": "ホビーラウンドの準備完了とくじ引き。",
+      "en": "Hobby Round preparation and lottery notice."
+    }
+  },
+  "2130072883930321094": {
+    "items": [],
+    "summary": {
+      "ja": "当日版権の許諾が下りていることへの感想。",
+      "en": "Comment that tojitsu hanken approvals are coming through."
+    }
+  },
+  "2133144574851969056": {
+    "items": [
+      {
+        "name": "ファインモーション 礼装（当日版権）",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "冬WFの許諾を得た新作はファインモーション礼装。",
+      "en": "Reports WF Winter licence granted; new work is Fine Motion in formal outfit."
+    }
+  },
+  "2120157032863105089": {
+    "items": [],
+    "summary": {
+      "ja": "当日版権の本申請を行った報告。",
+      "en": "Reports submitting the main tojitsu hanken application."
+    }
+  },
+  "2115444455310594112": {
+    "items": [],
+    "summary": {
+      "ja": "不許諾品のSNS投稿に関する公式のお達しについて。",
+      "en": "Comment on WF official notice about posting rejected items."
+    }
+  },
+  "2126575589590995449": {
+    "items": [],
+    "summary": {
+      "ja": "GWCオリオン17向けガレキの新作。",
+      "en": "New garage kit for GWC Orion 17, not WF."
+    }
+  },
+  "2126227923887853764": {
+    "items": [],
+    "summary": {
+      "ja": "GWCオリオン17向けガレキの新作。",
+      "en": "New garage kit for GWC Orion 17, not WF."
+    }
+  },
+  "2128498871680819513": {
+    "items": [],
+    "summary": {
+      "ja": "ドールアニマルWF向け金継ぎ少女の完成報告。",
+      "en": "Reports completing Kintsugi Girl for Doll Animal Winter Festival, not WF."
+    }
+  },
+  "2116289051397337513": {
+    "items": [],
+    "summary": {
+      "ja": "AKG30のお品書き。",
+      "en": "Menu for AK Garden 30, not WF."
+    }
+  },
+  "2114293873216454811": {
+    "items": [],
+    "summary": {
+      "ja": "AKG30向けキットの告知。",
+      "en": "Kit announcement for AK Garden 30, not WF."
+    }
+  },
+  "2107799447308574758": {
+    "items": [],
+    "summary": {
+      "ja": "ポータルサイト開設の告知。",
+      "en": "Announces opening of an online portal site."
+    }
+  },
+  "2130287239439810638": {
+    "items": [
+      {
+        "name": "ほの暮しの庭 アメちゃん ガレージキット",
+        "note": "緑パウダー2種と木の枝付属予定、ジオラマ制作可"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス向けアメちゃんガレキにジオラマ用パウダーと枝が付く予定。",
+      "en": "The candy garage kit for WF will include two green powders and a twig for dioramas."
+    }
+  },
+  "2129230760544727502": {
+    "items": [
+      {
+        "name": "ほの暮しの庭 アメちゃん ガレージキット"
+      }
+    ],
+    "summary": {
+      "ja": "ほの暮しの庭のアメちゃんの版権許諾を得て来年2月のワンフェスで頒布。",
+      "en": "Licence approved; the Hono-kurashi no Niwa candy garage kit will be distributed at WF in February."
+    }
+  },
+  "2119395137038188732": {
+    "items": [],
+    "summary": {
+      "ja": "当日版権本申請を済ませた報告。",
+      "en": "Reports submitting the main tojitsu hanken application for WF Winter."
+    }
+  },
+  "2129888857864958449": {
+    "items": [],
+    "summary": {
+      "ja": "ガチャの当選報告。",
+      "en": "Chit-chat about a gacha pull."
+    }
+  },
+  "2125186708400669183": {
+    "items": [],
+    "summary": {
+      "ja": "新作ソフビ「元祖メジェド神さま」の制作告知。",
+      "en": "Announces work on a new sofubi \"Ganso Medjed-sama\"."
+    }
+  },
+  "2124067684472307831": {
+    "items": [],
+    "summary": {
+      "ja": "創作ソフビ決起集会のお品書き。",
+      "en": "Menu for the Sofubi Kekkishuukai."
+    }
+  },
+  "2131566870490980652": {
+    "items": [
+      {
+        "name": "再販 ペンダントトップ",
+        "qty": "3点",
+        "note": "ホロライブ"
+      },
+      {
+        "name": "ニコニコな戌神ころね キーチャーム",
+        "note": "ホロライブ、新作"
+      }
+    ],
+    "summary": {
+      "ja": "当日版権許諾を得て、再販ペンダントトップ3点ところねキーチャームを作成。",
+      "en": "Licence approved; reissue of 3 pendant tops plus a new Korone key charm."
+    }
+  },
+  "2130980722739745218": {
+    "items": [],
+    "summary": {
+      "ja": "アメイジング商店街でのお品書き。",
+      "en": "Menu for Amazing Shotengai, not WF."
+    }
+  },
+  "2124796934837895573": {
+    "items": [],
+    "summary": {
+      "ja": "コンテスト向け新作とリベット作業の話。",
+      "en": "Mentions a contest piece and rivet work; no WF item."
+    }
+  },
+  "2128476721871819067": {
+    "items": [
+      {
+        "name": "ゲッP-XX（当日版権）",
+        "note": "PLA製FDM 3Dプリント品、別途市販関節パーツが必要"
+      },
+      {
+        "name": "74式ロボ（当日版権）",
+        "note": "PLA製FDM 3Dプリント品、別途市販関節パーツが必要"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス初出展、ゲッP-XXと74式ロボの当日版権本許諾を取得。",
+      "en": "First WF exhibit; main licence granted for Getter P-XX and Type 74 Robo."
+    }
+  },
+  "2133835699346636957": {
+    "items": [
+      {
+        "name": "不破さん 原型展示",
+        "note": "展示のみ・販売なし"
+      }
+    ],
+    "summary": {
+      "ja": "不破さんの原型をWF2027Wで展示（販売なし）。",
+      "en": "Fuwa-san prototype will be displayed at WF2027 Winter (not for sale)."
+    }
+  },
+  "2125558506296320210": {
+    "items": [],
+    "summary": {
+      "ja": "仕事の合間に新作を作り始める予定の話。",
+      "en": "Plans to start new work after commissions; no WF item."
+    }
+  },
+  "2133735537320325294": {
+    "items": [],
+    "summary": {
+      "ja": "当日版権への見解。",
+      "en": "Opinion on tojitsu hanken wording."
+    }
+  },
+  "2133547115066606011": {
+    "items": [],
+    "summary": {
+      "ja": "忠臣蔵映像作品の雑談。",
+      "en": "Chit-chat about Chushingura films."
+    }
+  },
+  "2133545891344826759": {
+    "items": [],
+    "summary": {
+      "ja": "当日版権を巡る言説への感想。",
+      "en": "Comment on discourse about tojitsu hanken."
+    }
+  },
+  "2130269947972788313": {
+    "items": [
+      {
+        "name": "ゴジラ対ヘドラ ポスター（当日版権）"
+      },
+      {
+        "name": "ヘドゴジ 40cm",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "冬ワンフェスでゴジラ対ヘドラポスターが許諾、ヘドゴジ40cmも再販OK。",
+      "en": "Godzilla vs Hedorah Poster licensed for WF Winter; 40cm Hedo-Godzilla reissue also approved."
+    }
+  },
+  "2130299349389521010": {
+    "items": [
+      {
+        "name": "ウルトラマンティガ 第37話「花」 マノン星人（ちな坊付き）",
+        "note": "ソフビ、全長22cm、6パーツ、両日"
+      }
+    ],
+    "summary": {
+      "ja": "ウルトラマンティガ第37話のマノン星人ソフビの当日版権許諾、両日販売。",
+      "en": "Licence granted for Ultraman Tiga ep. 37 Manon-seijin sofubi, sold on both days."
+    }
+  },
+  "2132989416365085054": {
+    "items": [],
+    "summary": {
+      "ja": "お面の新作を制作中。",
+      "en": "WIP of a new mask; no event."
+    }
+  },
+  "2120398770651480367": {
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き。",
+      "en": "Menu for Design Festa 64, not WF."
+    }
+  },
+  "2133876924674101505": {
+    "items": [],
+    "summary": {
+      "ja": "当日版権への見解。",
+      "en": "Opinion on tojitsu hanken discourse."
+    }
+  },
+  "2131237580171837855": {
+    "items": [
+      {
+        "name": "ラブライブ！スーパースター！！ 桜小路きな子（当日版権）"
+      }
+    ],
+    "summary": {
+      "ja": "ラブライブ！スーパースター！！桜小路きな子の当日版権許諾。",
+      "en": "Licence granted for Love Live! Superstar!! Sakurakoji Kinako."
+    }
+  },
+  "2125428147416183119": {
+    "items": [],
+    "summary": {
+      "ja": "トレフェスのAI生成物扱いの話。",
+      "en": "Comment on Trefes AI-generation rules."
+    }
+  },
+  "2116097226179272839": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス2027冬の予備版権通過と本申請完了。",
+      "en": "Preliminary licence passed and main application done for WF2027 Winter; items to be announced after New Year."
+    }
+  },
+  "2105626957639729468": {
+    "items": [],
+    "summary": {
+      "ja": "玩具の予約と改造遊びの話。",
+      "en": "Chit-chat about toy reservations."
+    }
+  },
+  "2131675301839274116": {
+    "items": [],
+    "summary": {
+      "ja": "きのこまつりの衣装・小物紹介。",
+      "en": "Introduces items for the Kinoko Matsuri sale."
+    }
+  },
+  "2131653808136863967": {
+    "items": [],
+    "summary": {
+      "ja": "きのこまつりの小物紹介。",
+      "en": "Introduces items for the Kinoko Matsuri sale."
+    }
+  },
+  "2120359316679200951": {
+    "items": [],
+    "summary": {
+      "ja": "価格への一言。",
+      "en": "One-line remark about a price."
+    }
+  },
+  "2121119808095912268": {
+    "items": [],
+    "summary": {
+      "ja": "デザフェスでの新作先行展示告知。",
+      "en": "Announces a new work previewed at Design Festa."
+    }
+  },
+  "2116673968606498910": {
+    "items": [],
+    "summary": {
+      "ja": "ヨシダフェスVol.2の発送完了報告。",
+      "en": "Reports shipping complete for Yoshida Fes Vol.2."
+    }
+  },
+  "2126608232085078174": {
+    "items": [],
+    "summary": {
+      "ja": "GWCオリオン17のお品書き。",
+      "en": "Menu for GWC Orion 17, not WF."
+    }
+  },
+  "2133091106145681667": {
+    "items": [],
+    "summary": {
+      "ja": "購入したセーターなどの雑談。",
+      "en": "Chit-chat about purchases."
+    }
+  },
+  "2131610366463574194": {
+    "items": [],
+    "summary": {
+      "ja": "購入した小物の雑談。",
+      "en": "Chit-chat about a purchase."
+    }
+  },
+  "2129186786736005457": {
+    "items": [],
+    "summary": {
+      "ja": "昆虫ソフビ抽選販売の告知。",
+      "en": "Announces a lottery sale of insect sofubi."
+    }
   }
 }
