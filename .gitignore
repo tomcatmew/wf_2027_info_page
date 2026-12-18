@@ -48,3 +48,6 @@ next-env.d.ts
 
 # tesseract.js language data cache
 *.traineddata
+
+# raw X harvest data (local only)
+/x-raw/

@@ -17,13 +17,14 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/exhibitors
   if (!e || !isLocale(lang)) return {};
   const cats = e.cats.map((c) => CATEGORIES[c]?.[lang] ?? c).join(" / ");
   const where = e.booth ? `${translate(lang, "card.booth")} ${e.booth}` : `${ZONES[e.zone][lang]} · ${DAYS[e.days][lang]}`;
-  const description = [pick(lang, e.desc), `${where} · ${cats}`, e.titles?.length ? `#${e.titles.join(" #")}` : ""].filter(Boolean).join(" — ");
-  const image = e.image ?? e.past?.find((p) => p.image)?.image;
+  const sells = pick(lang, e.sells);
+  const description = [sells || pick(lang, e.desc), `${where} · ${cats}`, e.titles?.length ? `#${e.titles.join(" #")}` : ""].filter(Boolean).join(" — ");
+  const image = e.thumb ? `${e.thumb.src}?name=medium` : (e.image ?? e.past?.find((p) => p.image)?.image);
   return {
     title: e.name,
     description,
     alternates: { languages: { ja: `/ja/exhibitors/${e.id}`, en: `/en/exhibitors/${e.id}` } },
-    openGraph: { title: e.name, description, ...(image ? { images: [{ url: image, width: 787, height: 630 }] } : {}) },
+    openGraph: { title: e.name, description, ...(image ? { images: [{ url: image }] } : {}) },
   };
 }
 

@@ -1,0 +1,285 @@
+// WF2027 Navi – X harvester, injected into a logged-in https://x.com tab by the browser automation tool.
+//
+// It never calls X's APIs itself: it drives X's own web app (search box suggestions, in-app search
+// navigation + scrolling) and captures the responses X's app receives. Results are posted to a local
+// receiver window (scripts/x-browser/receiver.mjs) that writes them to disk.
+//
+// Usage (from the automation tool, in the x.com tab):
+//   1. run this file's contents
+//   2. click the orange "Open WF2027 data receiver" button (needs a real click for the popup)
+//   3. window.__wf.runPlan()            // reads plan.json from the receiver and runs it
+//   4. poll JSON.stringify(window.__wf.status) until status.done
+//
+// Keep the tab in the foreground: X only issues suggestion requests and loads more results while visible.
+(() => {
+  const ALLOWED = 'TomCat_Chan'; // the only account this harvester may run on
+  const ORIGIN = 'http://127.0.0.1:8787';
+  window.__wf = window.__wf || {};
+  const W = window.__wf;
+  W.sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  W.inbox = W.inbox || [];
+  W.rate = W.rate || {};
+  W.acks = W.acks || {};
+  W.got = W.got || {};
+  W.waiters = W.waiters || [];
+  W.status = W.status || { done: false };
+
+  W.account = () => {
+    const el = document.querySelector('[data-testid="SideNav_AccountSwitcher_Button"]');
+    const m = el && el.innerText.match(/@([A-Za-z0-9_]{1,15})/);
+    return m ? m[1] : null;
+  };
+  W.guard = () => {
+    const a = W.account();
+    if (a && a !== ALLOWED) {
+      W.status.stopped = 'wrong account: ' + a;
+      W.status.running = false;
+      return false;
+    }
+    return true;
+  };
+
+  // ---- capture X's own responses ----
+  if (!W.respHooked) {
+    const opOf = (url) => {
+      try {
+        const u = new URL(url, location.origin);
+        if (!u.pathname.includes('/i/api/')) return null;
+        return u.pathname.includes('/graphql/') ? u.pathname.split('/graphql/')[1].split('/')[1] : u.pathname.replace('/i/api/', '');
+      } catch (e) {
+        return null;
+      }
+    };
+    const keep = new Set(['SearchTimeline', '1.1/search/typeahead.json']);
+    const push = (op, url, status, hget, text) => {
+      W.rate[op] = { remaining: hget('x-rate-limit-remaining'), limit: hget('x-rate-limit-limit'), reset: hget('x-rate-limit-reset'), status };
+      if (!keep.has(op)) return;
+      let json = null, vars = null, q = null;
+      try { json = JSON.parse(text); } catch (e) {}
+      try { const u = new URL(url, location.origin); vars = JSON.parse(u.searchParams.get('variables')); q = u.searchParams.get('q'); } catch (e) {}
+      W.inbox.push({ op, status, vars, q, json, at: Date.now() });
+      if (W.inbox.length > 200) W.inbox.splice(0, W.inbox.length - 200);
+    };
+    const O = XMLHttpRequest.prototype;
+    const oOpen = O.open, oSend = O.send;
+    O.open = function (m, url) { this.__wfu = url; return oOpen.apply(this, arguments); };
+    O.send = function () {
+      const x = this, url = x.__wfu, op = url && opOf(url);
+      if (op) x.addEventListener('load', () => { try { push(op, url, x.status, (h) => x.getResponseHeader(h), x.responseText); } catch (e) {} });
+      return oSend.apply(this, arguments);
+    };
+    const oFetch = window.fetch;
+    window.fetch = async function (input, init) {
+      const res = await oFetch.apply(this, arguments);
+      try {
+        const url = typeof input === 'string' ? input : input.url;
+        const op = opOf(url);
+        if (op) res.clone().text().then((t) => push(op, url, res.status, (h) => res.headers.get(h), t)).catch(() => {});
+      } catch (e) {}
+      return res;
+    };
+    window.addEventListener('message', (e) => {
+      if (e.origin !== ORIGIN || !e.data) return;
+      if (e.data.ack) W.acks[e.data.ack] = e.data.ok;
+      if (e.data.got) W.got[e.data.got] = e.data.data;
+    });
+    W.respHooked = true;
+  }
+  // Resolve waiters as soon as a matching response arrives (no polling: works in background tabs too).
+  if (W.inbox.push === Array.prototype.push) {
+    W.inbox.push = function (...items) {
+      const r = Array.prototype.push.apply(this, items);
+      for (const it of items) for (const w of W.waiters.slice()) if (w.pred(it)) { W.waiters.splice(W.waiters.indexOf(w), 1); w.resolve(it); }
+      return r;
+    };
+  }
+  W.waitEvent = (pred, ms) => new Promise((resolve) => {
+    const hit = W.inbox.find(pred);
+    if (hit) return resolve(hit);
+    const w = { pred, resolve };
+    W.waiters.push(w);
+    setTimeout(() => { const i = W.waiters.indexOf(w); if (i >= 0) { W.waiters.splice(i, 1); resolve(null); } }, ms);
+  });
+  W.waitFor = async (fn, ms) => { const end = Date.now() + ms; while (Date.now() < end) { const v = fn(); if (v) return v; await W.sleep(150); } return null; };
+
+  // ---- local receiver window ----
+  // Re-attach to an already open receiver window (opening a new one needs the button click below).
+  if (!W.recv || W.recv.closed) {
+    try { W.recv = window.open('', 'wfrecv'); } catch (e) {}
+    try { if (W.recv && W.recv.location.href === 'about:blank') { W.recv.close(); W.recv = null; } } catch (e) { /* cross-origin: it is the receiver */ }
+  }
+  W.send = (name, data, append) => W.recv && !W.recv.closed && W.recv.postMessage({ name, data, append: !!append }, ORIGIN);
+  W.get = async (file) => {
+    W.got[file] = undefined;
+    W.recv.postMessage({ get: file }, ORIGIN);
+    for (let i = 0; i < 60 && W.got[file] === undefined; i++) await W.sleep(200);
+    return W.got[file];
+  };
+  if (!document.getElementById('wf-recv-btn')) {
+    const b = document.createElement('button');
+    b.id = 'wf-recv-btn';
+    b.textContent = 'Open WF2027 data receiver';
+    b.style.cssText = 'position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:999999;padding:14px 22px;font:bold 16px system-ui;background:#f97316;color:#fff;border:0;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.3);cursor:pointer';
+    b.onclick = () => {
+      W.recv = window.open(ORIGIN + '/receiver.html', 'wfrecv', 'width=520,height=420');
+      b.textContent = W.recv ? 'Receiver opened ✓' : 'Popup blocked';
+      if (W.recv) setTimeout(() => b.remove(), 1500);
+    };
+    document.body.appendChild(b);
+  }
+
+  // ---- page helpers ----
+  W.go = (path) => { history.pushState({}, '', path); window.dispatchEvent(new PopStateEvent('popstate', { state: {} })); };
+  W.typeIn = async (text) => {
+    const input = document.querySelector('input[data-testid="SearchBox_Search_Input"]');
+    if (!input) return false;
+    input.focus();
+    const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
+    set.call(input, '');
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+    set.call(input, text);
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+    return true;
+  };
+  W.readTypeaheadDom = () => {
+    const lb = document.querySelector('[role="listbox"]');
+    if (!lb) return [];
+    return [...lb.querySelectorAll('[data-testid="TypeaheadUser"]')].map((el) => {
+      const t = el.innerText.replace(/\s+/g, ' ').trim();
+      const m = t.match(/^(.*)\s@([A-Za-z0-9_]{1,15})$/) || t.match(/^(.*?)\s*@([A-Za-z0-9_]{1,15})\b/);
+      const img = el.querySelector('img');
+      return m ? { h: m[2], n: m[1].trim(), id: null, v: false, img: img ? img.src.replace('_normal', '_200x200').split('?')[0] : undefined } : null;
+    }).filter(Boolean);
+  };
+  W.userOf = (ur) => {
+    const r = ur && (ur.result || ur);
+    if (!r) return null;
+    const c = r.core || {}, l = r.legacy || {};
+    return { id: r.rest_id, handle: c.screen_name || l.screen_name, name: c.name || l.name, bio: l.description || (r.profile_bio && r.profile_bio.description) || '', avatar: ((r.avatar && r.avatar.image_url) || l.profile_image_url_https || '').replace('_normal', '_200x200'), followers: l.followers_count };
+  };
+  W.tweetOf = (tr) => {
+    let t = tr && (tr.result || tr);
+    if (!t) return null;
+    if (t.__typename === 'TweetWithVisibilityResults') t = t.tweet;
+    if (!t || !t.legacy) return null;
+    const L = t.legacy, u = W.userOf(t.core && t.core.user_results);
+    let text = (t.note_tweet && t.note_tweet.note_tweet_results && t.note_tweet.note_tweet_results.result && t.note_tweet.note_tweet_results.result.text) || L.full_text || '';
+    const ms = (L.extended_entities && L.extended_entities.media) || [];
+    for (const m of ms) text = text.replace(m.url, '');
+    for (const x of (L.entities && L.entities.urls) || []) text = text.replace(x.url, x.expanded_url);
+    const q = t.quoted_status_result ? W.tweetOf(t.quoted_status_result) : null;
+    return { id: t.rest_id, user: u, text: text.trim(), createdAt: L.created_at, media: ms.map((m) => ({ type: m.type, url: (m.media_url_https || '').split('?')[0], w: m.original_info && m.original_info.width, h: m.original_info && m.original_info.height })), rt: !!L.retweeted_status_result, reply: L.in_reply_to_screen_name || null, sensitive: !!L.possibly_sensitive, likes: L.favorite_count, rts: L.retweet_count, views: t.views && t.views.count, quoted: q ? { id: q.id, handle: q.user && q.user.handle, text: q.text.slice(0, 300), media: q.media } : undefined };
+  };
+  W.parseTimeline = (json) => {
+    const out = { tweets: [], users: [], bottom: null };
+    const walk = (o) => {
+      if (!o || typeof o !== 'object') return;
+      if (Array.isArray(o)) { o.forEach(walk); return; }
+      if (typeof o.entryId === 'string' && o.entryId.startsWith('cursor-bottom')) out.bottom = (o.content && o.content.value) || out.bottom;
+      if (o.cursorType === 'Bottom' && o.value) out.bottom = o.value;
+      if (o.tweet_results) { const t = W.tweetOf(o.tweet_results); if (t) out.tweets.push(t); return; }
+      if (o.user_results && o.itemType === 'TimelineUser') { const u = W.userOf(o.user_results); if (u) out.users.push(u); return; }
+      for (const k in o) walk(o[k]);
+    };
+    walk(json);
+    return out;
+  };
+
+  // ---- jobs ----
+  W.runTypeahead = async (list, st) => {
+    let batch = [];
+    const flush = () => { if (batch.length) { W.send('typeahead', batch, true); batch = []; } };
+    for (let i = st.taDone || 0; i < list.length && st.running; i++) {
+      if (!W.guard()) break;
+      const d = list[i];
+      let users = null, ok = false;
+      for (let a = 0; a < 2 && users === null && st.running; a++) {
+        W.inbox.length = 0;
+        const p = W.waitEvent((x) => x.op.includes('typeahead') && (x.q || '').trim() === d.q.trim(), 6000);
+        if (!(await W.typeIn(d.q))) { await W.sleep(2000); continue; }
+        const resp = await Promise.race([p, W.sleep(2800).then(() => null)]);
+        if (resp && resp.status === 200) {
+          users = ((resp.json && resp.json.users) || []).map((u) => ({ h: u.screen_name, n: u.name, id: u.id_str, v: !!(u.verified || u.is_blue_verified || u.ext_is_blue_verified), img: (u.profile_image_url_https || '').replace('_normal', '_200x200') }));
+          ok = true;
+        } else if (resp && resp.status !== 200) {
+          st.pauses = (st.pauses || 0) + 1; flush(); await W.sleep(180000);
+        } else {
+          const input = document.querySelector('input[data-testid="SearchBox_Search_Input"]');
+          if (input && input.value === d.q) { users = W.readTypeaheadDom(); ok = true; }
+        }
+      }
+      batch.push({ id: d.id, q: d.q, ok, users: (users || []).slice(0, 8) });
+      st.taDone = i + 1;
+      if (batch.length >= 25) flush();
+      await W.sleep(200);
+    }
+    flush();
+  };
+  W.rlWait = async (st) => {
+    const rl = W.rate['SearchTimeline'];
+    if (rl && rl.remaining !== null && +rl.remaining <= 2 && rl.reset) {
+      const ms = +rl.reset * 1000 - Date.now() + 5000;
+      if (ms > 0) { st.waitingUntil = Date.now() + ms; await W.sleep(ms); st.waitingUntil = null; }
+    }
+  };
+  W.harvest = async (query, maxPages, tag, st) => {
+    const seen = new Set();
+    let pages = 0, empty = 0;
+    W.inbox.length = 0;
+    await W.rlWait(st);
+    if (!W.guard()) return { query, stopped: true };
+    W.go('/search?q=' + encodeURIComponent(query) + '&src=typed_query&f=live');
+    const want = (x) => x.op === 'SearchTimeline' && !x.used && x.vars && x.vars.rawQuery === query;
+    while (pages < maxPages && st.running) {
+      let resp = await W.waitEvent(want, 15000);
+      for (let k = 0; !resp && k < 3; k++) {
+        window.scrollBy(0, -400); await W.sleep(300);
+        window.scrollTo(0, document.body.scrollHeight);
+        resp = await W.waitEvent(want, 8000);
+      }
+      if (!resp) break;
+      resp.used = true;
+      if (resp.status === 429) { st.r429 = (st.r429 || 0) + 1; await W.rlWait(st); await W.sleep(60000); window.scrollTo(0, document.body.scrollHeight); continue; }
+      const p = W.parseTimeline(resp.json);
+      const fresh = p.tweets.filter((t) => !seen.has(t.id));
+      fresh.forEach((t) => seen.add(t.id));
+      if (fresh.length) W.send('search', { tag, query, page: pages, tweets: fresh }, true);
+      pages++; st.pages = (st.pages || 0) + 1; st.tweets = (st.tweets || 0) + fresh.length;
+      empty = fresh.length ? 0 : empty + 1;
+      if (empty >= 2 || !p.bottom) break;
+      if (!W.guard()) break;
+      await W.rlWait(st);
+      await W.sleep(1800 + Math.random() * 1200);
+      window.scrollTo(0, document.body.scrollHeight);
+    }
+    return { query, pages, tweets: seen.size };
+  };
+
+  /** Run plan.json (served by the receiver): { typeahead: [{id,q}], searches: [[query, maxPages, tag]] }. */
+  W.runPlan = async () => {
+    if (W.status.running) return 'already running';
+    const plan = await W.get('plan.json');
+    if (!plan) { W.status = { done: true, error: 'no plan.json from receiver' }; return W.status.error; }
+    const st = (W.status = { running: true, done: false, startedAt: Date.now(), account: W.account(), taTotal: (plan.typeahead || []).length, taDone: 0, searchTotal: (plan.searches || []).length, searchDone: 0, pages: 0, tweets: 0 });
+    (async () => {
+      try {
+        if (!W.guard()) return;
+        await W.runTypeahead(plan.typeahead || [], st);
+        for (const [q, max, tag] of plan.searches || []) {
+          if (!st.running || !W.guard()) break;
+          st.current = q.slice(0, 80);
+          try { await W.harvest(q, max, tag, st); } catch (e) { st.lastError = String(e); }
+          st.searchDone++;
+          if (st.searchDone % 5 === 0) W.send('status', st);
+          await W.sleep(2500);
+        }
+      } finally {
+        st.running = false; st.done = true; st.doneAt = Date.now();
+        W.send('status', st);
+      }
+    })();
+    return 'started';
+  };
+  W.ready = true;
+  return { ready: true, account: W.account(), receiver: !!(W.recv && !W.recv.closed) };
+})();

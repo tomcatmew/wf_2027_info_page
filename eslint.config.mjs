@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Browser script injected into x.com (plain JS, different conventions)
+    "scripts/x-browser/**",
   ]),
 ]);
 

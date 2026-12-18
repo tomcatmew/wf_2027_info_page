@@ -9,6 +9,7 @@ export function Hero({ lang, data }: { lang: Locale; data: PublicData }) {
   const t = (k: Parameters<typeof translate>[1], v?: Record<string, string | number>) => translate(lang, k, v);
   const active = data.exhibitors.filter((e) => !e.withdrawn);
   const withX = active.filter((e) => e.x?.length || e.xAuto?.length).length;
+  const withSale = active.filter((e) => e.wfPosts?.some((p) => p.kind === "sale" || p.kind === "license")).length;
   const withPast = active.filter((e) => e.past?.length).length;
   const fmtDate = (iso: string) =>
     new Date(iso).toLocaleDateString(lang === "ja" ? "ja-JP" : "en-US", { timeZone: "Asia/Tokyo", month: "short", day: "numeric" });
@@ -41,15 +42,15 @@ export function Hero({ lang, data }: { lang: Locale; data: PublicData }) {
                 <div className="text-xs text-white/75">{t("stats.exhibitors")}</div>
               </a>
               <NewUpdatedStats fallbackNew={0} fallbackUpdated={0} />
-              <a href={`/${lang}?status=hasX`} className="rounded-2xl bg-white/10 px-4 py-3 ring-1 ring-white/15 transition hover:bg-white/15">
-                <div className="text-2xl font-black tabular-nums">{withX.toLocaleString()}</div>
-                <div className="text-xs text-white/75">{t("stats.withX")}</div>
+              <a href={`/${lang}?status=sale&sort=posts`} className="rounded-2xl bg-white/10 px-4 py-3 ring-1 ring-white/15 transition hover:bg-white/15">
+                <div className="text-2xl font-black tabular-nums">{withSale.toLocaleString()}</div>
+                <div className="text-xs text-white/75">{t("stats.sale")}</div>
               </a>
             </div>
             <p className="hidden text-xs text-white/70 sm:block">
               {lang === "ja"
-                ? `${withPast.toLocaleString()}件は過去のWF（2026冬・夏）公式出展情報（画像・版権タイトル）付き`
-                : `${withPast.toLocaleString()} exhibitors include official info (images, licensed titles) from past WFs (2026 Winter/Summer)`}
+                ? `X登録 ${withX.toLocaleString()}件・過去WF公式情報 ${withPast.toLocaleString()}件・頒布情報はXの投稿から毎日自動収集`
+                : `${withX.toLocaleString()} with X accounts · ${withPast.toLocaleString()} with past-WF info · sale info collected daily from X posts`}
             </p>
           </div>
         </div>

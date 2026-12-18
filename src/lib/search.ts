@@ -17,7 +17,10 @@ export interface IndexedExhibitor extends Exhibitor {
   _boothKey: number;
   _halls: number[];
   _hasImage: boolean;
-  _cover?: { src: string; kind: "official" | "past" | "avatar"; event?: string };
+  _cover?: { src: string; kind: "product" | "official" | "past" | "avatar"; event?: string };
+  _hasSale: boolean;
+  _latestPost?: string;
+  _prices: string[];
 }
 
 export function hallsOf(e: Exhibitor): number[] {
@@ -43,7 +46,13 @@ export function computeLabels(e: Exhibitor, baselineDate: string, now = Date.now
   return { isNew, isUpdated };
 }
 
+/** Small/large variants of an X media URL. */
+export function xImg(url: string, size: "small" | "medium" | "large" = "small"): string {
+  return /pbs\.twimg\.com\/media\//.test(url) ? `${url.split("?")[0]}?name=${size}` : url;
+}
+
 export function coverOf(e: Exhibitor): IndexedExhibitor["_cover"] {
+  if (e.thumb) return { src: xImg(e.thumb.src, "small"), kind: "product" };
   if (e.image) return { src: e.image, kind: "official" };
   const past = e.past?.find((p) => p.image);
   if (past?.image) return { src: past.image, kind: "past", event: past.event };
@@ -71,13 +80,20 @@ export function indexExhibitors(list: Exhibitor[], baselineDate: string): Indexe
         e.booth,
         e.website,
         e.webAuto?.url,
+        e.sells?.ja,
+        e.sells?.en,
+        ...(e.wfPosts ?? []).flatMap((p) => [p.text.slice(0, 300), ...(p.items ?? []).map((i) => i.name)]),
       ]
         .filter(Boolean)
         .join(" "),
     );
     const cover = coverOf(e);
+    const salePosts = (e.wfPosts ?? []).filter((p) => p.kind === "sale" || p.kind === "license");
     return {
       ...e,
+      _hasSale: salePosts.length > 0,
+      _latestPost: e.wfPosts?.[0]?.createdAt,
+      _prices: [...new Set(salePosts.flatMap((p) => p.items?.map((i) => i.price).filter(Boolean) as string[] ?? p.prices ?? []))].slice(0, 3),
       _hay: hay,
       _isNew: isNew,
       _isUpdated: isUpdated,
@@ -89,11 +105,11 @@ export function indexExhibitors(list: Exhibitor[], baselineDate: string): Indexe
   });
 }
 
-export type SortKey = "official" | "name" | "booth" | "updated" | "added" | "followers" | "random";
-export const SORT_KEYS: SortKey[] = ["official", "booth", "updated", "added", "name", "followers", "random"];
+export type SortKey = "official" | "posts" | "name" | "booth" | "updated" | "added" | "followers" | "random";
+export const SORT_KEYS: SortKey[] = ["official", "posts", "booth", "updated", "added", "name", "followers", "random"];
 
-export type StatusKey = "new" | "updated" | "hasX" | "hasWeb" | "hasImage" | "past" | "favorites";
-export const STATUS_KEYS: StatusKey[] = ["new", "updated", "favorites", "hasX", "hasWeb", "hasImage", "past"];
+export type StatusKey = "new" | "updated" | "sale" | "hasX" | "hasWeb" | "hasImage" | "past" | "favorites";
+export const STATUS_KEYS: StatusKey[] = ["sale", "new", "updated", "favorites", "hasX", "hasWeb", "hasImage", "past"];
 
 export interface Filters {
   q: string;
@@ -202,6 +218,7 @@ export function matchFilters(list: IndexedExhibitor[], f: Filters, favorites: Se
       if (s === "hasWeb" && !e.website && !e.webAuto) return false;
       if (s === "hasImage" && !e._hasImage) return false;
       if (s === "past" && !e.past?.length) return false;
+      if (s === "sale" && !e._hasSale) return false;
       if (s === "favorites" && !favorites.has(e.id)) return false;
     }
     for (const t of terms) if (!e._hay.includes(t)) return false;
@@ -235,6 +252,7 @@ export function facetCounts(list: IndexedExhibitor[], f: Filters, favorites: Set
         if (e.website || e.webAuto) inc("hasWeb");
         if (e._hasImage) inc("hasImage");
         if (e.past?.length) inc("past");
+        if (e._hasSale) inc("sale");
       }
     }
     out[g] = m;
@@ -260,6 +278,8 @@ export function sortExhibitors(list: IndexedExhibitor[], sort: SortKey, seed = 1
       return arr.sort((a, b) => (b.lastUpdated ?? "").localeCompare(a.lastUpdated ?? "") || byRank(a, b));
     case "added":
       return arr.sort((a, b) => b.firstSeen.localeCompare(a.firstSeen) || byRank(a, b));
+    case "posts":
+      return arr.sort((a, b) => (b._latestPost ?? "").localeCompare(a._latestPost ?? "") || byRank(a, b));
     case "followers":
       return arr.sort((a, b) => (b.followers ?? -1) - (a.followers ?? -1) || byRank(a, b));
     case "random": {

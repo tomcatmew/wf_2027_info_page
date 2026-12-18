@@ -8,7 +8,7 @@ let cache: Promise<PublicData> | null = null;
 
 export function loadPublicData(): Promise<PublicData> {
   if (!cache) {
-    cache = fetch("/data/exhibitors.json", { cache: "default" }).then((r) => {
+    cache = fetch(`/data/exhibitors.json?v=${process.env.NEXT_PUBLIC_DATA_VERSION ?? ""}`, { cache: "default" }).then((r) => {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return r.json() as Promise<PublicData>;
     });

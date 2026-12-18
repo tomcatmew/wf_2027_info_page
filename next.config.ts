@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Changes on every build so browsers fetch the fresh dataset after each (nightly) deploy.
+  env: { NEXT_PUBLIC_DATA_VERSION: process.env.VERCEL_GIT_COMMIT_SHA?.slice(0, 8) ?? String(Date.now()) },
   cacheComponents: true,
   experimental: {
     globalNotFound: true,

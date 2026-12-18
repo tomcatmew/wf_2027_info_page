@@ -35,7 +35,8 @@ function CardImpl({ e, onOpen }: { e: IndexedExhibitor; onOpen: (id: string) => 
   const blurAdult = e.zone === "adult" || e.cats.includes("A");
   const latest = e._isUpdated ? e.updates?.find((u) => u.type !== "booth") : undefined;
   const titles = e.titles?.length ? e.titles : e.past?.find((p) => p.titles?.length)?.titles;
-  const blurb = pick(lang, e.desc) || e.bio;
+  const salePost = e.wfPosts?.find((p) => p.kind === "sale" || p.kind === "license");
+  const blurb = pick(lang, e.sells) || (salePost ? salePost.text.replace(/\s+/g, " ") : "") || pick(lang, e.desc) || e.bio;
   return (
     <Link
       href={`/${lang}/exhibitors/${e.id}`}
@@ -68,6 +69,24 @@ function CardImpl({ e, onOpen }: { e: IndexedExhibitor; onOpen: (id: string) => 
         {e._cover?.kind === "official" && (
           <span className="absolute bottom-2 left-2 rounded-md bg-brand-500/90 px-1.5 py-0.5 text-[10px] font-bold text-white">
             WF2027W {t("card.officialImage")}
+          </span>
+        )}
+        {e._cover?.kind === "product" && (
+          <span className="absolute bottom-2 left-2 inline-flex items-center gap-1 rounded-md bg-brand-500 px-1.5 py-0.5 text-[10px] font-bold text-white shadow">
+            <XLogo className="size-2.5" /> {t("card.product")}
+            {(() => {
+              const n = (e.wfPosts ?? []).reduce((s, p) => s + p.media.length, 0);
+              return n > 1 ? <span className="opacity-80">· 📷{n}</span> : null;
+            })()}
+          </span>
+        )}
+        {e._prices.length > 0 && (
+          <span className="absolute right-2 bottom-2 flex gap-1">
+            {e._prices.slice(0, 2).map((p) => (
+              <span key={p} className="rounded-md bg-black/70 px-1.5 py-0.5 text-[11px] font-bold text-white backdrop-blur">
+                {p}
+              </span>
+            ))}
           </span>
         )}
       </div>

@@ -22,7 +22,7 @@ import {
 } from "lucide-react";
 import { CATEGORIES, DAYS, REPO_URL, SITE_URL, ZONES } from "@/lib/constants";
 import { pick } from "@/lib/i18n";
-import { computeLabels, coverOf } from "@/lib/search";
+import { computeLabels, coverOf, xImg } from "@/lib/search";
 import type { Exhibitor } from "@/lib/types";
 import { useMounted } from "@/lib/useMounted";
 import { DayBadge, StatusBadges, ZoneBadge } from "./Badges";
@@ -31,6 +31,7 @@ import { Cover } from "./Cover";
 import { FavoriteButton } from "./FavoriteButton";
 import { useI18n } from "./I18nProvider";
 import { XTimeline } from "./XTimeline";
+import { WfPostsSection } from "./WfPosts";
 
 function Section({
   title,
@@ -101,7 +102,8 @@ export function ExhibitorDetail({
   const [reveal, setReveal] = useState(false);
   const mounted = useMounted();
   const { isNew, isUpdated } = mounted ? computeLabels(e, baselineDate) : { isNew: false, isUpdated: false };
-  const cover = coverOf(e);
+  const baseCover = coverOf(e);
+  const cover = baseCover?.kind === "product" && e.thumb ? { ...baseCover, src: xImg(e.thumb.src, "medium") } : baseCover;
   const adult = e.zone === "adult" || e.cats.includes("A");
   const handles = e.x ?? [];
   const autoHandles = e.xAuto ?? [];
@@ -165,6 +167,11 @@ export function ExhibitorDetail({
               {t("card.pastImage", { e: cover.event ?? "" })}
             </span>
           )}
+          {cover?.kind === "product" && e.thumb && (
+            <a href={e.thumb.post} target="_blank" rel="noopener noreferrer" className="absolute top-2 left-2 inline-flex items-center gap-1 rounded-md bg-brand-500 px-2 py-0.5 text-[11px] font-bold text-white">
+              {t("card.product")} <ExternalLink className="size-3" />
+            </a>
+          )}
         </div>
         {pastImages.length > 0 && (
           <div className="grid grid-cols-3 gap-2">
@@ -214,6 +221,8 @@ export function ExhibitorDetail({
             )}
           </div>
         </header>
+
+        {e.wfPosts && e.wfPosts.length > 0 && <WfPostsSection e={e} adult={adult} />}
 
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
           <Fact label={t("detail.booth")}>

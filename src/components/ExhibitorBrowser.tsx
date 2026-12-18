@@ -2,7 +2,7 @@
 
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { ArrowUp, BellRing, Heart, LayoutGrid, List, Search, Shuffle, SlidersHorizontal, Sparkles, X } from "lucide-react";
+import { ArrowUp, BellRing, Heart, LayoutGrid, List, Search, ShoppingBag, Shuffle, SlidersHorizontal, Sparkles, X } from "lucide-react";
 import { CATEGORIES, DAYS, KANA_ROW_LABEL, ZONES } from "@/lib/constants";
 import { useFavorites } from "@/lib/favorites";
 import type { I18nKey } from "@/lib/i18n";
@@ -33,6 +33,7 @@ const sortLabel: Record<SortKey, I18nKey> = {
   added: "sort.added",
   followers: "sort.followers",
   random: "sort.random",
+  posts: "sort.posts",
 };
 
 function useUrlState() {
@@ -143,7 +144,8 @@ export function ExhibitorBrowser() {
   filters.kana.forEach((k) => chips.push({ label: KANA_ROW_LABEL[k]?.[lang] ?? k, clear: () => set({ kana: toggleIn(filters.kana, k) }) }));
   filters.titles.forEach((ti) => chips.push({ label: `#${ti}`, clear: () => set({ titles: toggleIn(filters.titles, ti) }) }));
 
-  const quick: { key: "new" | "updated" | "favorites"; icon: typeof Sparkles; label: I18nKey }[] = [
+  const quick: { key: "new" | "updated" | "favorites" | "sale"; icon: typeof Sparkles; label: I18nKey }[] = [
+    { key: "sale", icon: ShoppingBag, label: "filter.sale" },
     { key: "updated", icon: BellRing, label: "filter.updated" },
     { key: "new", icon: Sparkles, label: "filter.new" },
     { key: "favorites", icon: Heart, label: "filter.favorites" },

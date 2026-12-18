@@ -183,6 +183,12 @@ export interface Exhibitor {
   posts?: XPost[];
   /** Booth/image/titles from previous Wonder Festivals (official archive) */
   past?: PastAppearance[];
+  /** WF2027 posts from the exhibitor's X account (newest first) */
+  wfPosts?: WfPost[];
+  /** Product photo used as the card thumbnail (from the latest sale post) */
+  thumb?: { src: string; post: string };
+  /** Short summary of what they sell at WF2027 (AI-extracted) */
+  sells?: LocalizedText;
   firstSeen: string;
   lastUpdated?: string;
   updates?: UpdateEvent[];
@@ -197,6 +203,24 @@ export interface PastAppearance {
   titles?: string[];
   genres?: string[];
   url: string;
+}
+
+/** A WF2027-related X post by the exhibitor (sale info, licensed items, announcements). */
+export interface WfPost {
+  id: string;
+  handle: string;
+  url: string;
+  createdAt: string;
+  text: string;
+  media: string[];
+  kind: "sale" | "license" | "announce" | "other";
+  prices?: string[];
+  qty?: string[];
+  likes?: number;
+  sensitive?: boolean;
+  /** AI-extracted item list (name, price, quantity) when available */
+  items?: { name: string; price?: string; qty?: string; note?: string }[];
+  summary?: LocalizedText;
 }
 
 export interface PublicData {

@@ -5,7 +5,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import type { Exhibitor, PastAppearance, PublicData, XPost } from "../src/lib/types";
+import type { Exhibitor, PastAppearance, PublicData, WfPost, XPost } from "../src/lib/types";
 import { DATA_DIR, loadCurated, loadExhibitors, loadMeta, loadNews, loadXState, readJson, ROOT } from "./lib/store";
 
 const exhibitors = loadExhibitors();
@@ -15,6 +15,30 @@ const meta = loadMeta();
 const news = loadNews();
 const past = readJson<Record<string, PastAppearance[]>>(path.join(DATA_DIR, "past.json"), {});
 const ocr = readJson<Record<string, { handles: string[]; urls: string[]; okUrls?: string[] }>>(path.join(DATA_DIR, "ocr.json"), {});
+const xAccounts = readJson<Record<string, { handle: string; name: string; avatar?: string; confidence: "high" | "medium" }>>(path.join(DATA_DIR, "x-accounts.json"), {});
+const xPosts = readJson<Record<string, WfPost[]>>(path.join(DATA_DIR, "x-posts.json"), {});
+const xItems = readJson<Record<string, { items?: WfPost["items"]; summary?: WfPost["summary"] }>>(path.join(DATA_DIR, "x-items.json"), {});
+const xUpdates = readJson<Record<string, Exhibitor["updates"]>>(path.join(DATA_DIR, "x-updates.json"), {});
+const xSellsRaw = readJson<Record<string, { ja?: string; en?: string; posts?: string[] }>>(path.join(DATA_DIR, "x-sells.json"), {});
+const xSells = Object.fromEntries(Object.entries(xSellsRaw).map(([k, v]) => [k, { ja: v.ja, en: v.en }]));
+
+const KIND_RANK: Record<WfPost["kind"], number> = { sale: 0, license: 1, announce: 2, other: 3 };
+const WF_TEXT = /ワンフェス|ワンダーフェス|wonder\s*festival|wonfes|WF\s*2027|WF27|#WF|当日版権|卓番/i;
+function wfPostsOf(id: string): WfPost[] | undefined {
+  const list = (xPosts[id] ?? [])
+    // The AI extractor found no WF2027 items and the text never mentions WF: another event / chit-chat.
+    .filter((p) => !(xItems[p.id] && !xItems[p.id].items?.length && !WF_TEXT.test(p.text)))
+    .map((p) => ({ ...p, text: p.text.length > 700 ? `${p.text.slice(0, 700)}…` : p.text, ...(xItems[p.id] ?? {}) }));
+  return list.length ? list.sort((a, b) => b.createdAt.localeCompare(a.createdAt)) : undefined;
+}
+function thumbOf(posts?: WfPost[]): Exhibitor["thumb"] {
+  const withMedia = (posts ?? []).filter((p) => p.media.length && !p.sensitive && p.kind !== "other");
+  // Prefer posts the extractor confirmed list items, then sale > licence > news, then newest.
+  const best = withMedia.sort(
+    (a, b) => Number(!!b.items?.length) - Number(!!a.items?.length) || KIND_RANK[a.kind] - KIND_RANK[b.kind] || b.createdAt.localeCompare(a.createdAt),
+  )[0];
+  return best ? { src: best.media[0], post: best.url } : undefined;
+}
 
 /** OCR handles that are generic words or common misreads rather than an account. */
 const GENERIC = /^(atelier|studio|works?|official|figures?|garage|garagekit|twitter|instagram|youtube|pixiv|booth|shop|store|mail|gmail|info|jack|wonfes|wonderfestival)$/i;
@@ -63,6 +87,14 @@ export function displayName(name: string): string {
     .trim();
 }
 
+/** Official/scanner updates + X-derived updates, newest first. */
+function mergedUpdates(base: Exhibitor["updates"], extra: Exhibitor["updates"], lastUpdated?: string) {
+  const all = [...(base ?? []), ...(extra ?? [])].sort((a, b) => b.at.localeCompare(a.at));
+  const newsy = all.filter((u) => u.type !== "booth" && u.type !== "added");
+  const last = [lastUpdated, newsy[0]?.at].filter(Boolean).sort().pop();
+  return { updates: all.length ? all.slice(0, 10) : undefined, lastUpdated: last };
+}
+
 function mergeAuto(research: string[] | undefined, ocrList: Exhibitor["xAuto"], verified: string[]): Exhibitor["xAuto"] {
   const seen = new Set(verified.map((h) => h.toLowerCase()));
   const list: NonNullable<Exhibitor["xAuto"]> = [];
@@ -80,7 +112,10 @@ function mergeAuto(research: string[] | undefined, ocrList: Exhibitor["xAuto"], 
 
 const out: Exhibitor[] = exhibitors.map((e, rank) => {
   const c = curated[e.id] ?? {};
-  const handles = (c.x ?? []).map((h) => h.replace(/^@/, ""));
+  const xa = xAccounts[e.id];
+  const handles = [...new Set([...(c.x ?? []).map((h) => h.replace(/^@/, "")), ...(xa?.confidence === "high" ? [xa.handle] : [])])];
+  const unverified = [...(c.xUnverified ?? []), ...(xa && xa.confidence !== "high" ? [xa.handle] : [])];
+  const wfPosts = wfPostsOf(e.id);
   const states = handles.map((h) => xState[h.toLowerCase()]).filter(Boolean);
   const profile = states[0]?.profile;
   const posts: XPost[] = states
@@ -105,7 +140,7 @@ const out: Exhibitor[] = exhibitors.map((e, rank) => {
     genres: e.official?.genres,
     x: handles.length ? handles : undefined,
     // Unverified candidates (research leads, OCR of official images) not already confirmed.
-    xAuto: mergeAuto(c.xUnverified, auto.xAuto, handles),
+    xAuto: mergeAuto(unverified, auto.xAuto, handles),
     website: c.website,
     webAuto: c.website ? undefined : auto.web,
     boothShop: c.boothShop,
@@ -118,15 +153,17 @@ const out: Exhibitor[] = exhibitors.map((e, rank) => {
     wfInfo: c.wfInfo,
     pastWorks: c.pastWorks,
     tags: c.tags,
-    avatar: profile?.avatar,
-    displayName: profile?.name,
+    avatar: profile?.avatar ?? xa?.avatar,
+    displayName: profile?.name ?? (xa?.confidence === "high" ? xa.name : undefined),
     bio: profile?.bio,
     followers: profile?.followers,
     posts: posts.length ? posts : undefined,
     past: past[e.id]?.length ? past[e.id] : undefined,
+    wfPosts,
+    thumb: thumbOf(wfPosts),
+    sells: xSells[e.id],
     firstSeen: e.firstSeen,
-    lastUpdated: e.lastUpdated,
-    updates: e.updates?.length ? e.updates.slice(0, 8) : undefined,
+    ...mergedUpdates(e.updates, xUpdates[e.id], e.lastUpdated),
     withdrawn: e.withdrawn || undefined,
   };
   // Drop undefined keys to keep the payload small.
