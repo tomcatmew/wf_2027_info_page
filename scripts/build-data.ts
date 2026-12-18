@@ -15,7 +15,10 @@ const meta = loadMeta();
 const news = loadNews();
 const past = readJson<Record<string, PastAppearance[]>>(path.join(DATA_DIR, "past.json"), {});
 const ocr = readJson<Record<string, { handles: string[]; urls: string[]; okUrls?: string[] }>>(path.join(DATA_DIR, "ocr.json"), {});
-const xAccounts = readJson<Record<string, { handle: string; name: string; avatar?: string; confidence: "high" | "medium" }>>(path.join(DATA_DIR, "x-accounts.json"), {});
+const xAccounts = readJson<Record<string, { handle: string; name: string; avatar?: string; confidence: "high" | "medium"; context?: boolean }>>(
+  path.join(DATA_DIR, "x-accounts.json"),
+  {},
+);
 const xPosts = readJson<Record<string, WfPost[]>>(path.join(DATA_DIR, "x-posts.json"), {});
 const xItems = readJson<Record<string, { items?: WfPost["items"]; summary?: WfPost["summary"] }>>(path.join(DATA_DIR, "x-items.json"), {});
 const xUpdates = readJson<Record<string, Exhibitor["updates"]>>(path.join(DATA_DIR, "x-updates.json"), {});
@@ -114,7 +117,8 @@ const out: Exhibitor[] = exhibitors.map((e, rank) => {
   const c = curated[e.id] ?? {};
   const xa = xAccounts[e.id];
   const handles = [...new Set([...(c.x ?? []).map((h) => h.replace(/^@/, "")), ...(xa?.confidence === "high" ? [xa.handle] : [])])];
-  const unverified = [...(c.xUnverified ?? []), ...(xa && xa.confidence !== "high" ? [xa.handle] : [])];
+  // Unconfirmed suggestions are shown only with some tie to the figure scene (see XAccountMatch.context).
+  const unverified = [...(c.xUnverified ?? []), ...(xa && xa.confidence !== "high" && xa.context ? [xa.handle] : [])];
   const wfPosts = wfPostsOf(e.id);
   const states = handles.map((h) => xState[h.toLowerCase()]).filter(Boolean);
   const profile = states[0]?.profile;

@@ -63,6 +63,9 @@ export interface XAccountMatch {
   matchedAt: string;
   /** Posts since October 2026 have been searched for this account (full history backfill done). */
   backfilled?: boolean;
+  /** Something ties the account to the figure scene: a Japanese or WF-marked display name, or posts found by
+   *  the keyword searches. Unconfirmed (medium) matches are only shown on the site when this is set. */
+  context?: boolean;
 }
 
 export interface XPostRecord {
@@ -145,7 +148,11 @@ export function scoreCandidate(dealer: string, u: { h: string; n: string }, rank
   const exact = matchKey(clean) === key || matchKey(u.n) === key;
   // X's own top suggestion with exactly this (distinctive) name is a strong signal.
   const topExact = exact && rank === 0 && key.length >= 8;
-  const sim = Math.max(nameSimilarity(dealer, clean), nameSimilarity(dealer, u.n) * 0.9);
+  // A short display name that is only a fragment of a longer exhibitor name ("28" in "モンスターメーカー 28",
+  // "SP" in "あみあみホビーキャンプ SP") says nothing about whose account it is.
+  const ck = matchKey(clean);
+  const fragment = !exact && ck.length > 0 && ck !== key && key.includes(ck) && (ck.length <= 4 || ck.length / key.length < 0.3);
+  const sim = fragment ? 0.5 : Math.max(nameSimilarity(dealer, clean), nameSimilarity(dealer, u.n) * 0.9);
   const contains = containsName(u.n, dealer);
   const ascii = isAscii(dealer);
   const ak = asciiKey(dealer);
@@ -269,7 +276,10 @@ function main() {
   const postsByHandleEarly = (h: string) => postsByHandle.get(h.toLowerCase()) ?? [];
 
   // 3) Combine.
+  // Exhibitors whose suggestions were looked up in this raw data (a suggestion-only match they no longer support is dropped).
+  const looked = new Set(typeahead.filter((r) => r.ok && r.users?.length).map((r) => r.id));
   let added = 0;
+  let dropped = 0;
   for (const e of exhibitors) {
     if (accounts[e.id]?.source === "manual") continue;
     const ta = best.get(e.id);
@@ -283,18 +293,34 @@ function main() {
       m = { handle: pe.handle, name: pe.name, avatar: pe.avatar, userId: pe.userId, confidence: "high", source: "post", score: 0.95, evidence: pe.url, matchedAt: nowIso };
     else if (ta)
       m = { handle: ta.handle, name: ta.name, avatar: ta.avatar, userId: ta.userId, confidence: "medium", source: "typeahead", score: ta.score, matchedAt: nowIso };
-    if (!m) continue;
     const prev = accounts[e.id];
+    if (!m) {
+      if (prev && prev.confidence === "medium" && prev.source === "typeahead" && looked.has(e.id)) {
+        delete accounts[e.id];
+        dropped++;
+      }
+      continue;
+    }
     // Keep an earlier high-confidence match unless the new one is also high-confidence.
     if (prev && prev.confidence === "high" && m.confidence !== "high") continue;
     if (!prev || prev.handle.toLowerCase() !== m.handle.toLowerCase() || prev.confidence !== m.confidence) added++;
-    accounts[e.id] = { ...m, matchedAt: prev && prev.handle === m.handle ? prev.matchedAt : nowIso, ...(prev?.backfilled && prev.handle === m.handle ? { backfilled: true } : {}) };
+    const same = prev && prev.handle === m.handle;
+    accounts[e.id] = { ...m, matchedAt: same ? prev.matchedAt : nowIso, ...(same && prev.backfilled ? { backfilled: true } : {}), ...(same && prev.context ? { context: true } : {}) };
   }
 
-  // Mark accounts whose full history (since October) was searched in this raw data.
+  // Generic Latin names ("Robin", "HEADLONG") often match someone unrelated: note what ties each account to the scene.
+  const authors = new Set([...tweets.values()].map((t) => t.user!.handle.toLowerCase()));
+  for (const a of Object.values(accounts))
+    if (hasJa(a.name) || WF_MARK.test(a.name) || authors.has(a.handle.toLowerCase())) a.context = true;
+
+  // Mark accounts whose full history (since October) was searched in this raw data. Searches the harvester
+  // had to cut short (background tab, rate limits: searches.jsonl) do not count; the next run repeats them.
+  const searchLog = readJsonl<{ query: string; stalled?: boolean }>(path.join(RAW, "searches.jsonl"));
+  const completed = new Set(searchLog.filter((r) => !r.stalled).map((r) => r.query));
+  const cutShort = new Set(searchLog.filter((r) => r.stalled && !completed.has(r.query)).map((r) => r.query));
   const backfilledHandles = new Set<string>();
   for (const p of pages) {
-    if (!p.query?.includes("since:2026-10-01") || !p.query.includes("from:")) continue;
+    if (!p.query?.includes("since:2026-10-01") || !p.query.includes("from:") || cutShort.has(p.query)) continue;
     for (const m of p.query.matchAll(/from:([A-Za-z0-9_]{1,15})/g)) backfilledHandles.add(m[1].toLowerCase());
   }
   for (const a of Object.values(accounts)) if (backfilledHandles.has(a.handle.toLowerCase())) a.backfilled = true;
@@ -335,10 +361,13 @@ function main() {
       .slice(0, MAX_POSTS)
       .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
     postsById[e.id] = merged;
-    newPosts += fresh.length;
+    // Posts beyond the per-exhibitor cap come back as "fresh" on every run: count and label only those kept.
+    const kept = new Set(merged.map((p) => p.id));
+    const keptFresh = fresh.filter((p) => kept.has(p.id));
+    newPosts += keptFresh.length;
     // UPDATED label: posts published in the last 7 days that we had not seen before.
     const evs = (xUpdates[e.id] ??= []);
-    for (const p of fresh.filter((p) => Date.now() - Date.parse(p.createdAt) < 7 * 86_400_000).slice(0, 2)) {
+    for (const p of keptFresh.filter((p) => Date.now() - Date.parse(p.createdAt) < 7 * 86_400_000).slice(0, 2)) {
       const snippet = p.text.replace(/\s+/g, " ").slice(0, 70);
       const label =
         p.kind === "sale"
@@ -357,7 +386,7 @@ function main() {
   writeJson(POSTS_FILE, Object.fromEntries(Object.entries(postsById).sort((a, b) => a[0].localeCompare(b[0]))));
   const vals = Object.values(accounts);
   console.log(
-    `accounts: ${vals.length} matched (${vals.filter((v) => v.confidence === "high").length} high, ${vals.filter((v) => v.confidence === "medium").length} medium), ${added} new/changed`,
+    `accounts: ${vals.length} matched (${vals.filter((v) => v.confidence === "high").length} high, ${vals.filter((v) => v.confidence === "medium").length} medium), ${added} new/changed, ${dropped} dropped`,
   );
   console.log(`posts: ${newPosts} new WF posts, ${Object.keys(postsById).length} exhibitors with WF2027 posts`);
 }

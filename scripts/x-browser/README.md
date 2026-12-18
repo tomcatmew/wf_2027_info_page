@@ -15,10 +15,18 @@ How it works:
    connections to localhost, so the page talks to a small popup window on `127.0.0.1:8787`).
 3. `scripts/x-browser/harvester.js` is injected into an x.com tab. It does not call X's API itself — it
    drives X's own web app (search box, in-app search navigation, scrolling) and captures the responses,
-   pacing itself under X's search limit (50 searches / 15 min). Keep the tab in the foreground.
+   pacing itself under X's search limit (50 searches / 15 min). Keep the tab in the foreground: in a
+   background tab X loads only the first page of each search, so the harvester keeps that page, notes the
+   search as cut short in `searches.jsonl` and skips the suggestion lookups (the list on screen could still
+   belong to the previous name). After a reload, `runPlan()` resumes from `status.json`.
 4. `scripts/x-process.ts` matches accounts to exhibitors (name/handle scoring, WF booth tags in display
    names, post evidence) and keeps each exhibitor's WF2027 posts → `data/x-accounts.json`,
-   `data/x-posts.json`, `data/x-updates.json` (UPDATED labels).
+   `data/x-posts.json`, `data/x-updates.json` (UPDATED labels). An account is "confirmed" (high) by an exact
+   or distinctive name match or by a WF post that names the exhibitor; otherwise it is a suggestion (medium),
+   shown on the site as "@handle?" only when something ties it to the figure scene (Japanese or WF-marked
+   display name, or posts found by the keyword searches). A short name that is only part of the exhibitor's
+   name ("28" in "モンスターメーカー 28") is not a match. Accounts whose history search was cut short are
+   searched again the next night.
 5. `scripts/x-extract.ts prep|merge` hands sale posts to an AI extractor (Claude) that lists the items with
    price and quantity and writes a one-line "what they sell" summary → `data/x-items.json`, `data/x-sells.json`.
 6. `npm run data` + commit + push → Vercel redeploys.
@@ -36,4 +44,6 @@ npx tsx scripts/x-extract.ts merge x-raw/2026-12-19/extract
 npm run data && git add data && git commit -m "data: X scan" && git push
 ```
 
-The nightly Claude scheduled task (`wf2027-x-scan`, 04:30 local time) performs exactly these steps.
+The nightly Claude scheduled task (`wf2027-x-scan`, about 05:10 JST) performs exactly these steps
+(runbook: `nightly-task.md`). It needs this PC on, Chrome open with the Claude extension, and
+`@TomCat_Chan` logged in on x.com.

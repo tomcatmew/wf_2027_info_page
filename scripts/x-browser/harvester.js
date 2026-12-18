@@ -7,16 +7,35 @@
 // Usage (from the automation tool, in the x.com tab):
 //   1. run this file's contents
 //   2. click the orange "Open WF2027 data receiver" button (needs a real click for the popup)
-//   3. window.__wf.runPlan()            // reads plan.json from the receiver and runs it
+//   3. window.__wf.runPlan()            // reads plan.json from the receiver and runs it (resumes an interrupted run)
 //   4. poll JSON.stringify(window.__wf.status) until status.done
 //
 // Keep the tab in the foreground: X only issues suggestion requests and loads more results while visible.
+// In a background tab it still runs: it takes the first page of each search and records the search as cut
+// short (searches.jsonl), so x-process.ts does not count it as a full history search.
 (() => {
   const ALLOWED = 'TomCat_Chan'; // the only account this harvester may run on
   const ORIGIN = 'http://127.0.0.1:8787';
   window.__wf = window.__wf || {};
   const W = window.__wf;
-  W.sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  // Timers run in a worker: Chrome fires a background tab's own timers at most once a minute.
+  if (!W.timer) {
+    try {
+      const src = 'onmessage = (e) => setTimeout(() => postMessage(e.data.id), e.data.ms);';
+      W.timer = new Worker(URL.createObjectURL(new Blob([src], { type: 'text/javascript' })));
+      W.timerCbs = {};
+      W.timerSeq = 0;
+      W.timer.onmessage = (e) => { const cb = W.timerCbs[e.data]; delete W.timerCbs[e.data]; if (cb) cb(); };
+    } catch (e) { W.timer = null; }
+  }
+  W.after = (ms, fn) => {
+    if (!W.timer) return setTimeout(fn, ms);
+    const id = ++W.timerSeq;
+    W.timerCbs[id] = fn;
+    W.timer.postMessage({ id, ms });
+    return id;
+  };
+  W.sleep = (ms) => new Promise((r) => W.after(ms, r));
   W.inbox = W.inbox || [];
   W.rate = W.rate || {};
   W.acks = W.acks || {};
@@ -98,7 +117,7 @@
     if (hit) return resolve(hit);
     const w = { pred, resolve };
     W.waiters.push(w);
-    setTimeout(() => { const i = W.waiters.indexOf(w); if (i >= 0) { W.waiters.splice(i, 1); resolve(null); } }, ms);
+    W.after(ms, () => { const i = W.waiters.indexOf(w); if (i >= 0) { W.waiters.splice(i, 1); resolve(null); } });
   });
   W.waitFor = async (fn, ms) => { const end = Date.now() + ms; while (Date.now() < end) { const v = fn(); if (v) return v; await W.sleep(150); } return null; };
 
@@ -192,6 +211,13 @@
     for (let i = st.taDone || 0; i < list.length && st.running; i++) {
       if (!W.guard()) break;
       const d = list[i];
+      // Hidden tab: X delays its suggestion requests, so the list on screen may still belong to the previous name.
+      if (document.visibilityState === 'hidden') {
+        st.taSkipped = (st.taSkipped || 0) + 1;
+        batch.push({ id: d.id, q: d.q, ok: false, users: [] });
+        st.taDone = i + 1;
+        continue;
+      }
       let users = null, ok = false;
       for (let a = 0; a < 2 && users === null && st.running; a++) {
         W.inbox.length = 0;
@@ -224,7 +250,7 @@
   };
   W.harvest = async (query, maxPages, tag, st) => {
     const seen = new Set();
-    let pages = 0, empty = 0, retries = 0;
+    let pages = 0, empty = 0, retries = 0, stalled = false;
     const open = () => { W.inbox.length = 0; W.go('/search?q=' + encodeURIComponent(query) + '&src=typed_query&f=live'); };
     await W.rlWait(st);
     if (!W.guard()) return { query, stopped: true };
@@ -232,17 +258,18 @@
     const want = (x) => x.op === 'SearchTimeline' && !x.used && x.vars && x.vars.rawQuery === query;
     while (pages < maxPages && st.running) {
       let resp = await W.waitEvent(want, 15000);
-      for (let k = 0; !resp && k < 3; k++) {
+      for (let k = 0; !resp && k < 3 && document.visibilityState !== 'hidden'; k++) {
         window.scrollBy(0, -400); await W.sleep(300);
         window.scrollTo(0, document.body.scrollHeight);
         resp = await W.waitEvent(want, 8000);
       }
-      if (!resp) break;
+      // No answer: the first page never came, or more results could not load in a hidden tab.
+      if (!resp) { if (!pages || document.visibilityState === 'hidden') stalled = true; break; }
       resp.used = true;
       if (resp.status === 429) {
         // Rate limited: wait for the window to reset, then reload the same search (X does not retry after an error).
         st.r429 = (st.r429 || 0) + 1;
-        if (++retries > 4) break;
+        if (++retries > 4) { stalled = true; break; }
         const rl = W.rate['SearchTimeline'];
         const until = rl && rl.reset ? +rl.reset * 1000 + 30000 : 0;
         const ms = Math.max(until - Date.now(), 180000);
@@ -257,30 +284,42 @@
       pages++; st.pages = (st.pages || 0) + 1; st.tweets = (st.tweets || 0) + fresh.length;
       empty = fresh.length ? 0 : empty + 1;
       if (empty >= 2 || !p.bottom) break;
+      // A hidden tab does not load more results on scroll: keep the first page and note the search as cut short.
+      if (pages < maxPages && document.visibilityState === 'hidden') { stalled = true; break; }
       if (!W.guard()) break;
       await W.rlWait(st);
       await W.sleep(1800 + Math.random() * 1200);
       window.scrollTo(0, document.body.scrollHeight);
     }
-    return { query, pages, tweets: seen.size };
+    if (stalled) st.stalled = (st.stalled || 0) + 1;
+    W.send('searches', { query, tag, pages, tweets: seen.size, stalled, at: Date.now() }, true);
+    return { query, pages, tweets: seen.size, stalled };
   };
 
-  /** Run plan.json (served by the receiver): { typeahead: [{id,q}], searches: [[query, maxPages, tag]] }. */
-  W.runPlan = async () => {
+  /** Run plan.json (served by the receiver): { typeahead: [{id,q}], searches: [[query, maxPages, tag]] }.
+   *  status.json is saved after every search, so after a page reload (or Chrome putting the tab to sleep)
+   *  runPlan() resumes an unfinished run where it stopped; runPlan(n) starts at search n, runPlan(0) from the top. */
+  W.runPlan = async (from) => {
     if (W.status.running) return 'already running';
     const plan = await W.get('plan.json');
     if (!plan) { W.status = { done: true, error: 'no plan.json from receiver' }; return W.status.error; }
-    const st = (W.status = { running: true, done: false, startedAt: Date.now(), account: W.account(), taTotal: (plan.typeahead || []).length, taDone: 0, searchTotal: (plan.searches || []).length, searchDone: 0, pages: 0, tweets: 0 });
+    if (from === undefined) {
+      const prev = await W.get('status.json');
+      from = prev && !prev.done && prev.searchDone > 0 ? prev.searchDone : 0;
+    }
+    const typeahead = from > 0 ? [] : plan.typeahead || [];
+    const searches = plan.searches || [];
+    const st = (W.status = { running: true, done: false, startedAt: Date.now(), account: W.account(), taTotal: typeahead.length, taDone: 0, searchTotal: searches.length, searchDone: from, pages: 0, tweets: 0 });
     (async () => {
       try {
         if (!W.guard()) return;
-        await W.runTypeahead(plan.typeahead || [], st);
-        for (const [q, max, tag] of plan.searches || []) {
+        await W.runTypeahead(typeahead, st);
+        for (const [q, max, tag] of searches.slice(from)) {
           if (!st.running || !W.guard()) break;
           st.current = q.slice(0, 80);
           try { await W.harvest(q, max, tag, st); } catch (e) { st.lastError = String(e); }
           st.searchDone++;
-          if (st.searchDone % 5 === 0) W.send('status', st);
+          W.send('status', st);
           await W.sleep(2500);
         }
       } finally {
