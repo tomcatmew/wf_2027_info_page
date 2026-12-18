@@ -114,7 +114,7 @@ export function WfPostsSection({ e, adult }: { e: Exhibitor; adult: boolean }) {
                 </tbody>
               </table>
             )}
-            {p.summary && lang === "en" && <p className="mb-1 font-medium">{pick(lang, p.summary)}</p>}
+            {p.summary && lang === "en" && !!p.items?.length && <p className="mb-1 font-medium">{pick(lang, p.summary)}</p>}
             <p className="line-clamp-[10] whitespace-pre-line text-zinc-700 dark:text-zinc-300">{p.text}</p>
             {p.media.length > 0 && (
               <div className="mt-2 flex gap-1.5 overflow-x-auto">
