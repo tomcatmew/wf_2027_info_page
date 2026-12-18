@@ -30,7 +30,7 @@ jobs:
           node-version: 22
           cache: npm
 
-      - run: npm ci
+      - run: npm install --no-audit --no-fund
 
       - name: Scan official sources, exhibitor websites and X
         env:
