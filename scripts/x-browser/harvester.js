@@ -224,11 +224,11 @@
   };
   W.harvest = async (query, maxPages, tag, st) => {
     const seen = new Set();
-    let pages = 0, empty = 0;
-    W.inbox.length = 0;
+    let pages = 0, empty = 0, retries = 0;
+    const open = () => { W.inbox.length = 0; W.go('/search?q=' + encodeURIComponent(query) + '&src=typed_query&f=live'); };
     await W.rlWait(st);
     if (!W.guard()) return { query, stopped: true };
-    W.go('/search?q=' + encodeURIComponent(query) + '&src=typed_query&f=live');
+    open();
     const want = (x) => x.op === 'SearchTimeline' && !x.used && x.vars && x.vars.rawQuery === query;
     while (pages < maxPages && st.running) {
       let resp = await W.waitEvent(want, 15000);
@@ -239,7 +239,17 @@
       }
       if (!resp) break;
       resp.used = true;
-      if (resp.status === 429) { st.r429 = (st.r429 || 0) + 1; await W.rlWait(st); await W.sleep(60000); window.scrollTo(0, document.body.scrollHeight); continue; }
+      if (resp.status === 429) {
+        // Rate limited: wait for the window to reset, then reload the same search (X does not retry after an error).
+        st.r429 = (st.r429 || 0) + 1;
+        if (++retries > 4) break;
+        const rl = W.rate['SearchTimeline'];
+        const until = rl && rl.reset ? +rl.reset * 1000 + 30000 : 0;
+        const ms = Math.max(until - Date.now(), 180000);
+        st.waitingUntil = Date.now() + ms; await W.sleep(ms); st.waitingUntil = null;
+        open();
+        continue;
+      }
       const p = W.parseTimeline(resp.json);
       const fresh = p.tweets.filter((t) => !seen.has(t.id));
       fresh.forEach((t) => seen.add(t.id));

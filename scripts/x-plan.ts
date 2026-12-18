@@ -24,7 +24,7 @@ const since = full ? "2026-10-01" : daysAgo(3);
 
 const exhibitors = loadExhibitors().filter((e) => !e.withdrawn);
 const curated = readJson<Record<string, CuratedInfo>>(files.curated, {});
-const accounts = readJson<Record<string, { handle: string; confidence: string }>>(path.join(DATA_DIR, "x-accounts.json"), {});
+const accounts = readJson<Record<string, { handle: string; confidence: string; matchedAt?: string; backfilled?: boolean }>>(path.join(DATA_DIR, "x-accounts.json"), {});
 
 const clean = (s: string) =>
   s
@@ -61,10 +61,22 @@ const exclFile = args.find((a) => a.startsWith("--exclude-handles="))?.split("="
 const excluded = new Set<string>(exclFile && fs.existsSync(exclFile) ? (JSON.parse(fs.readFileSync(exclFile, "utf8")) as string[]).map((h) => h.toLowerCase()) : []);
 const fromHandles = skip.has("from") ? [] : handles.filter((h) => !excluded.has(h.toLowerCase()));
 fs.writeFileSync(path.join(dir, "handles.json"), JSON.stringify(fromHandles));
-for (let i = 0; i < fromHandles.length; i += BATCH) {
-  const group = fromHandles.slice(i, i + BATCH).map((h) => `from:${h}`).join(" OR ");
-  // X allows 50 searches / 15 min: 4 pages (80 most recent matching posts per 16 accounts) is enough.
-  searches.push([`(${group}) ${KW} since:${since}`, full ? 4 : 2, "from"]);
+// Accounts whose history has not been searched yet get a full backfill (since October); the rest only recent posts.
+const fresh = new Set(
+  Object.values(accounts)
+    .filter((a) => !full && !a.backfilled)
+    .map((a) => a.handle.toLowerCase()),
+);
+const groups: [string[], string, number][] = [
+  [fromHandles.filter((h) => fresh.has(h.toLowerCase())), "2026-10-01", 4],
+  [fromHandles.filter((h) => !fresh.has(h.toLowerCase())), since, full ? 4 : 2],
+];
+for (const [list, from, pages] of groups) {
+  for (let i = 0; i < list.length; i += BATCH) {
+    const group = list.slice(i, i + BATCH).map((h) => `from:${h}`).join(" OR ");
+    // X allows 50 searches / 15 min: a few pages (most recent matching posts per 16 accounts) is enough.
+    searches.push([`(${group}) ${KW} since:${from}`, pages, "from"]);
+  }
 }
 
 const plan = { createdAt: new Date().toISOString(), mode: full ? "full" : "daily", since, typeahead, searches };

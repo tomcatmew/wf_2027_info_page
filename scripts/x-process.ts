@@ -61,6 +61,8 @@ export interface XAccountMatch {
   score: number;
   evidence?: string;
   matchedAt: string;
+  /** Posts since October 2026 have been searched for this account (full history backfill done). */
+  backfilled?: boolean;
 }
 
 export interface XPostRecord {
@@ -103,6 +105,8 @@ const WF_MARK = /WF|ワンフェス|ワンダーフェス|wonfes|\d{1,2}-\d{1,2}
 export const WF_POST = /ワンフェス|ワンダーフェスティバル|wonder\s*festival|wonfes|#?WF\s*2027|WF27|#WF2027W|WF2027冬|冬ワンフェス|ワンフェス冬|当日版権|卓番|お品書き|おしながき/i;
 const SALE = /[¥￥]\s?\d|\d[\d,，]*\s?円|頒布|販売|新作|予約|限定|完成品|ガレージキット|レジンキット|キット|ソフビ|お品書き|おしながき|価格|値段|税込/;
 const LICENSE = /版権(?:許諾|申請|元)|当日版権|許諾/;
+/** Other conventions: a post about them (without mentioning WF) is not about WF2027. */
+const OTHER_EVENT = /コミケ|コミックマーケット|C1\d\d|トレフェス|トレジャーフェスタ|TFO|デザフェス|デザインフェスタ|となモ|コミティア|スーフェス|スーパーフェスティバル|ホビラン|ホビーラウンド|AKガーデン|AKG|キャラホビ|ホビコン|ホビーコン|博麗|例大祭|即売会|オンリー|ゲムマ|ゲームマーケット|イベント限定|通販開始|BOOTH/i;
 const ANNOUNCE = /出展|当選|参加|卓番|ブース|ディーラー/;
 
 /** Strip decorations such as 【WF2026SH W1-H6-06】 or "@WF冬 5-12-08" from an X display name. */
@@ -133,23 +137,27 @@ export function containsName(hay: string, name: string): boolean {
 }
 
 /** Score how well an X account matches an exhibitor name (0..~1.1). */
-export function scoreCandidate(dealer: string, u: { h: string; n: string }): number {
+export function scoreCandidate(dealer: string, u: { h: string; n: string }, rank = 9): number {
   const key = matchKey(dealer);
   if (!key) return 0;
   const clean = cleanDisplayName(u.n);
+  // Same name ignoring spaces/punctuation ("EnteiRyu" vs "Entei Ryu").
+  const exact = matchKey(clean) === key || matchKey(u.n) === key;
+  // X's own top suggestion with exactly this (distinctive) name is a strong signal.
+  const topExact = exact && rank === 0 && key.length >= 8;
   const sim = Math.max(nameSimilarity(dealer, clean), nameSimilarity(dealer, u.n) * 0.9);
   const contains = containsName(u.n, dealer);
   const ascii = isAscii(dealer);
   const ak = asciiKey(dealer);
   const hk = asciiKey(u.h);
   const handleHit = ascii && ak.length >= 4 && (hk === ak || hk.startsWith(ak) || (hk.length >= 6 && ak.startsWith(hk)));
-  let score = Math.max(sim, contains ? (key.length >= 6 ? 0.95 : 0.9) : 0, handleHit ? 0.88 : 0);
+  let score = Math.max(sim, contains || exact ? (key.length >= 6 ? 0.95 : 0.9) : 0, handleHit ? 0.88 : 0, topExact ? 0.97 : 0);
   const wf = WF_MARK.test(u.n);
   if (wf) score += 0.12;
   // Generic Latin names collide with unrelated accounts: require Japanese or WF context,
   // and a name/handle match rather than mere similarity (e.g. "Association Awake").
-  if (ascii && !wf && !hasJa(u.n)) score -= 0.1;
-  if (ascii && !contains && !handleHit) score = Math.min(score, 0.8);
+  if (ascii && !wf && !hasJa(u.n) && !topExact) score -= 0.1;
+  if (ascii && !contains && !exact && !handleHit) score = Math.min(score, 0.8);
   if (ascii && key.length <= 3 && !wf && !hasJa(u.n)) score = 0;
   // Very short names need an exact match.
   if (key.length <= 3 && matchKey(clean) !== key && hk !== ak) score *= 0.5;
@@ -228,7 +236,7 @@ function main() {
     const e = byId.get(r.id);
     if (!e) continue;
     const scored = r.users
-      .map((u) => ({ u, s: scoreCandidate(e.name, u) + (wfAuthors.has(u.h.toLowerCase()) ? 0.1 : 0) }))
+      .map((u, rank) => ({ u, s: scoreCandidate(e.name, u, rank) + (wfAuthors.has(u.h.toLowerCase()) ? 0.1 : 0) }))
       .sort((a, b) => b.s - a.s);
     const top = scored[0];
     if (top && top.s >= 0.82) best.set(e.id, { handle: top.u.h, name: top.u.n, avatar: top.u.img, userId: top.u.id, score: top.s });
@@ -280,8 +288,16 @@ function main() {
     // Keep an earlier high-confidence match unless the new one is also high-confidence.
     if (prev && prev.confidence === "high" && m.confidence !== "high") continue;
     if (!prev || prev.handle.toLowerCase() !== m.handle.toLowerCase() || prev.confidence !== m.confidence) added++;
-    accounts[e.id] = { ...m, matchedAt: prev && prev.handle === m.handle ? prev.matchedAt : nowIso };
+    accounts[e.id] = { ...m, matchedAt: prev && prev.handle === m.handle ? prev.matchedAt : nowIso, ...(prev?.backfilled && prev.handle === m.handle ? { backfilled: true } : {}) };
   }
+
+  // Mark accounts whose full history (since October) was searched in this raw data.
+  const backfilledHandles = new Set<string>();
+  for (const p of pages) {
+    if (!p.query?.includes("since:2026-10-01") || !p.query.includes("from:")) continue;
+    for (const m of p.query.matchAll(/from:([A-Za-z0-9_]{1,15})/g)) backfilledHandles.add(m[1].toLowerCase());
+  }
+  for (const a of Object.values(accounts)) if (backfilledHandles.has(a.handle.toLowerCase())) a.backfilled = true;
 
   // 4) WF2027 posts per exhibitor. Verified accounts (high confidence or curated): WF / sale posts.
   //    Unverified accounts: only WF posts that also name the exhibitor — which confirms the account.
@@ -306,7 +322,8 @@ function main() {
     for (const h of hs)
       for (const t of postsByHandle.get(h) ?? []) {
         if (prevIds.has(t.id) || t.reply) continue;
-        if (!WF_POST.test(t.text) && !(t.media.length && SALE.test(t.text))) continue;
+        const wf = WF_POST.test(t.text);
+        if (!wf && !(t.media.length && SALE.test(t.text) && !OTHER_EVENT.test(t.text))) continue;
         fresh.push(toRecord(t, nowIso));
       }
     if (!fresh.length) continue;

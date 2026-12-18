@@ -82,7 +82,12 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
               ? "出展者のX・Webサイト：調査で確認したもの、公式出展画像に印字されたアカウント（OCRで自動読み取り・未確認表示）、利用者からの情報提供。"
               : "Exhibitors' X accounts and websites: researched and confirmed links, handles printed on the official exhibit images (read automatically by OCR, marked as unverified) and contributions from visitors."}
           </li>
-          <li>{ja ? "公式サイトの新着情報（WordPress API）。" : "Official news from the WF website (WordPress API)."}</li>
+          <li>
+            {ja
+              ? "出展者のX（旧Twitter）投稿：各出展者のXアカウントをX上で検索して照合し、WF2027冬に向けた頒布物の投稿（写真・価格・数量・当日版権）を毎日収集。AIが投稿から頒布物の一覧と概要を抽出しています（投稿時点の情報です）。"
+              : "Exhibitors' posts on X: each exhibitor's X account is looked up on X and matched, and their WF2027 posts about items for sale (photos, prices, quantities, licensed items) are collected daily. An AI extracts item lists and summaries from the posts (information as posted)."}
+          </li>
+          <li>{ja ? "公式サイトの新着情報。" : "Official news from the WF website."}</li>
         </ul>
       </Card>
 
