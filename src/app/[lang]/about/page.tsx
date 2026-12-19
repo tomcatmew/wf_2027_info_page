@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { BellRing, Database, Heart, Map, RefreshCw, ShieldAlert, Sparkles } from "lucide-react";
-import { NEW_DAYS, OFFICIAL_SITE, REPO_URL, UPDATED_DAYS } from "@/lib/constants";
+import { BellRing, Database, Heart, Map, RefreshCw, ShieldAlert, Sparkles, Tag } from "lucide-react";
+import { CONTACT_EMAIL, NEW_DAYS, OFFICIAL_SITE, UPDATED_DAYS } from "@/lib/constants";
 import { isLocale, translate } from "@/lib/i18n";
 import { getPublicData } from "@/lib/server-data";
 import type { Locale } from "@/lib/types";
@@ -69,8 +69,8 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
           </li>
           <li>
             {ja
-              ? "公式ディーラー検索（ブース番号・出展画像・当日版権タイトル）— 公開され次第（2027年1月予定）自動で取り込みます。"
-              : "The official dealer search (booth numbers, exhibit images, licensed titles) — imported automatically as soon as it is published (planned for January 2027)."}
+              ? "公式ディーラー検索（ブース番号・出展画像・当日版権タイトル）— 2027年1月公開予定。"
+              : "The official dealer search (booth numbers, exhibit images, licensed titles) — to be published in January 2027."}
           </li>
           <li>
             {ja
@@ -84,25 +84,24 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
           </li>
           <li>
             {ja
-              ? "出展者のX（旧Twitter）投稿：各出展者のXアカウントをX上で検索して照合し、WF2027冬に向けた頒布物の投稿（写真・価格・数量・当日版権）を毎日収集。AIが投稿から頒布物の一覧と概要を抽出しています（投稿時点の情報です）。"
-              : "Exhibitors' posts on X: each exhibitor's X account is looked up on X and matched, and their WF2027 posts about items for sale (photos, prices, quantities, licensed items) are collected daily. An AI extracts item lists and summaries from the posts (information as posted)."}
+              ? "出展者のX（旧Twitter）投稿：WF2027冬に向けた頒布物の投稿（写真・価格・数量・当日版権）。頒布物の一覧と概要はAIが投稿から抽出しています（投稿時点の情報です）。"
+              : "Exhibitors' posts on X about items for sale at WF2027 Winter (photos, prices, quantities, licensed items). Item lists and summaries are extracted from the posts by AI (information as posted)."}
           </li>
           <li>{ja ? "公式サイトの新着情報。" : "Official news from the WF website."}</li>
         </ul>
       </Card>
 
-      <Card icon={RefreshCw} title={ja ? "毎晩の自動更新" : "Nightly updates"}>
-        <p>
-          {ja
-            ? "毎晩3:00（日本時間）にGitHub Actionsが公式リスト・公式ディーラー検索・新着情報・出展者サイトのフィード・（設定時は）X公式APIを巡回し、変更があればサイトを自動で再構築します。"
-            : "Every night at 03:00 JST a GitHub Actions job re-checks the official list, the official dealer search, official news, exhibitors' website feeds and (when configured) the official X API, and rebuilds the site automatically when something changed."}
-        </p>
-        <div className="flex flex-wrap gap-2 pt-1">
+      <Card icon={RefreshCw} title={ja ? "更新" : "Updates"}>
+        <p>{ja ? "このサイトは毎日更新されています。" : "This site is updated daily."}</p>
+      </Card>
+
+      <Card icon={Tag} title={ja ? "ラベル" : "Labels"}>
+        <div className="flex flex-wrap gap-2">
           <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500 px-2.5 py-1 text-xs font-black text-white">
             <Sparkles className="size-3" /> NEW
           </span>
           <span className="text-xs">
-            {ja ? `前回までのリストになかった出展者（追加から${NEW_DAYS}日間）` : `Exhibitors that were not on the list before (for ${NEW_DAYS} days after they appear)`}
+            {ja ? `新しく追加された出展者（追加から${NEW_DAYS}日間）` : `Newly added exhibitors (for ${NEW_DAYS} days after they appear)`}
           </span>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -110,9 +109,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
             <BellRing className="size-3" /> {ja ? "新着情報" : "UPDATED"}
           </span>
           <span className="text-xs">
-            {ja
-              ? `新しい出展画像・版権タイトル・WF関連のX投稿・サイト更新などが見つかった出展者（${UPDATED_DAYS}日間）`
-              : `Exhibitors with new information — official image or licensed titles, WF-related X posts, website posts (for ${UPDATED_DAYS} days)`}
+            {ja ? `新しい情報が追加された出展者（${UPDATED_DAYS}日間）` : `Exhibitors with newly added information (for ${UPDATED_DAYS} days)`}
           </span>
         </div>
       </Card>
@@ -136,8 +133,11 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
       <Card icon={ShieldAlert} title={ja ? "注意事項・お問い合わせ" : "Disclaimer & contact"}>
         <p>{translate(l, "footer.disclaimer")}</p>
         <p>
-          {ja ? "誤りの報告・情報提供は" : "Report mistakes or contribute information via"} <A href={`${REPO_URL}/issues`}>GitHub Issues</A>
-          {ja ? "へお願いします。" : "."}
+          {ja ? "誤りの報告・情報提供・お問い合わせは、メールでお願いします：" : "For corrections, information or questions, please email "}
+          <a href={`mailto:${CONTACT_EMAIL}`} className="font-semibold text-brand-600 hover:underline">
+            {CONTACT_EMAIL}
+          </a>
+          {ja ? "" : "."}
         </p>
       </Card>
     </div>

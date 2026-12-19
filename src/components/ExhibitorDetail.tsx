@@ -20,7 +20,7 @@ import {
   Store,
   Tag,
 } from "lucide-react";
-import { CATEGORIES, DAYS, REPO_URL, SITE_URL, ZONES } from "@/lib/constants";
+import { CATEGORIES, CONTACT_EMAIL, DAYS, SITE_URL, ZONES } from "@/lib/constants";
 import { pick } from "@/lib/i18n";
 import { computeLabels, coverOf, xImg } from "@/lib/search";
 import type { Exhibitor } from "@/lib/types";
@@ -121,11 +121,12 @@ export function ExhibitorDetail({
     { label: t("detail.searchBooth"), href: `https://booth.pm/ja/search/${encodeURIComponent(e.name)}`, icon: <BoothIcon className="size-3.5" /> },
     { label: t("detail.searchPixiv"), href: `https://www.pixiv.net/search_user.php?s_mode=s_usr&nick=${encodeURIComponent(e.name)}`, icon: <PixivIcon className="size-3.5" /> },
   ];
-  const issueUrl = `${REPO_URL}/issues/new?${new URLSearchParams({
-    title: `[Exhibitor info] ${e.name} (${e.id})`,
-    labels: "exhibitor-info",
-    body: `Exhibitor: ${e.name}\nID: ${e.id}\nPage: ${pageUrl}\n\nX account(s): \nWebsite: \nWhat they will sell at WF2027W: \nSource / notes: \n`,
-  })}`;
+  // "Suggest info / correction" opens an email to the site contact, prefilled for this exhibitor.
+  const mailBody =
+    lang === "ja"
+      ? `出展者: ${e.name}\nID: ${e.id}\nページ: ${pageUrl}\n\nXアカウント: \nWebサイト: \nWF2027冬で頒布するもの: \n情報源・メモ: \n`
+      : `Exhibitor: ${e.name}\nID: ${e.id}\nPage: ${pageUrl}\n\nX account(s): \nWebsite: \nWhat they will sell at WF2027W: \nSource / notes: \n`;
+  const mailUrl = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`[WF2027 Navi] ${e.name} (${e.id})`)}&body=${encodeURIComponent(mailBody.replace(/\n/g, "\r\n"))}`;
   const share = async () => {
     try {
       const url = `${window.location.origin}${pagePath}`;
@@ -422,7 +423,7 @@ export function ExhibitorDetail({
 
         <div className="rounded-2xl border border-dashed border-zinc-300 p-4 dark:border-white/15">
           <p className="text-sm text-zinc-600 dark:text-zinc-300">{t("detail.suggestNote")}</p>
-          <a href={issueUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost mt-2">
+          <a href={mailUrl} className="btn-ghost mt-2">
             <Pencil className="size-4" /> {t("detail.suggest")}
           </a>
         </div>

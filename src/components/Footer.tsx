@@ -1,7 +1,8 @@
 "use client";
 
-import { OFFICIAL_SITE, OFFICIAL_X, REPO_URL } from "@/lib/constants";
-import { GithubIcon, XLogo } from "./BrandIcons";
+import { Mail } from "lucide-react";
+import { CONTACT_EMAIL, OFFICIAL_SITE, OFFICIAL_X } from "@/lib/constants";
+import { XLogo } from "./BrandIcons";
 import { useI18n } from "./I18nProvider";
 
 export function Footer({ generatedAt }: { generatedAt: string }) {
@@ -25,8 +26,8 @@ export function Footer({ generatedAt }: { generatedAt: string }) {
           <a className="btn-ghost !py-1.5 text-xs" href={`https://x.com/${OFFICIAL_X}`} target="_blank" rel="noopener noreferrer">
             <XLogo className="size-3.5" /> @{OFFICIAL_X}
           </a>
-          <a className="btn-ghost !py-1.5 text-xs" href={REPO_URL} target="_blank" rel="noopener noreferrer">
-            <GithubIcon className="size-3.5" /> {t("footer.source")}
+          <a className="btn-ghost !py-1.5 text-xs" href={`mailto:${CONTACT_EMAIL}`}>
+            <Mail className="size-3.5" /> {t("footer.contact")}: {CONTACT_EMAIL}
           </a>
         </div>
       </div>

@@ -178,7 +178,7 @@ const ja = {
   "footer.disclaimer":
     "本サイトはファンによる非公式ナビです。ワンダーフェスティバル実行委員会・株式会社海洋堂とは関係ありません。最新・正確な情報は必ず公式サイトでご確認ください。",
   "footer.updated": "データ更新: {d}",
-  "footer.source": "ソースコード",
+  "footer.contact": "お問い合わせ",
   "footer.official": "公式サイト",
   "common.all": "すべて",
   "common.yes": "はい",
@@ -374,7 +374,7 @@ const en: Dict = {
   "footer.disclaimer":
     "This is an unofficial fan-made guide, not affiliated with the Wonder Festival Executive Committee or Kaiyodo. Always check the official site for the latest and most accurate information.",
   "footer.updated": "Data updated: {d}",
-  "footer.source": "Source code",
+  "footer.contact": "Contact",
   "footer.official": "Official site",
   "common.all": "All",
   "common.yes": "Yes",
