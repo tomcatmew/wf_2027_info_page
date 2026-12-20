@@ -5789,5 +5789,21 @@
     ],
     "confidence": "medium",
     "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+  },
+  "26dff27c5d": {
+    "name": "BnA Sound Studio",
+    "x": [
+      "bnass_ponipiyo"
+    ],
+    "instagram": "https://www.instagram.com/bnass_ponipiyo",
+    "wfInfo": {
+      "ja": "WF2027冬の頒布予定：ゴジラ(1995)ソフビ、グリッドマン、魔王カーンデジファー（電光超人グリッドマン）、その他版権ソフビ、オリジナルソフビ。",
+      "en": "Planned for WF2027 Winter: Godzilla (1995) sofubi, Gridman, Demon Lord Khan Digifer (Gridman the Hyper Agent), other licensed sofubi and original sofubi."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://x.com/bnass_ponipiyo",
+      "https://www.instagram.com/bnass_ponipiyo"
+    ]
   }
 }

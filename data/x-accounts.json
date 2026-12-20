@@ -2459,11 +2459,12 @@
     "name": "ポニぴよ🦄 BNASS(ビナス)【BnA SoundStudio】",
     "avatar": "https://pbs.twimg.com/profile_images/2119375735311962112/5MYq55-p_200x200.jpg",
     "userId": "1895653530557693952",
-    "confidence": "medium",
-    "source": "typeahead",
-    "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true
+    "confidence": "high",
+    "source": "manual",
+    "score": 1,
+    "matchedAt": "2026-12-20T00:00:00.000Z",
+    "context": true,
+    "backfilled": false
   },
   "270c39e91c": {
     "handle": "pacosg",
