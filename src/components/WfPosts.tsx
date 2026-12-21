@@ -6,6 +6,7 @@ import { pick } from "@/lib/i18n";
 import { xImg } from "@/lib/search";
 import type { Exhibitor, WfPost } from "@/lib/types";
 import { XLogo } from "./BrandIcons";
+import { artistKindClass } from "./Badges";
 import { useI18n } from "./I18nProvider";
 import { Lightbox, type LightboxImage } from "./Lightbox";
 
@@ -16,11 +17,13 @@ const kindClass: Record<WfPost["kind"], string> = {
   other: "bg-zinc-500/15 text-zinc-600 dark:text-zinc-300",
 };
 
-/** "What they will sell at WF2027": photo gallery + posts from the exhibitor's X account. */
+/** "What they will sell at WF2027": photo gallery + posts from the exhibitor's X account and the artists at its table. */
 export function WfPostsSection({ e, adult }: { e: Exhibitor; adult: boolean }) {
   const { t, lang } = useI18n();
   const posts = useMemo(() => e.wfPosts ?? [], [e.wfPosts]);
   const [open, setOpen] = useState<number | null>(null);
+  // Posts by artists sold at this table (consignment, shared table, prototypes) carry the artist's name.
+  const artistOf = useMemo(() => new Map((e.artists ?? []).flatMap((a) => (a.x ? [[a.x.toLowerCase(), a] as const] : []))), [e.artists]);
   const [reveal, setReveal] = useState(false);
   const images: LightboxImage[] = useMemo(
     () =>
@@ -40,7 +43,9 @@ export function WfPostsSection({ e, adult }: { e: Exhibitor; adult: boolean }) {
         <h3 className="flex items-center gap-2 text-base font-extrabold">
           <ShoppingBag className="size-5 text-brand-500" /> {t("detail.items")}
         </h3>
-        <span className="text-xs text-zinc-500">{t("detail.itemsNote")}</span>
+        <span className="text-xs text-zinc-500">
+          {t(posts.some((p) => artistOf.has(p.handle.toLowerCase())) ? "detail.itemsNoteArtists" : "detail.itemsNote")}
+        </span>
       </div>
       {e.sells && <p className="rounded-xl bg-white/70 p-3 text-sm leading-relaxed font-medium dark:bg-white/5">{pick(lang, e.sells)}</p>}
 
@@ -90,6 +95,11 @@ export function WfPostsSection({ e, adult }: { e: Exhibitor; adult: boolean }) {
               <span className="inline-flex items-center gap-1 text-zinc-500">
                 <XLogo className="size-3" />@{p.handle}
               </span>
+              {artistOf.has(p.handle.toLowerCase()) && (
+                <span className={`rounded-md px-1.5 py-0.5 font-bold ${artistKindClass[artistOf.get(p.handle.toLowerCase())!.kind]}`}>
+                  {t(`detail.artistKind.${artistOf.get(p.handle.toLowerCase())!.kind}`)}: {artistOf.get(p.handle.toLowerCase())!.name}
+                </span>
+              )}
               {p.prices?.map((pr) => (
                 <span key={pr} className="rounded-md bg-emerald-500/10 px-1.5 py-0.5 font-bold text-emerald-700 dark:text-emerald-300">
                   {pr}

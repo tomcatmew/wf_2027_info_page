@@ -26,6 +26,10 @@ An unofficial, bilingual (日本語 / English) guide to **every exhibitor at Won
   daily. The latest sale photo becomes the card thumbnail; the detail view shows every photo, the posts and an AI-extracted
   item list (name / price / quantity) with a one-line "what they sell" summary in Japanese and English.
   See [scripts/x-browser/README.md](scripts/x-browser/README.md).
+- **Artists at a table** (原型師・委託・合同卓): when a dealer sells other creators' works (prototypes it produces,
+  consigned kits, or creators sharing the table), its page lists each artist with their X account and works, and their
+  WF posts appear among the dealer's posts, tagged with the artist's name. The nightly X scan finds new cases in posts
+  (「〇〇さんの卓で」, 委託, 合同卓…) and checks each one from its post.
 
 ## Data sources
 
@@ -56,6 +60,7 @@ data/                    committed dataset (updated nightly)
   x-posts.json           exhibitor → WF2027 posts (text, photos, prices)     │ written by the local
   x-items.json           post → AI-extracted items (name, price, quantity)   │ nightly X scan
   x-sells.json           exhibitor → "what they sell" summary (ja/en)        │
+  x-artists.json         exhibitor → artists sold at its table (checked)     │
   x-updates.json         X-derived UPDATED events                            ┘
   news.json, meta.json, x-state.json, web-state.json
 scripts/
@@ -112,6 +117,19 @@ Open an issue with the **Exhibitor info** form (linked from every exhibitor page
   "website": "https://example.com/",
   "desc": { "ja": "…", "en": "…" },
   "wfInfo": { "ja": "WF2027冬の新作…", "en": "New at WF2027W…" }
+}
+```
+
+A dealer that sells other creators' works lists them in `artists`: `kind` is `prototype` (原型師), `consign` (委託) or
+`shared` (合同卓・間借り), and `event` the show the information is from.
+
+```json
+"bc51906638": {
+  "x": ["edo_lhc"],
+  "artists": [
+    { "name": "maeng_ii", "x": "Maeng_ii", "kind": "prototype", "works": { "ja": "…", "en": "…" }, "event": "WF2026S",
+      "source": "https://x.com/Maeng_ii/status/2079527026810323071" }
+  ]
 }
 ```
 

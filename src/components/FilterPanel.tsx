@@ -37,6 +37,7 @@ const statusLabel: Record<StatusKey, I18nKey> = {
   favorites: "filter.favorites",
   past: "filter.past",
   sale: "filter.sale",
+  artists: "filter.artists",
 };
 
 export function toggleIn<T>(arr: T[], v: T): T[] {

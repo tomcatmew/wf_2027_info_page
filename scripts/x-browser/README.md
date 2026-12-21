@@ -10,7 +10,10 @@ How it works:
 1. `scripts/x-plan.ts` writes `x-raw/<date>/plan.json`:
    - search-box suggestion lookups for exhibitors that have no confirmed X account yet (finds e.g. `EnteiRyu → @BadZrlwt`),
    - searches for the event hashtags (`#WF2027W`, `#ワンフェス2027冬`, …),
-   - batched `(from:a OR from:b …) (ワンフェス OR 頒布 OR 新作 OR 円 …) since:` searches covering every known exhibitor account.
+   - searches for posts about artists sold at a dealer's table (委託, 合同卓, 間借り, 「〇〇さんの卓で」, 「〇〇から発売」…),
+   - batched `(from:a OR from:b …) (ワンフェス OR 頒布 OR 新作 OR 円 …) since:` searches covering every known exhibitor
+     account, and the artists at their tables in smaller batches of their own. X matches the keywords against display
+     names too, so an account named "…@次はWF" returns every post it makes and fills its batch's pages.
 2. `scripts/x-browser/receiver.mjs` serves the plan and writes results to disk (x.com's CSP blocks direct
    connections to localhost, so the page talks to a small popup window on `127.0.0.1:8787`).
 3. `scripts/x-browser/harvester.js` is injected into an x.com tab. It does not call X's API itself — it
@@ -26,9 +29,15 @@ How it works:
    shown on the site as "@handle?" only when something ties it to the figure scene (Japanese or WF-marked
    display name, or posts found by the keyword searches). A short name that is only part of the exhibitor's
    name ("28" in "モンスターメーカー 28") is not a match. Accounts whose history search was cut short are
-   searched again the next night.
+   searched again the next night. It also reads the posts for artists sold at an exhibitor's table (the exhibitor
+   naming a partner, 「@a さんとの合同卓」 or 「原型: @a」, or an artist naming the table they sell at, 「@host さんの卓で」)
+   → `data/x-artists.json`, and keeps those artists' WF posts with the exhibitor's. Posts that reply to another
+   account are not kept; a reply to one's own post (a thread) is.
 5. `scripts/x-extract.ts prep|merge` hands sale posts to an AI extractor (Claude) that lists the items with
    price and quantity and writes a one-line "what they sell" summary → `data/x-items.json`, `data/x-sells.json`.
+   It also hands over the artist finds not checked yet (`artists.json`): the checker confirms or rejects each one
+   from its post (`artists-result.json`), and `merge` stores the verdicts in `data/x-artists.json`. Rejected finds
+   are hidden on the site.
 6. `npm run data` + commit + push → Vercel redeploys.
 
 ## Run it manually

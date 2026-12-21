@@ -71,6 +71,7 @@ export function indexExhibitors(list: Exhibitor[], baselineDate: string): Indexe
         e.displayName,
         ...(e.x ?? []).map((h) => `@${h} ${h}`),
         ...(e.members ?? []).map((m) => m.name),
+        ...(e.artists ?? []).flatMap((a) => [a.name, ...(a.x ? [`@${a.x} ${a.x}`] : []), a.works?.ja, a.works?.en]),
         ...(e.xAuto ?? []).map((a) => `@${a.handle} ${a.handle}`),
         e.bio,
         e.desc?.ja,
@@ -109,8 +110,8 @@ export function indexExhibitors(list: Exhibitor[], baselineDate: string): Indexe
 export type SortKey = "official" | "posts" | "name" | "booth" | "updated" | "added" | "followers" | "random";
 export const SORT_KEYS: SortKey[] = ["official", "posts", "booth", "updated", "added", "name", "followers", "random"];
 
-export type StatusKey = "new" | "updated" | "sale" | "hasX" | "hasWeb" | "hasImage" | "past" | "favorites";
-export const STATUS_KEYS: StatusKey[] = ["sale", "new", "updated", "favorites", "hasX", "hasWeb", "hasImage", "past"];
+export type StatusKey = "new" | "updated" | "sale" | "artists" | "hasX" | "hasWeb" | "hasImage" | "past" | "favorites";
+export const STATUS_KEYS: StatusKey[] = ["sale", "new", "updated", "favorites", "artists", "hasX", "hasWeb", "hasImage", "past"];
 
 export interface Filters {
   q: string;
@@ -197,6 +198,11 @@ export function hasX(e: Exhibitor): boolean {
   return !!(e.x?.length || e.xAuto?.length);
 }
 
+/** Artists sold at the table (consignment, shared table, prototypes), leaving out scan finds that need confirmation. */
+export function tableArtists(e: Exhibitor) {
+  return (e.artists ?? []).filter((a) => a.auto !== "medium");
+}
+
 /** Filter without sorting. */
 export function matchFilters(list: IndexedExhibitor[], f: Filters, favorites: Set<string>): IndexedExhibitor[] {
   const terms = f.q
@@ -220,6 +226,7 @@ export function matchFilters(list: IndexedExhibitor[], f: Filters, favorites: Se
       if (s === "hasImage" && !e._hasImage) return false;
       if (s === "past" && !e.past?.length) return false;
       if (s === "sale" && !e._hasSale) return false;
+      if (s === "artists" && !tableArtists(e).length) return false;
       if (s === "favorites" && !favorites.has(e.id)) return false;
     }
     for (const t of terms) if (!e._hay.includes(t)) return false;
@@ -254,6 +261,7 @@ export function facetCounts(list: IndexedExhibitor[], f: Filters, favorites: Set
         if (e._hasImage) inc("hasImage");
         if (e.past?.length) inc("past");
         if (e._hasSale) inc("sale");
+        if (tableArtists(e).length) inc("artists");
       }
     }
     out[g] = m;

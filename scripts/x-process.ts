@@ -2,16 +2,18 @@
  * Turn raw X harvest data (collected in a logged-in browser by scripts/x-browser/harvester.js)
  * into committed datasets:
  *   data/x-accounts.json  exhibitor id → matched X account (confidence + evidence)
- *   data/x-posts.json     exhibitor id → WF2027-related posts (text, photos, prices, quantities)
+ *   data/x-artists.json   exhibitor id → artists sold at its table (consignment, shared table, credited prototypes)
+ *   data/x-posts.json     exhibitor id → WF2027-related posts (text, photos, prices, quantities), its artists' included
  * and record UPDATED events for posts that are new since the previous run.
  *
  *   npx tsx scripts/x-process.ts [rawDir]      (default: ./x-raw)
  */
 import fs from "node:fs";
 import path from "node:path";
+import { ARTISTS_FILE, type AutoArtist, eventOf, eventRank, findArtists, loadAutoArtists, trustedAutoArtists } from "./lib/artists";
 import { matchKey, nameSimilarity } from "./lib/normalize";
-import { curatedHandles, files, loadExhibitors, readJson, ROOT, writeJson, DATA_DIR, xHandlesOf } from "./lib/store";
-import type { CuratedInfo, ExhibitorRecord, UpdateEvent } from "../src/lib/types";
+import { artistHandlesOf, curatedHandles, files, loadExhibitors, readJson, ROOT, writeJson, DATA_DIR, xHandlesOf } from "./lib/store";
+import type { ArtistKind, CuratedInfo, ExhibitorRecord, UpdateEvent } from "../src/lib/types";
 
 const RAW = path.resolve(process.argv[2] ?? path.join(ROOT, "x-raw"));
 const ACCOUNTS_FILE = path.join(DATA_DIR, "x-accounts.json");
@@ -20,6 +22,8 @@ const POSTS_FILE = path.join(DATA_DIR, "x-posts.json");
 const UPDATES_FILE = path.join(DATA_DIR, "x-updates.json");
 /** Posts older than this are not about WF2027 Winter. */
 const SINCE = Date.parse("2026-10-01T00:00:00+09:00");
+/** Artist finds may come from a dealer's earlier lineups (WF2026 Winter on), labelled with their show. */
+const ARTIST_SINCE = Date.parse("2025-08-10T00:00:00+09:00");
 const MAX_POSTS = 12;
 
 interface RawUser {
@@ -86,6 +90,10 @@ export interface XPostRecord {
 }
 
 // ---------- helpers ----------
+/** A reply to someone else. A reply to oneself continues the author's own thread and counts as a post. */
+const replyToOther = (t: RawTweet) => !!t.reply && t.reply.toLowerCase() !== t.user?.handle.toLowerCase();
+/** The @addressees X puts at the start of a reply. */
+const LEADING_MENTIONS = /^(?:\s*@[A-Za-z0-9_]{1,15})+\s*/;
 const decode = (s: string) => s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 
 function readJsonl<T>(file: string): T[] {
@@ -109,6 +117,8 @@ export const WF_POST = /ワンフェス|ワンダーフェスティバル|wonder
 const SALE = /[¥￥]\s?\d|\d[\d,，]*\s?円|頒布|販売|新作|予約|限定|完成品|ガレージキット|レジンキット|キット|ソフビ|お品書き|おしながき|価格|値段|税込/;
 const LICENSE = /版権(?:許諾|申請|元)|当日版権|許諾/;
 /** Other conventions: a post about them (without mentioning WF) is not about WF2027. */
+/** Names Wonder Festival itself (卓番 / お品書き / 当日版権 alone are used at other shows too). */
+const WF_NAMED = /ワンフェス|ワンダーフェス|wonder\s*festival|wonfes|(?<![a-z])WF\s?20\d\d|WF2[67]|#WF|WF[冬夏]|[冬夏]WF/i;
 const OTHER_EVENT = /コミケ|コミックマーケット|C1\d\d|トレフェス|トレジャーフェスタ|TFO|デザフェス|デザインフェスタ|となモ|コミティア|スーフェス|スーパーフェスティバル|ホビラン|ホビーラウンド|AKガーデン|AKG|キャラホビ|ホビコン|ホビーコン|博麗|例大祭|即売会|オンリー|ゲムマ|ゲームマーケット|イベント限定|通販開始|BOOTH/i;
 const ANNOUNCE = /出展|当選|参加|卓番|ブース|ディーラー/;
 
@@ -196,7 +206,8 @@ function classify(text: string, hasMedia: boolean): XPostRecord["kind"] {
 }
 
 function toRecord(t: RawTweet, nowIso: string): XPostRecord {
-  const text = decode(t.text);
+  // A thread post that answers someone starts with their @handle: not part of what the author says.
+  const text = t.reply ? decode(t.text).replace(LEADING_MENTIONS, "") : decode(t.text);
   const media = t.media.filter((m) => m.type === "photo" || m.type === "video" || m.type === "animated_gif").map((m) => m.url);
   const qMedia = (t.quoted?.media ?? []).map((m) => m.url);
   const allMedia = media.length ? media : qMedia;
@@ -255,6 +266,12 @@ function main() {
   // often a licensor, a friend's booth or a shared table, not the author.
   const keyed = exhibitors.map((e) => ({ e, key: matchKey(e.name) })).filter((x) => x.key.length >= 3);
   const postEvidence = new Map<string, { handle: string; name: string; avatar?: string; userId?: string; url: string; inName: boolean }>();
+  // An artist sold at a table often names it in their display name ("CS3@左手工房"): that is not the dealer's account.
+  const artistsBefore = loadAutoArtists();
+  const artistTables = new Map<string, Set<string>>(); // artist handle (lowercase) → exhibitor ids
+  const addArtist = (h: string, id: string) => artistTables.set(h.toLowerCase(), (artistTables.get(h.toLowerCase()) ?? new Set()).add(id));
+  for (const [id, c] of Object.entries(curated)) for (const h of artistHandlesOf(c)) addArtist(h, id);
+  for (const [id, list] of Object.entries(artistsBefore)) for (const a of list) if (a.judged !== "no") addArtist(a.handle, id);
   const seenAuthors = new Set<string>();
   for (const t of wfPosts) {
     const u = t.user!;
@@ -262,7 +279,7 @@ function main() {
     seenAuthors.add(u.handle);
     for (const { e, key } of keyed) {
       if (key.length <= 4 && matchKey(cleanDisplayName(u.name)) !== key) continue;
-      if (!containsName(u.name, e.name)) continue;
+      if (!containsName(u.name, e.name) || artistTables.get(u.handle.toLowerCase())?.has(e.id)) continue;
       if (!postEvidence.has(e.id)) postEvidence.set(e.id, { handle: u.handle, name: u.name, avatar: u.avatar, userId: u.id, url: `https://x.com/${u.handle}/status/${t.id}`, inName: true });
     }
   }
@@ -326,11 +343,12 @@ function main() {
   for (const a of Object.values(accounts)) if (backfilledHandles.has(a.handle.toLowerCase())) a.backfilled = true;
   // Curated handles keep the same flag in x-backfill.json (they have no x-accounts.json entry of their own).
   const xBackfill = readJson<Record<string, boolean>>(files.xBackfill, {});
-  for (const h of curatedHandles(curated)) if (backfilledHandles.has(h)) xBackfill[h] = true;
+  for (const h of [...curatedHandles(curated), ...Object.values(artistsBefore).flatMap((l) => l.map((a) => a.handle.toLowerCase()))])
+    if (backfilledHandles.has(h)) xBackfill[h] = true;
   writeJson(files.xBackfill, Object.fromEntries(Object.entries(xBackfill).sort((a, b) => a[0].localeCompare(b[0]))));
 
-  // 4) WF2027 posts per exhibitor. Verified accounts (high confidence or curated, members included): WF / sale posts.
-  //    Unverified accounts: only WF posts that also name the exhibitor — which confirms the account.
+  // 4) Verified accounts (high confidence or curated, members included). An unverified match is confirmed by a WF post
+  //    of its own that names the exhibitor.
   const verifiedHandles = (e: ExhibitorRecord) =>
     [...new Set([accounts[e.id]?.confidence === "high" ? accounts[e.id].handle : null, ...xHandlesOf(curated[e.id])].filter(Boolean).map((h) => h!.toLowerCase()))];
   for (const e of exhibitors) {
@@ -341,27 +359,120 @@ function main() {
     if (proof) accounts[e.id] = { ...a, confidence: "high", source: "post", evidence: `https://x.com/${a.handle}/status/${proof.id}` };
   }
   const handlesOf = verifiedHandles;
+  const owners = new Map<string, string[]>(); // verified handle (lowercase) → exhibitor ids
+  for (const e of exhibitors) for (const h of handlesOf(e)) owners.set(h, [...(owners.get(h) ?? []), e.id]);
+
+  // 5) Artists sold at an exhibitor's table: prototypes the dealer credits (原型), consignment (委託) and shared tables
+  //    (合同卓 / 間借り). Either the dealer's own WF post names them, or an artist's post names the dealer's table.
+  const xArtists = loadAutoArtists();
+  let artistsFound = 0;
+  const record = (id: string, a: Omit<AutoArtist, "foundAt">) => {
+    const k = a.handle.toLowerCase();
+    const e = byId.get(id);
+    // The exhibitor's own accounts and artists already listed by hand need no scan find.
+    if (!e || handlesOf(e).includes(k) || artistHandlesOf(curated[id]).some((h) => h.toLowerCase() === k)) return;
+    const list = (xArtists[id] ??= []);
+    const prev = list.find((p) => p.handle.toLowerCase() === k);
+    if (!prev) {
+      list.push({ ...a, foundAt: nowIso });
+      artistsFound++;
+      return;
+    }
+    // A newer show, or a plainer post about the same show, replaces the evidence. A find the nightly check rejected
+    // is checked again only for a newer show.
+    const newer = eventRank(a.event) > eventRank(prev.event);
+    if (newer || (eventRank(a.event) === eventRank(prev.event) && prev.confidence === "medium" && a.confidence === "high")) {
+      Object.assign(prev, { kind: a.kind, via: a.via, confidence: a.confidence, post: a.post, text: a.text, at: a.at, event: a.event });
+      if (newer) {
+        delete prev.judged;
+        delete prev.works;
+      }
+    }
+    prev.name ??= a.name;
+    prev.avatar ??= a.avatar;
+  };
+  for (const t of tweets.values()) {
+    if (Date.parse(t.createdAt) < ARTIST_SINCE) continue;
+    // Replies count too ("@friend 来年はGonさん(@hibikigon)と合同卓にて…"), without their leading @addressees.
+    const text = t.reply ? decode(t.text).replace(LEADING_MENTIONS, "") : decode(t.text);
+    const author = t.user!;
+    const authorOwners = owners.get(author.handle.toLowerCase()) ?? [];
+    const wf = WF_NAMED.test(text);
+    const base = { post: `https://x.com/${author.handle}/status/${t.id}`, text: text.slice(0, 400), at: new Date(t.createdAt).toISOString(), event: eventOf(text, t.createdAt) };
+    for (const hit of findArtists(text, [author.handle])) {
+      const mentioned = owners.get(hit.handle.toLowerCase()) ?? [];
+      if (hit.role !== "host" && authorOwners.length && wf && !mentioned.some((id) => authorOwners.includes(id))) {
+        // The author's table sells the mentioned artist's works. An account that is another exhibitor's needs the check.
+        for (const id of authorOwners)
+          record(id, { handle: hit.handle, name: hit.name, kind: hit.kind, via: "host", confidence: hit.strong && !mentioned.length ? "high" : "medium", ...base });
+      } else if (hit.role !== "guest" && mentioned.length && !authorOwners.length && (wf || hit.role === "host")) {
+        // The author's works are sold at the mentioned exhibitor's table ("「左手工房@edo_lhc」より発売予定").
+        // Without a WF mention it may be about the dealer's shop or another show: the nightly check decides.
+        for (const id of mentioned)
+          record(id, {
+            handle: author.handle,
+            name: cleanDisplayName(author.name) || undefined,
+            avatar: author.avatar,
+            kind: hit.kind,
+            via: "artist",
+            confidence: hit.strong && wf ? "high" : "medium",
+            ...base,
+          });
+      }
+    }
+  }
+
+  // 6) WF2027 posts per exhibitor. Its own accounts: WF / sale posts. Artists sold at its table: their WF posts (a
+  //    shared-table artist's sale posts too), unless the post is about another table.
+  const artistsOf = (e: ExhibitorRecord) => {
+    const own = new Set(handlesOf(e));
+    const list: { h: string; kind: ArtistKind }[] = [
+      ...(curated[e.id]?.artists ?? []).flatMap((a) => (a.x ? [{ h: a.x.replace(/^@/, "").toLowerCase(), kind: a.kind }] : [])),
+      ...trustedAutoArtists(xArtists[e.id]).map((a) => ({ h: a.handle.toLowerCase(), kind: a.kind })),
+    ];
+    return list.filter((a, i) => !own.has(a.h) && list.findIndex((b) => b.h === a.h) === i);
+  };
+  const tablesOfArtist = new Map<string, number>();
+  for (const e of exhibitors) for (const a of artistsOf(e)) tablesOfArtist.set(a.h, (tablesOfArtist.get(a.h) ?? 0) + 1);
+  const mentionsOf = (text: string) => [...text.matchAll(/@([A-Za-z0-9_]{1,15})/g)].map((m) => m[1].toLowerCase());
+  const namesTable = (text: string, e: ExhibitorRecord) => mentionsOf(text).some((h) => handlesOf(e).includes(h)) || containsName(text, e.name);
+  const namesOtherTable = (text: string, e: ExhibitorRecord) => mentionsOf(text).some((h) => (owners.get(h) ?? []).some((id) => id !== e.id));
 
   let newPosts = 0;
   for (const e of exhibitors) {
     const hs = handlesOf(e);
-    if (!hs.length) continue;
+    const artists = artistsOf(e);
+    if (!hs.length && !artists.length) continue;
     const prev = postsById[e.id] ?? [];
     const prevIds = new Set(prev.map((p) => p.id));
     const fresh: XPostRecord[] = [];
     for (const h of hs)
       for (const t of postsByHandle.get(h) ?? []) {
-        if (prevIds.has(t.id) || t.reply) continue;
+        if (prevIds.has(t.id) || replyToOther(t)) continue;
         const wf = WF_POST.test(t.text);
         if (!wf && !(t.media.length && SALE.test(t.text) && !OTHER_EVENT.test(t.text))) continue;
         fresh.push(toRecord(t, nowIso));
       }
+    for (const a of artists)
+      for (const t of postsByHandle.get(a.h) ?? []) {
+        if (prevIds.has(t.id) || replyToOther(t)) continue;
+        const here = namesTable(t.text, e);
+        // An artist with a table of its own, or sold at several tables: only posts that name this one.
+        if ((owners.has(a.h) || (tablesOfArtist.get(a.h) ?? 0) > 1) && !here) continue;
+        if (!here && namesOtherTable(t.text, e)) continue;
+        const ok =
+          a.kind === "shared"
+            ? WF_POST.test(t.text) || (t.media.length && SALE.test(t.text) && !OTHER_EVENT.test(t.text))
+            : WF_NAMED.test(t.text) && !(OTHER_EVENT.test(t.text) && !/ワンフェス|ワンダーフェス|WF\s?2027/i.test(t.text));
+        if (ok) fresh.push(toRecord(t, nowIso));
+      }
     if (!fresh.length) continue;
+    const ownSet = new Set(hs);
     const merged = [...fresh, ...prev]
       .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
       .filter((p, i, a) => a.findIndex((q) => q.id === p.id) === i)
-      // keep sale / license posts first when trimming
-      .sort((a, b) => rank(a) - rank(b) || b.createdAt.localeCompare(a.createdAt))
+      // keep sale / license posts first when trimming, the exhibitor's own before its artists'
+      .sort((a, b) => rank(a) - rank(b) || Number(!ownSet.has(a.handle.toLowerCase())) - Number(!ownSet.has(b.handle.toLowerCase())) || b.createdAt.localeCompare(a.createdAt))
       .slice(0, MAX_POSTS)
       .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
     postsById[e.id] = merged;
@@ -388,11 +499,16 @@ function main() {
   writeJson(UPDATES_FILE, Object.fromEntries(Object.entries(xUpdates).sort((a, b) => a[0].localeCompare(b[0]))));
   writeJson(ACCOUNTS_FILE, Object.fromEntries(Object.entries(accounts).sort((a, b) => a[0].localeCompare(b[0]))));
   writeJson(POSTS_FILE, Object.fromEntries(Object.entries(postsById).sort((a, b) => a[0].localeCompare(b[0]))));
+  writeJson(ARTISTS_FILE, Object.fromEntries(Object.entries(xArtists).filter(([, l]) => l.length).sort((a, b) => a[0].localeCompare(b[0]))));
   const vals = Object.values(accounts);
   console.log(
     `accounts: ${vals.length} matched (${vals.filter((v) => v.confidence === "high").length} high, ${vals.filter((v) => v.confidence === "medium").length} medium), ${added} new/changed, ${dropped} dropped`,
   );
   console.log(`posts: ${newPosts} new WF posts, ${Object.keys(postsById).length} exhibitors with WF2027 posts`);
+  const allArtists = Object.values(xArtists).flat();
+  console.log(
+    `artists: ${artistsFound} new finds, ${allArtists.length} in all for ${Object.keys(xArtists).length} exhibitors (${allArtists.filter((a) => !a.judged).length} not checked yet)`,
+  );
 }
 
 function rank(p: XPostRecord) {

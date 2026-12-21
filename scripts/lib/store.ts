@@ -13,9 +13,9 @@ export const files = {
   meta: path.join(DATA_DIR, "meta.json"),
   news: path.join(DATA_DIR, "news.json"),
   /**
-   * Curated X handles (curated.json `x` and members, e.g. a booth-sharer's second account) have no x-accounts.json entry
-   * to carry a `backfilled` flag: handle (lowercase) → true once its history since October was searched.
-   * A curated handle missing here (or false) gets the full backfill in the next nightly X scan.
+   * Curated X handles (curated.json `x`, members and artists) and artists the X scan found (x-artists.json) have no
+   * x-accounts.json entry to carry a `backfilled` flag: handle (lowercase) → true once its history since October was
+   * searched. A handle missing here (or false) gets the full backfill in the next nightly X scan.
    */
   xBackfill: path.join(DATA_DIR, "x-backfill.json"),
 };
@@ -24,9 +24,12 @@ export const files = {
 export const xHandlesOf = (c?: Pick<CuratedInfo, "x" | "members">) =>
   [...(c?.x ?? []), ...(c?.members ?? []).flatMap((m) => (m.x ? [m.x] : []))].map((h) => h.replace(/^@/, ""));
 
-/** Lowercase handles from curated.json `x` lists and members (verified accounts added by hand). */
-export const curatedHandles = (curated: Record<string, Pick<CuratedInfo, "x" | "members">>) => [
-  ...new Set(Object.values(curated).flatMap((c) => xHandlesOf(c)).map((h) => h.toLowerCase())),
+/** X handles, without "@", of the artists a curated entry lists as sold at its table (consignment, shared table, prototypes). */
+export const artistHandlesOf = (c?: Pick<CuratedInfo, "artists">) => (c?.artists ?? []).flatMap((a) => (a.x ? [a.x.replace(/^@/, "")] : []));
+
+/** Lowercase handles added by hand in curated.json: `x` lists, members and artists. */
+export const curatedHandles = (curated: Record<string, Pick<CuratedInfo, "x" | "members" | "artists">>) => [
+  ...new Set(Object.values(curated).flatMap((c) => [...xHandlesOf(c), ...artistHandlesOf(c)]).map((h) => h.toLowerCase())),
 ];
 
 export function readJson<T>(file: string, fallback: T): T {

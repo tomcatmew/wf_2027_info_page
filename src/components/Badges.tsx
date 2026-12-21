@@ -2,7 +2,7 @@
 
 import { BellRing, Sparkles } from "lucide-react";
 import { CATEGORIES, DAYS, ZONES } from "@/lib/constants";
-import type { DaysKey, ZoneKey } from "@/lib/types";
+import type { ArtistKind, DaysKey, ZoneKey } from "@/lib/types";
 import { useI18n } from "./I18nProvider";
 
 export const zoneClass: Record<ZoneKey, string> = {
@@ -89,3 +89,10 @@ export function StatusBadges({ isNew, isUpdated, compact = false }: { isNew?: bo
     </span>
   );
 }
+
+/** Colours of the artist kinds (原型 / 委託 / 合同卓) on exhibitor pages. */
+export const artistKindClass: Record<ArtistKind, string> = {
+  prototype: "bg-violet-500/10 text-violet-700 dark:text-violet-300",
+  consign: "bg-sky-500/10 text-sky-700 dark:text-sky-300",
+  shared: "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300",
+};

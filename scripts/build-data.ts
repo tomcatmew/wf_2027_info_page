@@ -5,7 +5,8 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import type { Exhibitor, PastAppearance, PublicData, WfPost, XPost } from "../src/lib/types";
+import type { CuratedInfo, Exhibitor, PastAppearance, PublicData, WfPost, XPost } from "../src/lib/types";
+import { loadAutoArtists, shownAutoArtists } from "./lib/artists";
 import { DATA_DIR, loadCurated, loadExhibitors, loadMeta, loadNews, loadXState, readJson, ROOT, xHandlesOf } from "./lib/store";
 
 const exhibitors = loadExhibitors();
@@ -24,6 +25,36 @@ const xItems = readJson<Record<string, { items?: WfPost["items"]; summary?: WfPo
 const xUpdates = readJson<Record<string, Exhibitor["updates"]>>(path.join(DATA_DIR, "x-updates.json"), {});
 const xSellsRaw = readJson<Record<string, { ja?: string; en?: string; posts?: string[] }>>(path.join(DATA_DIR, "x-sells.json"), {});
 const xSells = Object.fromEntries(Object.entries(xSellsRaw).map(([k, v]) => [k, { ja: v.ja, en: v.en }]));
+const xArtists = loadAutoArtists();
+
+/**
+ * Artists sold at the table: the curated list first, then the X scan's finds (not rejected by the nightly check) that
+ * are neither listed by hand nor the exhibitor's own accounts. A find keeps `auto`: "high" when its post says it
+ * plainly or the check confirmed it, "medium" while it needs confirmation.
+ */
+function artistsOf(id: string, c: CuratedInfo, own: string[]): Exhibitor["artists"] {
+  const seen = new Set(own.map((h) => h.toLowerCase()));
+  const list: NonNullable<Exhibitor["artists"]> = [];
+  for (const a of c.artists ?? []) {
+    const x = a.x?.replace(/^@/, "");
+    if (x) seen.add(x.toLowerCase());
+    list.push({ name: a.name, ...(x ? { x } : {}), kind: a.kind, ...(a.works ? { works: a.works } : {}), ...(a.event ? { event: a.event } : {}), ...(a.source ? { source: a.source } : {}) });
+  }
+  for (const a of shownAutoArtists(xArtists[id])) {
+    if (seen.has(a.handle.toLowerCase())) continue;
+    seen.add(a.handle.toLowerCase());
+    list.push({
+      name: a.name || a.handle,
+      x: a.handle,
+      kind: a.kind,
+      ...(a.works ? { works: a.works } : {}),
+      event: a.event,
+      source: a.post,
+      auto: a.judged === "yes" ? "high" : a.confidence,
+    });
+  }
+  return list.length ? list : undefined;
+}
 
 const KIND_RANK: Record<WfPost["kind"], number> = { sale: 0, license: 1, announce: 2, other: 3 };
 const WF_TEXT = /ワンフェス|ワンダーフェス|wonder\s*festival|wonfes|WF\s*2027|WF27|#WF|当日版権|卓番/i;
@@ -129,6 +160,10 @@ function misreadOf(ocrHandle: string, verified: string[]): boolean {
   });
 }
 
+/**
+ * Unconfirmed candidates for the exhibitor's own account. `verified` holds its accounts and its table artists'
+ * (an artist's handle printed on the circle cut, as on Daedalus Factory's, is that artist, not a candidate).
+ */
 function mergeAuto(nameOnly: string[], research: string[] | undefined, ocrList: Exhibitor["xAuto"], verified: string[]): Exhibitor["xAuto"] {
   const seen = new Set(verified.map((h) => h.toLowerCase()));
   const list: NonNullable<Exhibitor["xAuto"]> = [];
@@ -173,6 +208,8 @@ const out: Exhibitor[] = exhibitors.map((e, rank) => {
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
     .slice(0, 6);
   const auto = autoLinks(e.id, e.official?.image);
+  const artists = artistsOf(e.id, c, handles);
+  const artistHandles = (artists ?? []).flatMap((a) => (a.x ? [a.x] : []));
   const rec: Exhibitor = {
     id: e.id,
     name: displayName(e.name),
@@ -192,8 +229,9 @@ const out: Exhibitor[] = exhibitors.map((e, rank) => {
     members: c.members?.length
       ? c.members.map((m) => ({ name: m.name, ...(m.x ? { x: m.x.replace(/^@/, "") } : {}), ...(m.role ? { role: m.role } : {}) }))
       : undefined,
+    artists,
     // Unconfirmed candidates (name-only scanner matches, research leads, OCR of official images).
-    xAuto: mergeAuto(xaNameOnly && xa ? [xa.handle] : [], unverified, auto.xAuto, handles),
+    xAuto: mergeAuto(xaNameOnly && xa ? [xa.handle] : [], unverified, auto.xAuto, [...handles, ...artistHandles]),
     website: c.website,
     webAuto: c.website ? undefined : auto.web,
     boothShop: c.boothShop,

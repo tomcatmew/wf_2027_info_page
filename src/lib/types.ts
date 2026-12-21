@@ -87,6 +87,29 @@ export interface Member {
   role?: LocalizedText;
 }
 
+/**
+ * How another artist's works come to be sold at an exhibitor's table:
+ * prototype = the dealer credits the artist as 原型 (prototype sculptor) of an item it sells;
+ * consign = 委託 (the dealer sells the artist's works on their behalf);
+ * shared = 合同卓 / 間借り (the artist sells at the same table).
+ */
+export type ArtistKind = "prototype" | "consign" | "shared";
+
+/** An artist whose works are sold at an exhibitor's table without being one of its members. */
+export interface TableArtist {
+  /** Name as the dealer or the artist gives it ("Lilim111") */
+  name: string;
+  /** X handle without "@" */
+  x?: string;
+  kind: ArtistKind;
+  /** What of theirs is sold there */
+  works?: LocalizedText;
+  /** The show the information is from: "WF2027W", or the dealer's last lineup ("WF2026W") until WF2027 is announced */
+  event?: string;
+  /** Post or page that shows it */
+  source?: string;
+}
+
 /** data/curated.json — owned by humans / research. Keyed by exhibitor id. */
 export interface CuratedInfo {
   /** Name for readability of the JSON file (not used for matching) */
@@ -99,6 +122,12 @@ export interface CuratedInfo {
    * announced), so they are not repeated in `x`.
    */
   members?: Member[];
+  /**
+   * Artists whose works are sold at this table: credited prototypes, consignment (委託) and shared tables
+   * (合同卓 / 間借り). Shown in their own section; the X scan searches their accounts and puts their WF posts
+   * on this exhibitor's page (data/x-artists.json holds the ones the scan finds by itself).
+   */
+  artists?: TableArtist[];
   /** Handles found by research but not confirmed (shown as unverified) */
   xUnverified?: string[];
   website?: string;
@@ -177,6 +206,11 @@ export interface Exhibitor {
   /** Verified X handles: the exhibitor's own accounts first, then its members' */
   x?: string[];
   members?: Member[];
+  /**
+   * Artists sold at this table (curated first, then found by the X scan). `auto` marks a scan find: "high" when a
+   * post says so plainly (or the nightly check confirmed it), "medium" when it still needs confirmation.
+   */
+  artists?: (TableArtist & { auto?: "high" | "medium" })[];
   /**
    * X handles not confirmed to be the dealer's ("needs confirmation" on the site): matched by the scanner on
    * the name alone ("name"), found by research or suggested by the scanner ("research"), or read by OCR from

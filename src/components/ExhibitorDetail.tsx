@@ -14,6 +14,7 @@ import {
   Languages,
   Link2,
   MapPin,
+  Palette,
   Pencil,
   Search,
   Share2,
@@ -22,11 +23,11 @@ import {
   Users,
 } from "lucide-react";
 import { CATEGORIES, CONTACT_EMAIL, DAYS, SITE_URL, ZONES } from "@/lib/constants";
-import { pick, xAutoHint } from "@/lib/i18n";
+import { eventLabel, pick, xAutoHint } from "@/lib/i18n";
 import { computeLabels, coverOf, xImg } from "@/lib/search";
 import type { Exhibitor } from "@/lib/types";
 import { useMounted } from "@/lib/useMounted";
-import { DayBadge, StatusBadges, ZoneBadge } from "./Badges";
+import { artistKindClass, DayBadge, StatusBadges, ZoneBadge } from "./Badges";
 import { BoothIcon, InstagramIcon, PixivIcon, XLogo, YoutubeIcon } from "./BrandIcons";
 import { Cover } from "./Cover";
 import { FavoriteButton } from "./FavoriteButton";
@@ -109,8 +110,12 @@ export function ExhibitorDetail({
   const adult = e.zone === "adult" || e.cats.includes("A");
   const members = e.members ?? [];
   const memberHandles = new Set(members.flatMap((m) => (m.x ? [m.x.toLowerCase()] : [])));
-  // The exhibitor's own accounts; members' accounts are listed with their names in the Members section.
-  const handles = (e.x ?? []).filter((h) => !memberHandles.has(h.toLowerCase()));
+  const artists = e.artists ?? [];
+  const artistHandles = new Set(artists.flatMap((a) => (a.x ? [a.x.toLowerCase()] : [])));
+  // The exhibitor's own accounts; members' and artists' accounts are listed with their names in their own sections.
+  const handles = (e.x ?? []).filter((h) => !memberHandles.has(h.toLowerCase()) && !artistHandles.has(h.toLowerCase()));
+  // Until the dealer announces its WF2027 lineup, the artists come from its earlier lineups.
+  const artistsPast = artists.length > 0 && artists.every((a) => a.event && a.event !== "WF2027W");
   const autoHandles = e.xAuto ?? [];
   const primaryHandle = e.x?.[0] ?? autoHandles[0]?.handle;
   const website = e.website ?? e.webAuto?.url;
@@ -129,8 +134,8 @@ export function ExhibitorDetail({
   // "Suggest info / correction" opens an email to the site contact, prefilled for this exhibitor.
   const mailBody =
     lang === "ja"
-      ? `出展者: ${e.name}\nID: ${e.id}\nページ: ${pageUrl}\n\nXアカウント: \nWebサイト: \nWF2027冬で頒布するもの: \n情報源・メモ: \n`
-      : `Exhibitor: ${e.name}\nID: ${e.id}\nPage: ${pageUrl}\n\nX account(s): \nWebsite: \nWhat they will sell at WF2027W: \nSource / notes: \n`;
+      ? `出展者: ${e.name}\nID: ${e.id}\nページ: ${pageUrl}\n\nXアカウント: \nWebサイト: \nWF2027冬で頒布するもの: \n委託・合同卓・原型師（名前とXアカウント）: \n情報源・メモ: \n`
+      : `Exhibitor: ${e.name}\nID: ${e.id}\nPage: ${pageUrl}\n\nX account(s): \nWebsite: \nWhat they will sell at WF2027W: \nArtists sold at this table — consignment, shared table, prototype sculptors (name and X account): \nSource / notes: \n`;
   const mailUrl = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`[WF2027 Navi] ${e.name} (${e.id})`)}&body=${encodeURIComponent(mailBody.replace(/\n/g, "\r\n"))}`;
   const share = async () => {
     try {
@@ -357,6 +362,48 @@ export function ExhibitorDetail({
                 );
               })}
             </ul>
+          </Section>
+        )}
+
+        {artists.length > 0 && (
+          <Section title={t("detail.artists")} icon={Palette}>
+            {artistsPast && <p className="text-xs text-zinc-500">{t("detail.artistsPast")}</p>}
+            <ul className="space-y-2">
+              {artists.map((a) => {
+                const works = pick(lang, a.works);
+                return (
+                  <li key={a.x ?? a.name} className="flex flex-wrap items-center gap-x-2 gap-y-1 rounded-xl border border-zinc-200 px-3 py-2 text-sm dark:border-white/10">
+                    <span className={`rounded-md px-1.5 py-0.5 text-[11px] font-bold ${artistKindClass[a.kind]}`}>{t(`detail.artistKind.${a.kind}`)}</span>
+                    {a.x ? (
+                      <a href={`https://x.com/${a.x}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-w-0 items-center gap-1.5 font-semibold hover:underline">
+                        <XLogo className="size-3.5 shrink-0" />
+                        <span className="break-all">{a.name}</span>
+                        <span className="font-normal break-all text-zinc-500 dark:text-zinc-400">@{a.x}</span>
+                      </a>
+                    ) : (
+                      <span className="font-semibold">
+                        {a.name} <span className="text-xs font-normal text-zinc-400">{t("detail.memberNoX")}</span>
+                      </span>
+                    )}
+                    {a.auto && (
+                      <span
+                        className={`rounded px-1 text-[10px] font-bold ${a.auto === "medium" ? "bg-amber-500/15 text-amber-700 dark:text-amber-300" : "bg-zinc-500/10 text-zinc-600 dark:text-zinc-300"}`}
+                      >
+                        {a.auto === "medium" ? t("detail.artistCheck") : t("detail.artistAuto")}
+                      </span>
+                    )}
+                    {a.event && a.event !== "WF2027W" && <span className="text-xs text-zinc-500">{t("detail.artistEvent", { e: eventLabel(a.event, lang) })}</span>}
+                    {a.source && (
+                      <a href={a.source} target="_blank" rel="noopener noreferrer" className="ml-auto inline-flex items-center gap-1 text-xs font-semibold text-brand-600 hover:underline">
+                        {t("detail.artistSource")} <ExternalLink className="size-3" />
+                      </a>
+                    )}
+                    {works && <p className="w-full text-xs leading-relaxed text-zinc-600 dark:text-zinc-300">{works}</p>}
+                  </li>
+                );
+              })}
+            </ul>
+            <p className="text-xs text-zinc-500">{t("detail.artistsNote")}</p>
           </Section>
         )}
 

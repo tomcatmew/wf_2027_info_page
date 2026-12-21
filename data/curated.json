@@ -1574,9 +1574,25 @@
   "503fb955d8": {
     "name": "Ａｒｓｅｎａｌ Ｄ．ｉ",
     "x": [
-      "takatinp",
-      "toma1001"
+      "takatinp"
     ],
+    "artists": [
+      {
+        "name": "toma（Solanum）",
+        "x": "toma1001",
+        "kind": "shared",
+        "works": {
+          "ja": "オリジナル「ギャル羊」（12パーツ・未塗装未組立の3Dプリント出力品、WF特別価格10,000円）",
+          "en": "original kit Gyaru Sheep (ギャル羊): 12 parts, unpainted and unassembled 3D prints, special WF price ¥10,000"
+        },
+        "event": "WF2027W",
+        "source": "https://x.com/toma1001/status/2132388558526894559"
+      }
+    ],
+    "wfInfo": {
+      "ja": "WF2027冬は鉄拳8の版権許諾済み：新作「州光（クニミツ）」、再販「三島平八」「麗奈」。同じ卓で toma（ディーラー名 Solanum／ソラナム、@toma1001）が間借り参加（本人談「ワンフェスはいつもたかちんさんところに」）し、オリジナル「ギャル羊」を発売予定。tomaの当日版権の予備申請も許諾済み（作品名は未公表）。",
+      "en": "For WF2027 Winter, Arsenal D.i's Tekken 8 licences are approved: new Kunimitsu, re-releases of Heihachi Mishima and Reina. toma (dealer name Solanum, @toma1001) shares the booth (\"at WonFes I am always at Takachin’s\") and releases the original kit Gyaru Sheep (ギャル羊); toma's preliminary same-day licence application was approved as well (title not announced yet)."
+    },
     "pastWorks": [
       "妖艶な聖女トリーナや超強そうな純血騎士アンスバッハなど立体化されたELDEN RINGのキャラクターたちを撮影してきた"
     ],
@@ -1588,15 +1604,12 @@
     ],
     "confidence": "high",
     "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)",
-    "wfInfo": {
-      "ja": "同ブースに toma（ディーラー名 Solanum／ソラナム、@toma1001）が間借り参加（本人談「ワンフェスはいつもたかちんさんところに」）。WF2027冬ではオリジナル「ギャル羊」を発売予定：12パーツ・未塗装未組立・3Dプリント出力品、WF特別価格10,000円。当日版権の予備申請も許諾済み（作品名は未公表）。",
-      "en": "toma (dealer name Solanum, @toma1001) shares this booth (\"at WonFes I am always at Takachin’s\"). At WF2027 Winter he releases the original kit \"Gyaru Sheep\" (ギャル羊): 12 parts, unpainted and unassembled, 3D-printed, special WF price ¥10,000. A preliminary application for a same-day licence has also been approved (title not announced yet)."
-    },
     "sources": [
       "https://x.com/toma1001/status/2098700295224344652",
       "https://x.com/toma1001/status/2132388558526894559",
       "https://x.com/toma1001/status/2116519032497263044",
-      "https://x.com/toma1001/status/2009264871733645602"
+      "https://x.com/toma1001/status/2009264871733645602",
+      "https://x.com/takatinp/status/2133801026096714085"
     ]
   },
   "504da1b1cf": {
@@ -3006,9 +3019,29 @@
   },
   "8d74face0a": {
     "name": "Daedalus Factory",
-    "xUnverified": [
+    "x": [
       "rna_ney"
     ],
+    "artists": [
+      {
+        "name": "梅まてりある",
+        "x": "BTBume",
+        "kind": "shared",
+        "event": "WF2027W",
+        "source": "https://x.com/rna_ney/status/2133530847680893175"
+      },
+      {
+        "name": "Calalka（イシワタリアユ）",
+        "x": "ayu_ishiwatari",
+        "kind": "shared",
+        "event": "WF2027W",
+        "source": "https://x.com/rna_ney/status/2133530847680893175"
+      }
+    ],
+    "wfInfo": {
+      "ja": "WF2027冬は「梅まてりある」「Calalka」との合同出展。合同ディーラーの版権申請アイテムはすべて許諾済み（2026年12月17日の告知）。",
+      "en": "At WF2027 Winter, Daedalus Factory shares its table with 梅まてりある and Calalka. All licence applications of the joint dealers were approved (announced 17 December 2026)."
+    },
     "pastWorks": [
       "[WF2016夏]「Daedalus Factory」の卓番号は8-13-07になりました。TIGER&BUNNYより新作1/6アクセサリー・ねんどろ髪パーツ、その他胸像中心に…"
     ],
@@ -3018,8 +3051,11 @@
         "url": "https://gigazine.net/news/20160715-wf2016s-matome/"
       }
     ],
-    "confidence": "medium",
-    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+    "confidence": "high",
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)",
+    "sources": [
+      "https://x.com/rna_ney/status/2133530847680893175"
+    ]
   },
   "8e63088e4c": {
     "name": "あそぶね",
@@ -5914,6 +5950,201 @@
     "confidence": "high",
     "sources": [
       "https://x.com/amonworks"
+    ]
+  },
+  "bc51906638": {
+    "name": "左手工房",
+    "x": [
+      "edo_lhc"
+    ],
+    "artists": [
+      {
+        "name": "Lilim111",
+        "x": "King_SeungH",
+        "kind": "prototype",
+        "works": {
+          "ja": "FGO「アルトリア・キャスター（バーサーカー）」（新作）・「源頼光」（再販）。WF2026冬は学マス「藤田ことね」も",
+          "en": "FGO Altria Caster (Berserker) (new) and Minamoto-no-Raikou (re-release); at WF2026 Winter also Gakumas Kotone Fujita"
+        },
+        "event": "WF2026S",
+        "source": "https://x.com/edo_lhc/status/2077332353274560631"
+      },
+      {
+        "name": "maeng_ii",
+        "x": "Maeng_ii",
+        "kind": "prototype",
+        "works": {
+          "ja": "崩壊3rd「エリシア」水着ver.（新作）、崩壊:スターレイル「トパーズ＆カブ」（再販）。WF2027冬に向けて「レミエール」を制作中",
+          "en": "Honkai Impact 3rd Elysia, swimsuit version (new) and Honkai: Star Rail Topaz & Numby (re-release); preparing レミエール for WF2027 Winter"
+        },
+        "event": "WF2026S",
+        "source": "https://x.com/Maeng_ii/status/2079527026810323071"
+      },
+      {
+        "name": "ボブズキ",
+        "x": "Bobzuki_sculpt",
+        "kind": "prototype",
+        "works": {
+          "ja": "hololive「星街すいせい」、学マス「花海咲季・花海佑芽」（再販）。WF2026夏は「鷹嶺ルイ」純白のミューズ",
+          "en": "hololive Suisei Hoshimachi; Gakumas Saki & Ume Hanami (re-release); at WF2026 Summer, Lui Takane \"Pure White Muse\""
+        },
+        "event": "WF2026W",
+        "source": "https://x.com/edo_lhc/status/2013915725610586417"
+      },
+      {
+        "name": "canere",
+        "x": "canere_Real",
+        "kind": "prototype",
+        "works": {
+          "ja": "holoX「ラプラス・ダークネス」ステージVer.・スーツVer.・束の間の休憩ver.。新作の1/6ラプラスを制作中",
+          "en": "holoX Laplus Darkness: Stage, Suit and Brief Rest versions; a new 1/6 Laplus is in progress"
+        },
+        "event": "WF2026W",
+        "source": "https://x.com/edo_lhc/status/2013915725610586417"
+      },
+      {
+        "name": "woong_kk",
+        "x": "woong_kk",
+        "kind": "prototype",
+        "works": {
+          "ja": "FGO「リリス」（1キットで異なる再臨を楽しめる仕様）",
+          "en": "FGO Lilith (one kit, several Ascension looks)"
+        },
+        "event": "WF2026W",
+        "source": "https://x.com/edo_lhc/status/2016453950443053211"
+      },
+      {
+        "name": "Kei",
+        "x": "cmygm123",
+        "kind": "prototype",
+        "works": {
+          "ja": "FGO「スペース・ファンタズムーンV」",
+          "en": "FGO Space Phantasmoon V"
+        },
+        "event": "WF2026W",
+        "source": "https://x.com/edo_lhc/status/2014103211305795987"
+      },
+      {
+        "name": "CORNBENGAL",
+        "x": "cornbengal",
+        "kind": "prototype",
+        "works": {
+          "ja": "ロックマンX4「アイリス」",
+          "en": "Mega Man X4 Iris"
+        },
+        "event": "WF2026W",
+        "source": "https://x.com/edo_lhc/status/2014103211305795987"
+      },
+      {
+        "name": "MiGool",
+        "x": "MiGooLP",
+        "kind": "prototype",
+        "works": {
+          "ja": "ゼンレスゾーンゼロ「ビビアン・バンシー」",
+          "en": "Zenless Zone Zero Vivian Banshee"
+        },
+        "event": "WF2026W",
+        "source": "https://x.com/edo_lhc/status/2013197242623262890"
+      },
+      {
+        "name": "CS3",
+        "x": "ChunSam14",
+        "kind": "prototype",
+        "works": {
+          "ja": "ウマ娘 SD「ダイワスカーレット」「タマモクロス」「オグリキャップ」（カラーレジン出力の完成品）。次の新作も左手工房から発売予定",
+          "en": "Uma Musume SD Daiwa Scarlet, Tamamo Cross and Oguri Cap (finished colour-resin prints); the next new item is also due from 左手工房"
+        },
+        "event": "WF2026W",
+        "source": "https://x.com/edo_lhc/status/2012476493105074657"
+      }
+    ],
+    "wfInfo": {
+      "ja": "複数の原型師の作品をまとめて頒布するディーラー。WF2026冬・夏はFGO、崩壊:スターレイル、崩壊3rd、学マス、hololive、ゼンゼロ、ロックマンX4、ウマ娘などを出品。WF2027冬のラインナップは未発表（2026年12月時点）。原型師のmaeng_iiさんは「WF2027冬に向けて」レミエールを制作中、CS3さんの新作も左手工房から発売予定。",
+      "en": "A dealer that sells the works of several prototype artists: at WF2026 Winter and Summer, kits from FGO, Honkai: Star Rail, Honkai Impact 3rd, Gakumas, hololive, Zenless Zone Zero, Mega Man X4 and Uma Musume. The WF2027 Winter lineup isn't announced yet (as of December 2026); prototype artist maeng_ii is preparing レミエール for WF2027 Winter, and CS3's next item is also due from 左手工房."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://x.com/edo_lhc/status/2014103211305795987",
+      "https://x.com/edo_lhc/status/2013915725610586417",
+      "https://x.com/edo_lhc/status/2013197242623262890",
+      "https://x.com/edo_lhc/status/2012842335135310049",
+      "https://x.com/edo_lhc/status/2012476493105074657",
+      "https://x.com/edo_lhc/status/2016453950443053211",
+      "https://x.com/edo_lhc/status/2077332353274560631",
+      "https://x.com/edo_lhc/status/2079877866247131232",
+      "https://x.com/Maeng_ii/status/2079527026810323071",
+      "https://x.com/Maeng_ii/status/2125889042831339740",
+      "https://x.com/ChunSam14/status/2133209931444867472"
+    ]
+  },
+  "7b48a13178": {
+    "name": "Roots26",
+    "artists": [
+      {
+        "name": "ゴリラモアイ",
+        "x": "ROCK_URA",
+        "kind": "shared",
+        "works": {
+          "ja": "ウルトラマンゼアスの2体セット（版権許諾済み）",
+          "en": "a two-figure Ultraman Zearth set (licence approved)"
+        },
+        "event": "WF2027W",
+        "source": "https://x.com/ROCK_URA/status/2130484758778175496"
+      }
+    ],
+    "confidence": "high",
+    "sources": [
+      "https://x.com/ROCK_URA/status/2134589605534179806",
+      "https://x.com/ROCK_URA/status/2130484758778175496"
+    ]
+  },
+  "3c1bc0fab0": {
+    "name": "Ｑｕｓｕｉ Ｍａｑｕｅｔｔｅ",
+    "x": [
+      "Quthee_614"
+    ],
+    "artists": [
+      {
+        "name": "しゅてい",
+        "x": "syutei_o",
+        "kind": "shared",
+        "works": {
+          "ja": "金属製「ふじゅ〜」、超かぐや姫関連のアクセサリー（版権本申請中。数量少なめ・お一人一点の予定）",
+          "en": "a metal ふじゅ〜 and a 超かぐや姫 accessory (licences applied for; few pieces, one per person)"
+        },
+        "event": "WF2027W",
+        "source": "https://x.com/syutei_o/status/2129578615029588225"
+      }
+    ],
+    "confidence": "high",
+    "sources": [
+      "https://x.com/Quthee_614",
+      "https://x.com/syutei_o/status/2129578615029588225",
+      "https://x.com/syutei_o/status/2132038312001180096"
+    ]
+  },
+  "19f5108cf4": {
+    "name": "ぱらそるてぃ",
+    "x": [
+      "shaypopopo"
+    ],
+    "artists": [
+      {
+        "name": "Nellmist",
+        "x": "Nellmist_",
+        "kind": "shared",
+        "works": {
+          "ja": "FGO「XX」（成人向け）",
+          "en": "FGO \"XX\" (adult)"
+        },
+        "event": "WF2027W",
+        "source": "https://x.com/Nellmist_/status/2121936017053945872"
+      }
+    ],
+    "confidence": "high",
+    "sources": [
+      "https://x.com/shaypopopo",
+      "https://x.com/Nellmist_/status/2121936017053945872"
     ]
   }
 }

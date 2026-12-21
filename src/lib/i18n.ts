@@ -62,6 +62,7 @@ const ja = {
   "filter.favorites": "お気に入りのみ",
   "filter.past": "前回WF出展情報あり",
   "filter.sale": "頒布情報あり（X）",
+  "filter.artists": "委託・合同卓・原型師あり",
   "filter.adult": "成人向け（19歳以上）を表示",
   "filter.adultNote": "成人向けゾーンの出展者は初期状態で非表示です。",
   "filter.close": "結果を表示",
@@ -83,8 +84,11 @@ const ja = {
   "card.officialImage": "公式",
   "card.titles": "版権",
   "card.product": "WF2027 頒布物",
+  "card.artists": "作家{n}名",
+  "card.artistsHint": "原型師・委託・合同卓: {names}",
   "detail.items": "WF2027 頒布予定・出展情報",
   "detail.itemsNote": "出展者のXアカウントの投稿から自動収集しています。価格・数量は投稿時点の情報です。",
+  "detail.itemsNoteArtists": "出展者と、この卓の作家のXアカウントの投稿から自動収集しています。価格・数量は投稿時点の情報です。",
   "detail.photos": "写真",
   "detail.kind.sale": "頒布",
   "detail.kind.license": "当日版権",
@@ -97,6 +101,17 @@ const ja = {
   "detail.links": "リンク",
   "detail.members": "メンバー",
   "detail.memberNoX": "X未掲載",
+  "detail.artists": "原型師・委託・合同卓",
+  "detail.artistKind.prototype": "原型",
+  "detail.artistKind.consign": "委託",
+  "detail.artistKind.shared": "合同卓",
+  "detail.artistAuto": "自動検出",
+  "detail.artistCheck": "要確認",
+  "detail.artistSource": "出典",
+  "detail.artistEvent": "{e}の情報",
+  "detail.artistsNote":
+    "この卓で作品が頒布される作家です。原型＝出展者が原型師としてクレジットしている作家、委託＝委託販売、合同卓＝同じ卓で出展（間借り）。自動検出＝Xの投稿から自動で見つけたもの、要確認＝まだ確認できていないもの。作家の投稿もこのページの「WF2027 頒布予定」に表示します。",
+  "detail.artistsPast": "WF2027冬のラインナップは未発表のため、前回までの出展情報を表示しています。今回の内容とは異なる場合があります。",
   "detail.search": "探す",
   "detail.searchX": "Xで検索",
   "detail.searchXUser": "Xでアカウント検索",
@@ -260,6 +275,7 @@ const en: Dict = {
   "filter.favorites": "Favorites only",
   "filter.past": "Exhibited at past WF",
   "filter.sale": "Has sale info (X)",
+  "filter.artists": "Consignment / shared table / prototype artists",
   "filter.adult": "Show adult (19+) exhibitors",
   "filter.adultNote": "Exhibitors in the adult zone are hidden by default.",
   "filter.close": "Show results",
@@ -281,8 +297,11 @@ const en: Dict = {
   "card.officialImage": "Official",
   "card.titles": "Licensed",
   "card.product": "WF2027 item",
+  "card.artists": "{n} artists",
+  "card.artistsHint": "Artists at this table: {names}",
   "detail.items": "Planned items & WF2027 news",
   "detail.itemsNote": "Collected automatically from the exhibitor's posts on X. Prices and quantities are as posted.",
+  "detail.itemsNoteArtists": "Collected automatically from the X posts of the exhibitor and the artists at this table. Prices and quantities are as posted.",
   "detail.photos": "Photos",
   "detail.kind.sale": "For sale",
   "detail.kind.license": "Licensed",
@@ -295,6 +314,17 @@ const en: Dict = {
   "detail.links": "Links",
   "detail.members": "Members",
   "detail.memberNoX": "no X listed",
+  "detail.artists": "Artists at this table",
+  "detail.artistKind.prototype": "Prototype",
+  "detail.artistKind.consign": "Consignment",
+  "detail.artistKind.shared": "Shared table",
+  "detail.artistAuto": "Found by scan",
+  "detail.artistCheck": "Needs confirmation",
+  "detail.artistSource": "Source",
+  "detail.artistEvent": "as of {e}",
+  "detail.artistsNote":
+    "Artists whose works are sold at this table. Prototype = the dealer credits them as the prototype sculptor (原型); Consignment = sold on their behalf (委託); Shared table = they exhibit at the same table (合同卓 / 間借り). Found by scan = picked up automatically from posts on X; Needs confirmation = not confirmed yet. Their posts also appear under “Planned items” on this page.",
+  "detail.artistsPast": "The WF2027 Winter lineup isn't announced yet, so these are from the dealer's earlier lineups — this time may differ.",
   "detail.search": "Find them",
   "detail.searchX": "Search posts on X",
   "detail.searchXUser": "Find account on X",
@@ -412,6 +442,13 @@ export function pick(lang: Locale, text?: { ja?: string; en?: string }): string 
 }
 
 /** Hover text for an X account that is not confirmed to be the dealer's (Exhibitor.xAuto, "needs confirmation"). */
+/** "WF2026W" → "WF2026冬" / "WF2026 Winter". */
+export function eventLabel(ev: string, lang: Locale): string {
+  const m = ev.match(/^WF(\d{4})([SW])$/);
+  if (!m) return ev;
+  return lang === "ja" ? `WF${m[1]}${m[2] === "S" ? "夏" : "冬"}` : `WF${m[1]} ${m[2] === "S" ? "Summer" : "Winter"}`;
+}
+
 export function xAutoHint(source: "ocr" | "research" | "name", lang: Locale): string {
   if (lang === "ja")
     return source === "name"

@@ -1168,6 +1168,18 @@
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true
   },
+  "11e623a37e": {
+    "handle": "Hn_77",
+    "name": "NaN (WF2026W 卓番:2-04-11)",
+    "avatar": "https://pbs.twimg.com/profile_images/1541029710612033541/JXmgCm1V_200x200.jpg",
+    "userId": "98989990",
+    "confidence": "high",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/Hn_77/status/2108936740602085573",
+    "matchedAt": "2026-12-21T15:51:54.079Z",
+    "context": true
+  },
   "11f79e935a": {
     "handle": "AkzinAm",
     "name": "Am_ Akzin",
@@ -6310,7 +6322,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/MZ_CRAFT417/status/2132715522517287342",
+    "evidence": "https://x.com/MZ_CRAFT417/status/2134865324046758361",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -15133,7 +15145,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/323labo/status/2134858943755362507",
+    "evidence": "https://x.com/323labo/status/2134931459958034698",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true
   },
@@ -15756,8 +15768,8 @@
     "avatar": "https://pbs.twimg.com/profile_images/1394591435446317057/KNEf2wI3_200x200.jpg",
     "userId": "1394572645635477506",
     "confidence": "high",
-    "source": "both",
-    "score": 1.05,
+    "source": "post",
+    "score": 0.95,
     "evidence": "https://x.com/Cafe_con_dealer/status/2120006706990297475",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,

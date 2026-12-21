@@ -2,9 +2,9 @@
 
 import Link from "next/link";
 import { memo } from "react";
-import { BellRing, Globe, MapPin } from "lucide-react";
+import { BellRing, Globe, MapPin, Palette } from "lucide-react";
 import { pick, xAutoHint } from "@/lib/i18n";
-import type { IndexedExhibitor } from "@/lib/search";
+import { tableArtists, type IndexedExhibitor } from "@/lib/search";
 import { CategoryChips, DayBadge, StatusBadges, ZoneBadge } from "./Badges";
 import { XLogo } from "./BrandIcons";
 import { Cover } from "./Cover";
@@ -37,6 +37,7 @@ function CardImpl({ e, onOpen }: { e: IndexedExhibitor; onOpen: (id: string) => 
   const titles = e.titles?.length ? e.titles : e.past?.find((p) => p.titles?.length)?.titles;
   const salePost = e.wfPosts?.find((p) => p.kind === "sale" || p.kind === "license");
   const blurb = pick(lang, e.sells) || (salePost ? salePost.text.replace(/\s+/g, " ") : "") || pick(lang, e.desc) || e.bio;
+  const artists = tableArtists(e);
   return (
     <Link
       href={`/${lang}/exhibitors/${e.id}`}
@@ -98,6 +99,15 @@ function CardImpl({ e, onOpen }: { e: IndexedExhibitor; onOpen: (id: string) => 
           <ZoneBadge zone={e.zone} />
           <DayBadge days={e.days} />
           <BoothLabel e={e} compact />
+          {artists.length > 0 && (
+            <span
+              className="inline-flex items-center gap-1 rounded-md bg-violet-500/10 px-1.5 py-0.5 text-[11px] font-semibold text-violet-700 dark:text-violet-300"
+              title={t("card.artistsHint", { names: artists.map((a) => a.name).join(", ") })}
+            >
+              <Palette className="size-3" />
+              {t("card.artists", { n: artists.length })}
+            </span>
+          )}
         </div>
         <CategoryChips cats={e.cats} max={5} />
         {titles && titles.length > 0 && (
