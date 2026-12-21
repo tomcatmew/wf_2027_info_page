@@ -5905,5 +5905,15 @@
       "https://x.com/naora741529/status/2133525132195098932",
       "https://x.com/gusokumushe_555/status/2117538389541245086"
     ]
+  },
+  "22e29e0297": {
+    "name": "AMON",
+    "x": [
+      "amonworks"
+    ],
+    "confidence": "high",
+    "sources": [
+      "https://x.com/amonworks"
+    ]
   }
 }
