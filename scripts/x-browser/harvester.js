@@ -43,10 +43,16 @@
   W.waiters = W.waiters || [];
   W.status = W.status || { done: false };
 
+  // The active account's handle. In a window narrower than about 1265px X shows only the avatar, so the
+  // button has no text; the avatar's data-testid ("UserAvatar-Container-<handle>") still names the account.
   W.account = () => {
     const el = document.querySelector('[data-testid="SideNav_AccountSwitcher_Button"]');
-    const m = el && el.innerText.match(/@([A-Za-z0-9_]{1,15})/);
-    return m ? m[1] : null;
+    if (!el) return null;
+    const m = el.innerText.match(/@([A-Za-z0-9_]{1,15})/);
+    if (m) return m[1];
+    const av = el.querySelector('[data-testid^="UserAvatar-Container-"]');
+    const h = av && av.getAttribute('data-testid').slice('UserAvatar-Container-'.length);
+    return /^[A-Za-z0-9_]{1,15}$/.test(h || '') ? h : null;
   };
   W.guard = () => {
     const a = W.account();
@@ -301,6 +307,8 @@
    *  runPlan() resumes an unfinished run where it stopped; runPlan(n) starts at search n, runPlan(0) from the top. */
   W.runPlan = async (from) => {
     if (W.status.running) return 'already running';
+    // Start only when the page positively shows the allowed account (guard() alone lets an unknown one through).
+    if (W.account() !== ALLOWED) { W.status = { done: true, stopped: 'account is not @' + ALLOWED + ': ' + W.account() }; return W.status.stopped; }
     const plan = await W.get('plan.json');
     if (!plan) { W.status = { done: true, error: 'no plan.json from receiver' }; return W.status.error; }
     if (from === undefined) {

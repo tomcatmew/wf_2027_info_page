@@ -1,0 +1,40 @@
+# WF2027 Winter Navi — guide for Claude
+
+Unofficial bilingual (日本語 / English) guide to every exhibitor at Wonder Festival 2027 [Winter] (Feb 13–14, 2027, Makuhari Messe).
+
+- Live site: https://wf2027infopage.vercel.app. Vercel redeploys on every push to `main`.
+- Repository: https://github.com/tomcatmew/wf_2027_info_page (branch `main`).
+- Next.js 16, React 19, Tailwind v4, TypeScript. Read AGENTS.md: this Next.js differs from older versions. Data scripts run with `npx tsx`.
+- README.md describes the features and data sources; scripts/x-browser/README.md describes the X harvest.
+
+## Moved to this Mac on 2026-12-21
+
+The project, its nightly X scan task and Claude's notes were packed on the old Windows PC (`J:\140.wf2027_info_page`, commit `d0b219e`).
+
+- `handover/MAC-SETUP.md` is the setup checklist. While it has unticked steps, offer to continue it, and tick each step once it is done.
+- In the first session, save the notes in `handover/memory/` into your memory: they hold the background and the user's decisions.
+- `handover/nightly-x-scan/` has the nightly task's prompt and settings, and how to create it on this Mac.
+
+## How the data flows
+
+- `data/*.json` is committed and is the source of truth. `scripts/build-data.ts` merges it into `public/data/exhibitors.json` (gitignored). It runs before `npm run dev` and `npm run build`, or on its own with `npm run data`.
+- Official info (dealer list PDF, booth numbers and images from January 2027, news) and exhibitor websites: the GitHub Actions workflow `nightly-scan.yml` runs at 03:00 JST on GitHub and commits `data/` itself. Nothing runs locally for it.
+- X (Twitter) info: the local scheduled task `wf2027-x-scan` (daily around 05:00 JST) drives x.com in Chrome through Claude in Chrome and writes `data/x-*.json`.
+- Human and research info: `data/curated.json`, keyed by exhibitor id.
+
+## Rules
+
+- Automate X only as **@TomCat_Chan** in Chrome. Check `[data-testid="SideNav_AccountSwitcher_Button"]` first and stop on any other account. Never use the user's main account (named in `handover/memory/x-account-rule.md`). Stay read-only and under 50 searches per 15 minutes. Never call X's API yourself: let x.com's own app make the requests and capture the responses, as `scripts/x-browser/harvester.js` does.
+- Commit and push only when the user asks. The nightly task commits only `data/`.
+- After data edits, run `npx tsx scripts/build-data.ts` and compare `public/data/exhibitors.json` before and after: only the intended exhibitors may change. After code edits, run `npm run typecheck` and `npx eslint <files>`, and check pages in the dev server (`.claude/launch.json`: "wf2027-dev", port 3000).
+- Edit the data JSON files with node: `JSON.stringify(obj, null, 2) + "\n"` reproduces them exactly.
+
+## Dealer corrections
+
+The user forwards emails sent through the 「情報を提供・修正する」 link on each exhibitor page (exhibitor, ID, X account, website, items, notes).
+
+- Confirmed info goes into `data/curated.json`: `x` (handles without @), `website`, `wfInfo` {ja, en}, `sources`, `confidence: "high"`.
+- A wrong scanner match in `data/x-accounts.json`: if you know the right account's X display name and avatar, replace the entry with the right handle and `source: "manual"` (the X scan never overwrites manual entries). Otherwise delete the entry and put the right handle in curated `x`.
+- Name-only X matches show as 要確認 / "Needs confirmation". Handles read by OCR from the official images show an "OCR" badge; OCR misreads of a verified handle are hidden (`misreadOf` in scripts/build-data.ts).
+- Circles with several creators: curated `members: [{ name, x?, role }]` adds a Members section. Member accounts count as the exhibitor's own for the X scan (`xHandlesOf` in scripts/lib/store.ts), so don't repeat them in `x`. A creator who shares another dealer's booth (間借り) goes into the host's curated `x`.
+- Hand-added handles get a one-time history search in the next X scan (tracked in `data/x-backfill.json`).

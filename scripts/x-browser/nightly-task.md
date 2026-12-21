@@ -1,17 +1,18 @@
-Nightly X scan for the WF2027 Winter Navi site (repo `J:\140.wf2027_info_page`, live at https://wf2027infopage.vercel.app).
+Nightly X scan for the WF2027 Winter Navi site (repo `~/Documents/wf2027-info-page` on the Mac, live at https://wf2027infopage.vercel.app).
 Goal: refresh exhibitors' X accounts and their WF2027 sale posts (items, photos, prices, quantities), then deploy.
 
 RULES
 - Use ONLY the X account @TomCat_Chan in the user's Chrome (Claude in Chrome tools). Never use @tomcatmew or any other account. If the active X account is not TomCat_Chan, stop and report.
 - Do not post, like, follow, reply or change anything on X. Read-only browsing.
 - Keep the x.com tab in the foreground while the harvester runs.
+- Use only the Chrome on this Mac. Claude in Chrome can also be connected to another computer's Chrome (the old Windows PC's), and the receiver listens on this Mac's 127.0.0.1:8787, which a browser elsewhere cannot reach. If no Chrome on this Mac is connected, stop and report.
 
 STEPS
-1. In a shell at J:\140.wf2027_info_page: `git pull --rebase`, then `npm install --no-audit --no-fund` if package.json changed.
+1. In a shell in the project folder: `git pull --rebase --autostash`, then `npm install --no-audit --no-fund` if package.json changed.
 2. `npx tsx scripts/x-plan.ts --daily` → prints the run directory (x-raw/<date>). Remember it as RUN.
 3. Start the receiver in the background: `node scripts/x-browser/receiver.mjs RUN` (port 8787).
-4. Claude in Chrome: load the tools (tabs_context_mcp, navigate, computer, javascript_tool, find in one ToolSearch). Open https://x.com/home in a new tab.
-   Check the account with javascript_tool: `document.querySelector('[data-testid="SideNav_AccountSwitcher_Button"]').innerText` must contain `@TomCat_Chan`. If not, stop.
+4. Claude in Chrome: load the tools (list_connected_browsers, select_browser, tabs_context_mcp, navigate, computer, javascript_tool, find, tabs_close_mcp in one ToolSearch). Call list_connected_browsers and, unless the browser in use is already this Mac's, select_browser the one on this Mac (macOS, onThisComputer). Open https://x.com/home in a new tab.
+   Check the account with javascript_tool: `(() => { const b = document.querySelector('[data-testid="SideNav_AccountSwitcher_Button"]'); const av = b && b.querySelector('[data-testid^="UserAvatar-Container-"]'); return (b ? b.innerText : '') + ' @' + (av ? av.getAttribute('data-testid').slice(21) : ''); })()` must contain `@TomCat_Chan`. If not, stop. (In a window narrower than about 1265px X shows only the avatar, so the button has no text; the avatar's data-testid still names the account.)
 5. Read scripts/x-browser/harvester.js and run its full contents with javascript_tool in that tab.
    An orange button "Open WF2027 data receiver" appears at the top centre: take a screenshot and click it (a real click is needed for the popup).
    Then run `await window.__wf.runPlan()` (returns "started").
