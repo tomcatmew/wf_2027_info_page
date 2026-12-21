@@ -12,7 +12,18 @@ export const files = {
   webState: path.join(DATA_DIR, "web-state.json"),
   meta: path.join(DATA_DIR, "meta.json"),
   news: path.join(DATA_DIR, "news.json"),
+  /**
+   * Curated X handles (curated.json `x`, e.g. a booth-sharer's second account) have no x-accounts.json entry
+   * to carry a `backfilled` flag: handle (lowercase) → true once its history since October was searched.
+   * A curated handle missing here (or false) gets the full backfill in the next nightly X scan.
+   */
+  xBackfill: path.join(DATA_DIR, "x-backfill.json"),
 };
+
+/** Lowercase handles from curated.json `x` lists (verified accounts added by hand). */
+export const curatedHandles = (curated: Record<string, { x?: string[] }>) => [
+  ...new Set(Object.values(curated).flatMap((c) => c.x ?? []).map((h) => h.replace(/^@/, "").toLowerCase())),
+];
 
 export function readJson<T>(file: string, fallback: T): T {
   try {

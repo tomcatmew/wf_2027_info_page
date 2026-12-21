@@ -7,7 +7,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { DATA_DIR, files, loadExhibitors, readJson, ROOT, todayJst } from "./lib/store";
+import { curatedHandles, DATA_DIR, files, loadExhibitors, readJson, ROOT, todayJst } from "./lib/store";
 import type { CuratedInfo } from "../src/lib/types";
 
 const args = process.argv.slice(2);
@@ -62,10 +62,17 @@ const excluded = new Set<string>(exclFile && fs.existsSync(exclFile) ? (JSON.par
 const fromHandles = skip.has("from") ? [] : handles.filter((h) => !excluded.has(h.toLowerCase()));
 fs.writeFileSync(path.join(dir, "handles.json"), JSON.stringify(fromHandles));
 // Accounts whose history has not been searched yet get a full backfill (since October); the rest only recent posts.
+// Curated handles (e.g. a booth-sharer added by hand) are tracked in x-backfill.json instead of x-accounts.json.
+const xBackfill = readJson<Record<string, boolean>>(files.xBackfill, {});
 const fresh = new Set(
-  Object.values(accounts)
-    .filter((a) => !full && !a.backfilled)
-    .map((a) => a.handle.toLowerCase()),
+  full
+    ? []
+    : [
+        ...Object.values(accounts)
+          .filter((a) => !a.backfilled)
+          .map((a) => a.handle.toLowerCase()),
+        ...curatedHandles(curated).filter((h) => xBackfill[h] !== true),
+      ],
 );
 const groups: [string[], string, number][] = [
   [fromHandles.filter((h) => fresh.has(h.toLowerCase())), "2026-10-01", 4],

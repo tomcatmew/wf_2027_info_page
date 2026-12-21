@@ -10,7 +10,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { matchKey, nameSimilarity } from "./lib/normalize";
-import { files, loadExhibitors, readJson, ROOT, writeJson, DATA_DIR } from "./lib/store";
+import { curatedHandles, files, loadExhibitors, readJson, ROOT, writeJson, DATA_DIR } from "./lib/store";
 import type { ExhibitorRecord, UpdateEvent } from "../src/lib/types";
 
 const RAW = path.resolve(process.argv[2] ?? path.join(ROOT, "x-raw"));
@@ -324,6 +324,10 @@ function main() {
     for (const m of p.query.matchAll(/from:([A-Za-z0-9_]{1,15})/g)) backfilledHandles.add(m[1].toLowerCase());
   }
   for (const a of Object.values(accounts)) if (backfilledHandles.has(a.handle.toLowerCase())) a.backfilled = true;
+  // Curated handles keep the same flag in x-backfill.json (they have no x-accounts.json entry of their own).
+  const xBackfill = readJson<Record<string, boolean>>(files.xBackfill, {});
+  for (const h of curatedHandles(curated)) if (backfilledHandles.has(h)) xBackfill[h] = true;
+  writeJson(files.xBackfill, Object.fromEntries(Object.entries(xBackfill).sort((a, b) => a[0].localeCompare(b[0]))));
 
   // 4) WF2027 posts per exhibitor. Verified accounts (high confidence or curated): WF / sale posts.
   //    Unverified accounts: only WF posts that also name the exhibitor — which confirms the account.

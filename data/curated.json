@@ -1574,7 +1574,8 @@
   "503fb955d8": {
     "name": "Ａｒｓｅｎａｌ Ｄ．ｉ",
     "x": [
-      "takatinp"
+      "takatinp",
+      "toma1001"
     ],
     "pastWorks": [
       "妖艶な聖女トリーナや超強そうな純血騎士アンスバッハなど立体化されたELDEN RINGのキャラクターたちを撮影してきた"
@@ -1586,7 +1587,17 @@
       }
     ],
     "confidence": "high",
-    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)"
+    "source": "event coverage (GIGAZINE / Dengeki Hobby / Game*Spark)",
+    "wfInfo": {
+      "ja": "同ブースに toma（ディーラー名 Solanum／ソラナム、@toma1001）が間借り参加（本人談「ワンフェスはいつもたかちんさんところに」）。WF2027冬ではオリジナル「ギャル羊」を発売予定：12パーツ・未塗装未組立・3Dプリント出力品、WF特別価格10,000円。当日版権の予備申請も許諾済み（作品名は未公表）。",
+      "en": "toma (dealer name Solanum, @toma1001) shares this booth (\"at WonFes I am always at Takachin’s\"). At WF2027 Winter he releases the original kit \"Gyaru Sheep\" (ギャル羊): 12 parts, unpainted and unassembled, 3D-printed, special WF price ¥10,000. A preliminary application for a same-day licence has also been approved (title not announced yet)."
+    },
+    "sources": [
+      "https://x.com/toma1001/status/2098700295224344652",
+      "https://x.com/toma1001/status/2132388558526894559",
+      "https://x.com/toma1001/status/2116519032497263044",
+      "https://x.com/toma1001/status/2009264871733645602"
+    ]
   },
   "504da1b1cf": {
     "name": "アイメイ",
