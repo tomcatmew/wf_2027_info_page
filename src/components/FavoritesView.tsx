@@ -6,6 +6,7 @@ import { useSearchParams } from "next/navigation";
 import { Check, CheckCircle2, Circle, Copy, Heart, MapPin, Printer, Share2, Trash2 } from "lucide-react";
 import { DAYS, ZONES } from "@/lib/constants";
 import { decodeShare, encodeShare, useFavorites } from "@/lib/favorites";
+import { xAutoHint } from "@/lib/i18n";
 import type { IndexedExhibitor } from "@/lib/search";
 import { useExhibitorData } from "@/lib/useData";
 import { useMounted } from "@/lib/useMounted";
@@ -186,11 +187,24 @@ export function FavoritesView() {
                           </div>
                           <CategoryChips cats={e.cats} />
                           <div className="flex flex-wrap items-center gap-2 text-xs">
-                            {(e.x?.[0] ?? e.xAuto?.[0]?.handle) && (
-                              <a href={`https://x.com/${e.x?.[0] ?? e.xAuto?.[0]?.handle}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-semibold text-zinc-600 hover:underline dark:text-zinc-300">
-                                <XLogo className="size-3" />@{e.x?.[0] ?? e.xAuto?.[0]?.handle}
+                            {e.x?.[0] ? (
+                              <a href={`https://x.com/${e.x[0]}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-semibold text-zinc-600 hover:underline dark:text-zinc-300">
+                                <XLogo className="size-3" />@{e.x[0]}
                               </a>
-                            )}
+                            ) : e.xAuto?.[0] ? (
+                              <a
+                                href={`https://x.com/${e.xAuto[0].handle}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                title={xAutoHint(e.xAuto[0].source, lang)}
+                                className="inline-flex items-center gap-1 font-semibold text-zinc-500 hover:underline dark:text-zinc-400"
+                              >
+                                <XLogo className="size-3" />@{e.xAuto[0].handle}?
+                                <span className="rounded bg-amber-500/15 px-1 text-[10px] font-bold text-amber-700 dark:text-amber-300">
+                                  {e.xAuto[0].source === "ocr" ? "OCR" : lang === "ja" ? "要確認" : "Needs confirmation"}
+                                </span>
+                              </a>
+                            ) : null}
                             <Link href={`/${lang}/map?focus=${e.id}`} className="no-print inline-flex items-center gap-1 font-semibold text-brand-600">
                               <MapPin className="size-3" /> {t("detail.showOnMap")}
                             </Link>

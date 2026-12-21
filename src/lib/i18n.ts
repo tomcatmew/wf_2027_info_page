@@ -406,3 +406,18 @@ export function pick(lang: Locale, text?: { ja?: string; en?: string }): string 
   if (!text) return "";
   return (lang === "en" ? text.en || text.ja : text.ja || text.en) ?? "";
 }
+
+/** Hover text for an X account that is not confirmed to be the dealer's (Exhibitor.xAuto, "needs confirmation"). */
+export function xAutoHint(source: "ocr" | "research" | "name", lang: Locale): string {
+  if (lang === "ja")
+    return source === "name"
+      ? "出展者名と同じ名前のアカウントを自動で見つけました。出展者本人のアカウントかは未確認です。"
+      : source === "ocr"
+        ? "公式の出展者画像から自動で読み取ったアカウントです。出展者本人のアカウントかは未確認です。"
+        : "過去のイベント記事や名前の検索から見つかった候補です。出展者本人のアカウントかは未確認です。";
+  return source === "name"
+    ? "Found automatically because its name matches the dealer's. Not yet confirmed to be the dealer's account."
+    : source === "ocr"
+      ? "Read automatically from the dealer's official WF image. Not yet confirmed to be the dealer's account."
+      : "Candidate found in past event coverage or by a name search. Not yet confirmed to be the dealer's account.";
+}

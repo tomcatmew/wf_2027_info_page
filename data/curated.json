@@ -5816,5 +5816,15 @@
       "https://x.com/bnass_ponipiyo",
       "https://www.instagram.com/bnass_ponipiyo"
     ]
+  },
+  "a420986fc7": {
+    "name": "ちくわさん",
+    "x": [
+      "Cikuwa_Sousaku"
+    ],
+    "confidence": "high",
+    "sources": [
+      "https://x.com/Cikuwa_Sousaku"
+    ]
   }
 }

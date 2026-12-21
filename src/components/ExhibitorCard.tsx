@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { memo } from "react";
 import { BellRing, Globe, MapPin } from "lucide-react";
-import { pick } from "@/lib/i18n";
+import { pick, xAutoHint } from "@/lib/i18n";
 import type { IndexedExhibitor } from "@/lib/search";
 import { CategoryChips, DayBadge, StatusBadges, ZoneBadge } from "./Badges";
 import { XLogo } from "./BrandIcons";
@@ -119,7 +119,7 @@ function CardImpl({ e, onOpen }: { e: IndexedExhibitor; onOpen: (id: string) => 
               <span className="truncate">@{e.x[0]}</span>
             </span>
           ) : e.xAuto?.[0] ? (
-            <span className="inline-flex min-w-0 items-center gap-1 text-zinc-400" title={e.xAuto[0].source === "ocr" ? "OCR (unverified)" : "unverified"}>
+            <span className="inline-flex min-w-0 items-center gap-1 text-zinc-400" title={xAutoHint(e.xAuto[0].source, lang)}>
               <XLogo className="size-3 shrink-0" />
               <span className="truncate">@{e.xAuto[0].handle}?</span>
             </span>
@@ -166,7 +166,10 @@ function RowImpl({ e, onOpen }: { e: IndexedExhibitor; onOpen: (id: string) => v
           <BoothLabel e={e} compact />
           <CategoryChips cats={e.cats} max={4} />
           {(e.x?.[0] ?? e.xAuto?.[0]?.handle) && (
-            <span className={`inline-flex items-center gap-1 text-[11px] ${e.x?.[0] ? "text-zinc-500" : "text-zinc-400"}`}>
+            <span
+              className={`inline-flex items-center gap-1 text-[11px] ${e.x?.[0] ? "text-zinc-500" : "text-zinc-400"}`}
+              title={!e.x?.[0] && e.xAuto?.[0] ? xAutoHint(e.xAuto[0].source, lang) : undefined}
+            >
               <XLogo className="size-3" />@{e.x?.[0] ?? `${e.xAuto?.[0]?.handle}?`}
             </span>
           )}

@@ -10941,16 +10941,15 @@
     "context": true
   },
   "a420986fc7": {
-    "handle": "chikuwamaruchi",
-    "name": "ちくわさん",
-    "avatar": "https://pbs.twimg.com/profile_images/1927175901348823040/F-X1TYu-_200x200.jpg",
-    "userId": "1893086809456025605",
+    "handle": "Cikuwa_Sousaku",
+    "name": "ちくわ",
+    "avatar": "https://pbs.twimg.com/profile_images/1942335269413478401/c0p4uuS7_200x200.jpg",
     "confidence": "high",
-    "source": "typeahead",
+    "source": "manual",
     "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
-    "context": true
+    "matchedAt": "2026-12-21T05:03:45.734Z",
+    "context": true,
+    "backfilled": false
   },
   "a4597f7b5d": {
     "handle": "Classic_Modern_",

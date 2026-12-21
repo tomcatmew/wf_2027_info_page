@@ -161,8 +161,12 @@ export interface Exhibitor {
   titles?: string[];
   genres?: string[];
   x?: string[];
-  /** Unverified X handles: read by OCR from the official images, or found by research */
-  xAuto?: { handle: string; source: "ocr" | "research"; image?: string }[];
+  /**
+   * X handles not confirmed to be the dealer's ("needs confirmation" on the site): matched by the scanner on
+   * the name alone ("name"), found by research or suggested by the scanner ("research"), or read by OCR from
+   * the official images ("ocr").
+   */
+  xAuto?: { handle: string; source: "ocr" | "research" | "name"; image?: string }[];
   website?: string;
   /** Website auto-detected (OCR) from the official dealer images */
   webAuto?: { url: string; image: string };

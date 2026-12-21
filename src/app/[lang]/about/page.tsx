@@ -79,8 +79,8 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
           </li>
           <li>
             {ja
-              ? "出展者のX・Webサイト：調査で確認したもの、公式出展画像に印字されたアカウント（OCRで自動読み取り・未確認表示）、利用者からの情報提供。"
-              : "Exhibitors' X accounts and websites: researched and confirmed links, handles printed on the official exhibit images (read automatically by OCR, marked as unverified) and contributions from visitors."}
+              ? "出展者のX・Webサイト：調査で確認したもの、利用者からの情報提供、X上で自動で見つけたアカウント、公式出展画像に印字されたアカウント（OCRで自動読み取り）。自動で見つけたもののうち、WFに関する投稿で出展者名を挙げているなどの裏付けがないものは「要確認」と表示しています。"
+              : "Exhibitors' X accounts and websites: researched and confirmed links, contributions from visitors, accounts found automatically on X, and handles printed on the official exhibit images (read automatically by OCR). Automatic finds without supporting evidence (such as a WF post naming the dealer) are marked “Needs confirmation”."}
           </li>
           <li>
             {ja

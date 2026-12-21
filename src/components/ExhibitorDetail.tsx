@@ -21,7 +21,7 @@ import {
   Tag,
 } from "lucide-react";
 import { CATEGORIES, CONTACT_EMAIL, DAYS, SITE_URL, ZONES } from "@/lib/constants";
-import { pick } from "@/lib/i18n";
+import { pick, xAutoHint } from "@/lib/i18n";
 import { computeLabels, coverOf, xImg } from "@/lib/search";
 import type { Exhibitor } from "@/lib/types";
 import { useMounted } from "@/lib/useMounted";
@@ -58,12 +58,13 @@ function Section({
   );
 }
 
-function LinkButton({ href, children, accent = false }: { href: string; children: React.ReactNode; accent?: boolean }) {
+function LinkButton({ href, children, accent = false, title }: { href: string; children: React.ReactNode; accent?: boolean; title?: string }) {
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
+      title={title}
       className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-sm font-semibold transition ${
         accent
           ? "border-zinc-900 bg-zinc-900 text-white hover:bg-zinc-700 dark:border-white dark:bg-white dark:text-zinc-900 dark:hover:bg-zinc-200"
@@ -270,10 +271,10 @@ export function ExhibitorDetail({
               </LinkButton>
             ))}
             {autoHandles.map((a) => (
-              <LinkButton key={a.handle} href={`https://x.com/${a.handle}`}>
+              <LinkButton key={a.handle} href={`https://x.com/${a.handle}`} title={xAutoHint(a.source, lang)}>
                 <XLogo className="size-3.5" /> @{a.handle}
                 <span className="rounded bg-amber-500/15 px-1 text-[10px] font-bold text-amber-700 dark:text-amber-300">
-                  {a.source === "ocr" ? "OCR" : lang === "ja" ? "要確認" : "unverified"}
+                  {a.source === "ocr" ? "OCR" : lang === "ja" ? "要確認" : "Needs confirmation"}
                 </span>
               </LinkButton>
             ))}
@@ -318,8 +319,8 @@ export function ExhibitorDetail({
           {autoHandles.length > 0 && (
             <p className="text-xs text-zinc-500">
               {lang === "ja"
-                ? "OCR＝公式サイト掲載の出展者画像から自動で読み取ったアカウント、要確認＝過去のイベント記事などから見つかった候補です（いずれも未確認）。"
-                : "OCR = read automatically from the exhibitor's official WF image; unverified = candidate found in past event coverage. Neither is confirmed."}
+                ? `要確認＝出展者名と同じ名前などから自動で見つけた候補、または過去のイベント記事などから見つかった候補です。OCR＝公式サイト掲載の出展者画像から自動で読み取ったアカウントです。いずれも出展者本人のアカウントかは確認できていません。正しいアカウントをご存じでしたら「${t("detail.suggest")}」からお知らせください。`
+                : `Needs confirmation = found automatically (e.g. the account's name matches the dealer's) or in past event coverage. OCR = read automatically from the dealer's official WF image. Neither is confirmed to be this dealer's account — if you know the right one, please use “${t("detail.suggest")}”.`}
             </p>
           )}
         </Section>

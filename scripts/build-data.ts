@@ -15,7 +15,7 @@ const meta = loadMeta();
 const news = loadNews();
 const past = readJson<Record<string, PastAppearance[]>>(path.join(DATA_DIR, "past.json"), {});
 const ocr = readJson<Record<string, { handles: string[]; urls: string[]; okUrls?: string[] }>>(path.join(DATA_DIR, "ocr.json"), {});
-const xAccounts = readJson<Record<string, { handle: string; name: string; avatar?: string; confidence: "high" | "medium"; context?: boolean }>>(
+const xAccounts = readJson<Record<string, { handle: string; name: string; avatar?: string; confidence: "high" | "medium"; source?: "typeahead" | "post" | "both" | "manual"; context?: boolean }>>(
   path.join(DATA_DIR, "x-accounts.json"),
   {},
 );
@@ -98,9 +98,16 @@ function mergedUpdates(base: Exhibitor["updates"], extra: Exhibitor["updates"], 
   return { updates: all.length ? all.slice(0, 10) : undefined, lastUpdated: last };
 }
 
-function mergeAuto(research: string[] | undefined, ocrList: Exhibitor["xAuto"], verified: string[]): Exhibitor["xAuto"] {
+/** An explicit Wonder Festival mention in an X display name ("@WF2026W 6-22-18", "_WF3-19-15", "次回ワンフェス"). */
+const WF_IN_NAME = /(?<![a-z])wf|ワンフェス|ワンダーフェス|wonfes/i;
+
+function mergeAuto(nameOnly: string[], research: string[] | undefined, ocrList: Exhibitor["xAuto"], verified: string[]): Exhibitor["xAuto"] {
   const seen = new Set(verified.map((h) => h.toLowerCase()));
   const list: NonNullable<Exhibitor["xAuto"]> = [];
+  for (const handle of nameOnly) {
+    if (!seen.has(handle.toLowerCase())) list.push({ handle, source: "name" });
+    seen.add(handle.toLowerCase());
+  }
   for (const h of research ?? []) {
     const handle = h.replace(/^@/, "");
     if (!seen.has(handle.toLowerCase())) list.push({ handle, source: "research" });
@@ -116,7 +123,18 @@ function mergeAuto(research: string[] | undefined, ocrList: Exhibitor["xAuto"], 
 const out: Exhibitor[] = exhibitors.map((e, rank) => {
   const c = curated[e.id] ?? {};
   const xa = xAccounts[e.id];
-  const handles = [...new Set([...(c.x ?? []).map((h) => h.replace(/^@/, "")), ...(xa?.confidence === "high" ? [xa.handle] : [])])];
+  const curatedX = (c.x ?? []).map((h) => h.replace(/^@/, ""));
+  // A scanner match counts as the dealer's account only with evidence: a WF post naming the exhibitor
+  // (source post / both), the user's confirmation (manual), or a display name that names WonFes next to the
+  // matching name ("犬丸@アーカム工房_WF3-19-15"). A name match alone ("typeahead") can be a namesake, so it is
+  // listed as "needs confirmation" until such evidence turns up.
+  const xaNameOnly =
+    xa?.confidence === "high" &&
+    xa.source === "typeahead" &&
+    !WF_IN_NAME.test(xa.name) &&
+    !curatedX.some((h) => h.toLowerCase() === xa.handle.toLowerCase());
+  const xaConfirmed = xa?.confidence === "high" && !xaNameOnly;
+  const handles = [...new Set([...curatedX, ...(xaConfirmed ? [xa.handle] : [])])];
   // Unconfirmed suggestions are shown only with some tie to the figure scene (see XAccountMatch.context).
   const unverified = [...(c.xUnverified ?? []), ...(xa && xa.confidence !== "high" && xa.context ? [xa.handle] : [])];
   const wfPosts = wfPostsOf(e.id);
@@ -143,8 +161,8 @@ const out: Exhibitor[] = exhibitors.map((e, rank) => {
     titles: e.official?.titles,
     genres: e.official?.genres,
     x: handles.length ? handles : undefined,
-    // Unverified candidates (research leads, OCR of official images) not already confirmed.
-    xAuto: mergeAuto(unverified, auto.xAuto, handles),
+    // Unconfirmed candidates (name-only scanner matches, research leads, OCR of official images).
+    xAuto: mergeAuto(xaNameOnly && xa ? [xa.handle] : [], unverified, auto.xAuto, handles),
     website: c.website,
     webAuto: c.website ? undefined : auto.web,
     boothShop: c.boothShop,
@@ -158,7 +176,7 @@ const out: Exhibitor[] = exhibitors.map((e, rank) => {
     pastWorks: c.pastWorks,
     tags: c.tags,
     avatar: profile?.avatar ?? xa?.avatar,
-    displayName: profile?.name ?? (xa?.confidence === "high" ? xa.name : undefined),
+    displayName: profile?.name ?? (xaConfirmed ? xa.name : undefined),
     bio: profile?.bio,
     followers: profile?.followers,
     posts: posts.length ? posts : undefined,
