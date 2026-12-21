@@ -7,6 +7,7 @@
 import type { CuratedInfo, ExhibitorRecord, XPost, XState } from "../../src/lib/types";
 import { extractImages, parseFeed, stripHtml, WF_STRONG } from "./feeds";
 import { fetchWithRetry, sleep } from "./http";
+import { xHandlesOf } from "./store";
 import { pushUpdate } from "./sync-official";
 
 interface Ctx {
@@ -24,8 +25,8 @@ function handleMap(exhibitors: ExhibitorRecord[], curated: Record<string, Curate
   const map = new Map<string, ExhibitorRecord[]>();
   for (const e of exhibitors) {
     if (e.withdrawn) continue;
-    for (const h of curated[e.id]?.x ?? []) {
-      const k = h.replace(/^@/, "").toLowerCase();
+    for (const h of xHandlesOf(curated[e.id])) {
+      const k = h.toLowerCase();
       map.set(k, [...(map.get(k) ?? []), e]);
     }
   }

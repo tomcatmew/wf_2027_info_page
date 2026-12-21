@@ -10,8 +10,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { matchKey, nameSimilarity } from "./lib/normalize";
-import { curatedHandles, files, loadExhibitors, readJson, ROOT, writeJson, DATA_DIR } from "./lib/store";
-import type { ExhibitorRecord, UpdateEvent } from "../src/lib/types";
+import { curatedHandles, files, loadExhibitors, readJson, ROOT, writeJson, DATA_DIR, xHandlesOf } from "./lib/store";
+import type { CuratedInfo, ExhibitorRecord, UpdateEvent } from "../src/lib/types";
 
 const RAW = path.resolve(process.argv[2] ?? path.join(ROOT, "x-raw"));
 const ACCOUNTS_FILE = path.join(DATA_DIR, "x-accounts.json");
@@ -225,7 +225,7 @@ function main() {
   const byId = new Map(exhibitors.map((e) => [e.id, e]));
   const accounts = readJson<Record<string, XAccountMatch>>(ACCOUNTS_FILE, {});
   const postsById = readJson<Record<string, XPostRecord[]>>(POSTS_FILE, {});
-  const curated = readJson<Record<string, { x?: string[] }>>(files.curated, {});
+  const curated = readJson<Record<string, CuratedInfo>>(files.curated, {});
 
   const typeahead = readJsonl<TypeaheadRec>(path.join(RAW, "typeahead.jsonl"));
   const pages = readJsonl<{ tag: string; query: string; tweets: RawTweet[] }>(path.join(RAW, "search.jsonl"));
@@ -329,10 +329,10 @@ function main() {
   for (const h of curatedHandles(curated)) if (backfilledHandles.has(h)) xBackfill[h] = true;
   writeJson(files.xBackfill, Object.fromEntries(Object.entries(xBackfill).sort((a, b) => a[0].localeCompare(b[0]))));
 
-  // 4) WF2027 posts per exhibitor. Verified accounts (high confidence or curated): WF / sale posts.
+  // 4) WF2027 posts per exhibitor. Verified accounts (high confidence or curated, members included): WF / sale posts.
   //    Unverified accounts: only WF posts that also name the exhibitor — which confirms the account.
   const verifiedHandles = (e: ExhibitorRecord) =>
-    [...new Set([accounts[e.id]?.confidence === "high" ? accounts[e.id].handle : null, ...(curated[e.id]?.x ?? [])].filter(Boolean).map((h) => h!.toLowerCase()))];
+    [...new Set([accounts[e.id]?.confidence === "high" ? accounts[e.id].handle : null, ...xHandlesOf(curated[e.id])].filter(Boolean).map((h) => h!.toLowerCase()))];
   for (const e of exhibitors) {
     const a = accounts[e.id];
     if (!a || a.confidence === "high") continue;

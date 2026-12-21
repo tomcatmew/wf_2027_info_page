@@ -70,6 +70,7 @@ export function indexExhibitors(list: Exhibitor[], baselineDate: string): Indexe
         e.officialName,
         e.displayName,
         ...(e.x ?? []).map((h) => `@${h} ${h}`),
+        ...(e.members ?? []).map((m) => m.name),
         ...(e.xAuto ?? []).map((a) => `@${a.handle} ${a.handle}`),
         e.bio,
         e.desc?.ja,

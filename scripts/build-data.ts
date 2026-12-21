@@ -6,7 +6,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { Exhibitor, PastAppearance, PublicData, WfPost, XPost } from "../src/lib/types";
-import { DATA_DIR, loadCurated, loadExhibitors, loadMeta, loadNews, loadXState, readJson, ROOT } from "./lib/store";
+import { DATA_DIR, loadCurated, loadExhibitors, loadMeta, loadNews, loadXState, readJson, ROOT, xHandlesOf } from "./lib/store";
 
 const exhibitors = loadExhibitors();
 const curated = loadCurated();
@@ -101,6 +101,34 @@ function mergedUpdates(base: Exhibitor["updates"], extra: Exhibitor["updates"], 
 /** An explicit Wonder Festival mention in an X display name ("@WF2026W 6-22-18", "_WF3-19-15", "次回ワンフェス"). */
 const WF_IN_NAME = /(?<![a-z])wf|ワンフェス|ワンダーフェス|wonfes/i;
 
+/** Insertions, deletions and substitutions needed to turn a into b. */
+function editDistance(a: string, b: string): number {
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+/**
+ * OCR often misreads the handle printed on a circle cut: "_" lost or read as "l", l/1 and O/0 swapped, the
+ * handle cut short or followed by junk. Such a reading of a verified handle is that account, not another
+ * candidate: "tomato3" on イヌミスタジオ's WF2026W image is @tomato3_9, which the dealer confirmed.
+ */
+function misreadOf(ocrHandle: string, verified: string[]): boolean {
+  const a = ocrHandle.toLowerCase().replace(/_/g, "");
+  return verified.some((v) => {
+    const b = v.toLowerCase().replace(/_/g, "");
+    if (Math.min(a.length, b.length) < 5) return false;
+    if (a.startsWith(b) || b.startsWith(a)) return true;
+    // Two differences only in longer handles: in a 5–7 character one they could be a different account.
+    const d = editDistance(a, b);
+    return d <= 1 || (d === 2 && Math.max(a.length, b.length) >= 8);
+  });
+}
+
 function mergeAuto(nameOnly: string[], research: string[] | undefined, ocrList: Exhibitor["xAuto"], verified: string[]): Exhibitor["xAuto"] {
   const seen = new Set(verified.map((h) => h.toLowerCase()));
   const list: NonNullable<Exhibitor["xAuto"]> = [];
@@ -114,7 +142,7 @@ function mergeAuto(nameOnly: string[], research: string[] | undefined, ocrList: 
     seen.add(handle.toLowerCase());
   }
   for (const o of ocrList ?? []) {
-    if (!seen.has(o.handle.toLowerCase())) list.push(o);
+    if (!seen.has(o.handle.toLowerCase()) && !misreadOf(o.handle, verified)) list.push(o);
     seen.add(o.handle.toLowerCase());
   }
   return list.length ? list : undefined;
@@ -123,7 +151,7 @@ function mergeAuto(nameOnly: string[], research: string[] | undefined, ocrList: 
 const out: Exhibitor[] = exhibitors.map((e, rank) => {
   const c = curated[e.id] ?? {};
   const xa = xAccounts[e.id];
-  const curatedX = (c.x ?? []).map((h) => h.replace(/^@/, ""));
+  const curatedX = xHandlesOf(c);
   // A scanner match counts as the dealer's account only with evidence: a WF post naming the exhibitor
   // (source post / both), the user's confirmation (manual), or a display name that names WonFes next to the
   // matching name ("犬丸@アーカム工房_WF3-19-15"). A name match alone ("typeahead") can be a namesake, so it is
@@ -161,6 +189,9 @@ const out: Exhibitor[] = exhibitors.map((e, rank) => {
     titles: e.official?.titles,
     genres: e.official?.genres,
     x: handles.length ? handles : undefined,
+    members: c.members?.length
+      ? c.members.map((m) => ({ name: m.name, ...(m.x ? { x: m.x.replace(/^@/, "") } : {}), ...(m.role ? { role: m.role } : {}) }))
+      : undefined,
     // Unconfirmed candidates (name-only scanner matches, research leads, OCR of official images).
     xAuto: mergeAuto(xaNameOnly && xa ? [xa.handle] : [], unverified, auto.xAuto, handles),
     website: c.website,

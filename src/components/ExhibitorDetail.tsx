@@ -19,6 +19,7 @@ import {
   Share2,
   Store,
   Tag,
+  Users,
 } from "lucide-react";
 import { CATEGORIES, CONTACT_EMAIL, DAYS, SITE_URL, ZONES } from "@/lib/constants";
 import { pick, xAutoHint } from "@/lib/i18n";
@@ -106,9 +107,12 @@ export function ExhibitorDetail({
   const baseCover = coverOf(e);
   const cover = baseCover?.kind === "product" && e.thumb ? { ...baseCover, src: xImg(e.thumb.src, "medium") } : baseCover;
   const adult = e.zone === "adult" || e.cats.includes("A");
-  const handles = e.x ?? [];
+  const members = e.members ?? [];
+  const memberHandles = new Set(members.flatMap((m) => (m.x ? [m.x.toLowerCase()] : [])));
+  // The exhibitor's own accounts; members' accounts are listed with their names in the Members section.
+  const handles = (e.x ?? []).filter((h) => !memberHandles.has(h.toLowerCase()));
   const autoHandles = e.xAuto ?? [];
-  const primaryHandle = handles[0] ?? autoHandles[0]?.handle;
+  const primaryHandle = e.x?.[0] ?? autoHandles[0]?.handle;
   const website = e.website ?? e.webAuto?.url;
   const desc = pick(lang, e.desc);
   const wfInfo = pick(lang, e.wfInfo);
@@ -315,7 +319,7 @@ export function ExhibitorDetail({
               </LinkButton>
             ))}
           </div>
-          {!handles.length && !autoHandles.length && <p className="text-xs text-zinc-500">{t("detail.noX")}</p>}
+          {!handles.length && !autoHandles.length && !memberHandles.size && <p className="text-xs text-zinc-500">{t("detail.noX")}</p>}
           {autoHandles.length > 0 && (
             <p className="text-xs text-zinc-500">
               {lang === "ja"
@@ -324,6 +328,37 @@ export function ExhibitorDetail({
             </p>
           )}
         </Section>
+
+        {members.length > 0 && (
+          <Section title={t("detail.members")} icon={Users}>
+            <ul className="flex flex-wrap gap-2">
+              {members.map((m) => {
+                const role = pick(lang, m.role);
+                const label = (
+                  <>
+                    {m.name}
+                    {role && <span className="text-xs font-normal text-zinc-500 dark:text-zinc-400">{role}</span>}
+                  </>
+                );
+                return (
+                  <li key={m.x ?? m.name}>
+                    {m.x ? (
+                      <LinkButton href={`https://x.com/${m.x}`}>
+                        <XLogo className="size-3.5" /> {label}
+                        <span className="font-normal text-zinc-500 dark:text-zinc-400">@{m.x}</span>
+                      </LinkButton>
+                    ) : (
+                      <span className="inline-flex items-center gap-1.5 rounded-xl border border-dashed border-zinc-300 px-3 py-2 text-sm font-semibold text-zinc-700 dark:border-white/15 dark:text-zinc-200">
+                        {label}
+                        <span className="text-xs font-normal text-zinc-400">{t("detail.memberNoX")}</span>
+                      </span>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </Section>
+        )}
 
         <Section title={t("detail.search")} icon={Search}>
           <div className="flex flex-wrap gap-2">

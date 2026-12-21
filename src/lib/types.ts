@@ -79,12 +79,26 @@ export interface ExhibitorRecord {
   updates: UpdateEvent[];
 }
 
+/** A person in a circle that exhibits as a group, e.g. one of its sculptors. */
+export interface Member {
+  name: string;
+  /** X handle without "@" (none when the circle lists the member without an account) */
+  x?: string;
+  role?: LocalizedText;
+}
+
 /** data/curated.json — owned by humans / research. Keyed by exhibitor id. */
 export interface CuratedInfo {
   /** Name for readability of the JSON file (not used for matching) */
   name?: string;
   /** X (Twitter) handles without "@", primary first */
   x?: string[];
+  /**
+   * The circle's members, shown in their own section. Their X accounts count as the exhibitor's verified
+   * accounts (the X scan reads their posts too: a member's account is often where the circle's items are
+   * announced), so they are not repeated in `x`.
+   */
+  members?: Member[];
   /** Handles found by research but not confirmed (shown as unverified) */
   xUnverified?: string[];
   website?: string;
@@ -160,7 +174,9 @@ export interface Exhibitor {
   image?: string;
   titles?: string[];
   genres?: string[];
+  /** Verified X handles: the exhibitor's own accounts first, then its members' */
   x?: string[];
+  members?: Member[];
   /**
    * X handles not confirmed to be the dealer's ("needs confirmation" on the site): matched by the scanner on
    * the name alone ("name"), found by research or suggested by the scanner ("research"), or read by OCR from

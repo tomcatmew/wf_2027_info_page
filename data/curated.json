@@ -5826,5 +5826,84 @@
     "sources": [
       "https://x.com/Cikuwa_Sousaku"
     ]
+  },
+  "bf819b998f": {
+    "name": "イヌミスタジオ",
+    "x": [
+      "tomato3_9"
+    ],
+    "website": "https://inumistudio.com/",
+    "wfInfo": {
+      "ja": "WF2027冬の頒布予定：1/7スケール伊波ライ（にじさんじ）。",
+      "en": "Planned for WF2027 Winter: 1/7 scale Inami Rai (NIJISANJI)."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://x.com/tomato3_9",
+      "https://inumistudio.com/"
+    ]
+  },
+  "7c10b66b7b": {
+    "name": "梅桃屋",
+    "x": [
+      "umemomo_s"
+    ],
+    "confidence": "high",
+    "sources": [
+      "https://x.com/umemomo_s"
+    ]
+  },
+  "7adf172dbd": {
+    "name": "ネコノハコ",
+    "x": [
+      "ne_ko_no_ha_ko"
+    ],
+    "confidence": "high",
+    "sources": [
+      "https://x.com/ne_ko_no_ha_ko"
+    ]
+  },
+  "db95c9d965": {
+    "name": "アルドラ工房",
+    "x": [
+      "Aludra_WS"
+    ],
+    "members": [
+      {
+        "name": "なおラ",
+        "x": "naora741529",
+        "role": {
+          "ja": "造形師",
+          "en": "Sculptor"
+        }
+      },
+      {
+        "name": "風音蓮",
+        "x": "gusokumushe_555",
+        "role": {
+          "ja": "造形師",
+          "en": "Sculptor"
+        }
+      },
+      {
+        "name": "かめなし",
+        "role": {
+          "ja": "造形師",
+          "en": "Sculptor"
+        }
+      }
+    ],
+    "wfInfo": {
+      "ja": "WF2027冬の新作は「用心棒怪獣 ブラックキング」（『帰ってきたウルトラマン』、原型：なおラ）。当日版権の許諾を受け、12月17日に原型が完成しました。過去作の再販も許諾済みです。価格・数量などの詳細は後日発表予定。風音蓮も冬ワンフェス向けのガレージキットをCADで制作中です（11月時点、詳細未発表）。",
+      "en": "New for WF2027 Winter: Black King, the \"Bodyguard Monster\" from Return of Ultraman, sculpted by なおラ. It is licensed for sale at the event and the prototype was finished on 17 December. Re-releases of earlier kits are licensed too. Price and quantity will be announced later. 風音蓮 is also making a garage kit for this show in CAD (as of November, no details yet)."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://x.com/Aludra_WS",
+      "https://x.com/Aludra_WS/status/2080603048381128727",
+      "https://x.com/naora741529/status/2130275119851532663",
+      "https://x.com/naora741529/status/2133525132195098932",
+      "https://x.com/gusokumushe_555/status/2117538389541245086"
+    ]
   }
 }

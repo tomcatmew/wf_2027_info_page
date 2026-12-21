@@ -8025,18 +8025,6 @@
     "backfilled": true,
     "context": true
   },
-  "7adf172dbd": {
-    "handle": "kikiKOuSP",
-    "name": "ネコノハコ",
-    "avatar": "https://pbs.twimg.com/profile_images/826821778072743936/xGhJ32Kx_200x200.jpg",
-    "userId": "3067892382",
-    "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
-    "context": true
-  },
   "7aff29b0f9": {
     "handle": "craft_hana_lion",
     "name": "花らいおん🐸",
@@ -8155,18 +8143,6 @@
     "source": "both",
     "score": 1,
     "evidence": "https://x.com/Berserkbb/status/2130285910516453447",
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
-    "context": true
-  },
-  "7c10b66b7b": {
-    "handle": "yusura_1005",
-    "name": "梅桃屋",
-    "avatar": "https://pbs.twimg.com/profile_images/1467873688020131848/QsjJh_wV_200x200.jpg",
-    "userId": "1467873320066744321",
-    "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14401,9 +14377,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/2024657344635031555/PBCNDAZ2_200x200.jpg",
     "userId": "1767002784099184640",
     "confidence": "high",
-    "source": "typeahead",
+    "source": "manual",
     "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
+    "matchedAt": "2026-12-21T12:45:48.896Z",
     "backfilled": true,
     "context": true
   },

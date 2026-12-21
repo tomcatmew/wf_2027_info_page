@@ -7,7 +7,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { curatedHandles, DATA_DIR, files, loadExhibitors, readJson, ROOT, todayJst } from "./lib/store";
+import { curatedHandles, DATA_DIR, files, loadExhibitors, readJson, ROOT, todayJst, xHandlesOf } from "./lib/store";
 import type { CuratedInfo } from "../src/lib/types";
 
 const args = process.argv.slice(2);
@@ -35,7 +35,7 @@ const clean = (s: string) =>
     .trim();
 
 // 1) Suggestion lookups for exhibitors without a confirmed account (rotating window for nightly runs).
-const unmatched = exhibitors.filter((e) => accounts[e.id]?.confidence !== "high" && !curated[e.id]?.x?.length);
+const unmatched = exhibitors.filter((e) => accounts[e.id]?.confidence !== "high" && !xHandlesOf(curated[e.id]).length);
 const dayIndex = Math.floor(Date.now() / 86_400_000);
 const window = full ? unmatched : unmatched.filter((_, i) => i % 7 === dayIndex % 7);
 const typeahead = skip.has("typeahead") ? [] : window.map((e) => ({ id: e.id, q: clean(e.name) })).filter((t) => t.q.length >= 2);
@@ -43,7 +43,7 @@ const typeahead = skip.has("typeahead") ? [] : window.map((e) => ({ id: e.id, q:
 // 2) Searches: event hashtags + every known exhibitor account (batched "from:" queries).
 const handles = [
   ...new Set(
-    exhibitors.flatMap((e) => [accounts[e.id]?.handle, ...(curated[e.id]?.x ?? []), ...(curated[e.id]?.xUnverified ?? [])]).filter(Boolean) as string[],
+    exhibitors.flatMap((e) => [accounts[e.id]?.handle, ...xHandlesOf(curated[e.id]), ...(curated[e.id]?.xUnverified ?? [])]).filter(Boolean) as string[],
   ),
 ].sort();
 const KW = "(ワンフェス OR WF2027 OR WF OR 頒布 OR 新作 OR お品書き OR 卓番 OR 当日版権 OR 許諾 OR 予約 OR 円)";

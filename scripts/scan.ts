@@ -24,6 +24,7 @@ import {
   loadXState,
   todayJst,
   writeJson,
+  xHandlesOf,
 } from "./lib/store";
 
 const args = process.argv.slice(2);
@@ -71,7 +72,7 @@ meta.counts = {
     ["general", "adult", "corporate", "ultra"].map((z) => [z, exhibitors.filter((e) => !e.withdrawn && e.zone === z).length]),
   ),
   sundayOnly: exhibitors.filter((e) => !e.withdrawn && e.days === "sun").length,
-  withX: exhibitors.filter((e) => !e.withdrawn && curated[e.id]?.x?.length).length,
+  withX: exhibitors.filter((e) => !e.withdrawn && xHandlesOf(curated[e.id]).length).length,
   withBooth: exhibitors.filter((e) => !e.withdrawn && e.official?.booth).length,
 };
 
