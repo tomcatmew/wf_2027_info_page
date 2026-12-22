@@ -41863,7 +41863,18 @@
     "section": "帰ってきたウルトラ怪獣 WF（7 ホール）",
     "firstSeen": "2026-12-18",
     "lastSeen": "2026-12-18",
-    "updates": []
+    "updates": [
+      {
+        "at": "2026-12-22T22:41:38.771Z",
+        "type": "website",
+        "summary": {
+          "ja": "サイト更新: 年末年始休業のお知らせ",
+          "en": "website post: 年末年始休業のお知らせ"
+        },
+        "url": "https://www.tokyo-seihan.co.jp/post/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E4%BC%91%E6%A5%AD%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B"
+      }
+    ],
+    "lastUpdated": "2026-12-22T22:41:38.771Z"
   },
   {
     "id": "775215fe84",
