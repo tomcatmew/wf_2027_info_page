@@ -1,1 +1,20 @@
-{}
+{
+  "d8fea24165": [
+    {
+      "handle": "I_Wwwww333",
+      "kind": "prototype",
+      "via": "host",
+      "confidence": "high",
+      "post": "https://x.com/MusicBOX5555555/status/2135306854368727393",
+      "text": "版権元様より許諾をいただきました！\nありがとうございます😭\n原型：@I_Wwwww333 \n#ペルソナ4  #久慈川りせ #Persona4 #P4G #WF2027W",
+      "at": "2026-12-22T09:30:00.000Z",
+      "event": "WF2027W",
+      "foundAt": "2026-12-22T13:29:43.061Z",
+      "judged": "yes",
+      "works": {
+        "ja": "久慈川りせ（ペルソナ4）",
+        "en": "Rise Kujikawa (Persona 4)"
+      }
+    }
+  ]
+}

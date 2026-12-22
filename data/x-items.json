@@ -14976,5 +14976,555 @@
       "ja": "コミケC109当選の告知。ワンフェス新作は許諾が下りれば展示するかもとのこと。",
       "en": "Comiket C109 acceptance notice; may display the new WF work there if its licence is granted."
     }
+  },
+  "2135178712039751967": {
+    "items": [],
+    "summary": {
+      "ja": "反響の大きかった作品をワンフェスで販売予定。",
+      "en": "Plans to sell the well-received piece at Wonder Festival."
+    }
+  },
+  "2135245805602898093": {
+    "items": [],
+    "summary": {
+      "ja": "ガーディアンスタチューST07現夢が完成。花・手レリーフ各2,300円、2点セット4,000円（ワンフェスへの言及なし）。",
+      "en": "Guardian Statue ST07 finished; flower and hand reliefs ¥2,300 each or ¥4,000 as a set (no mention of WF)."
+    }
+  },
+  "2135218945288524258": {
+    "items": [],
+    "summary": {
+      "ja": "ベルゼルートとヴォルレントは本申請が未完了のためWF2027冬では販売不可。ホビーラウンド36に参加予定。",
+      "en": "Berzelute and Vorlent will not be sold at WF2027 Winter because the final licence application was not completed; will join Hobby Round 36 instead."
+    }
+  },
+  "2135350081427792212": {
+    "items": [
+      {
+        "name": "ダンジョン飯 マルシル（あみぐるみ）",
+        "note": "くじコレの衣装版"
+      },
+      {
+        "name": "ダンジョン飯 ファリン（あみぐるみ）",
+        "note": "くじコレの衣装版"
+      }
+    ],
+    "summary": {
+      "ja": "ダンジョン飯のマルシルとファリン（くじコレ衣装版）のあみぐるみの許諾を取得。",
+      "en": "Licence granted for amigurumi of Marcille and Falin from Delicious in Dungeon in their Kuji-Colle outfits."
+    }
+  },
+  "2135305751476478236": {
+    "items": [
+      {
+        "name": "花葬 朽木冬子（殻ノ少女）"
+      }
+    ],
+    "summary": {
+      "ja": "殻ノ少女の朽木冬子「花葬」を許諾を得て展示販売。BOOTHでも常設販売。",
+      "en": "Will show and sell the licensed Toko Kuchiki \"Kasou\" from Kara no Shoujo; also always on sale on BOOTH."
+    }
+  },
+  "2135301819983167498": {
+    "items": [],
+    "summary": {
+      "ja": "ミリオンライブ！POP UP SHOP商品の一般販売予約は12/23まで（WF関連ではない）。",
+      "en": "General pre-orders for Million Live! pop-up shop goods close Dec 23 (not WF-related)."
+    }
+  },
+  "2135301818779644008": {
+    "items": [],
+    "summary": {
+      "ja": "「死亡遊戯で飯を食う。」POP UP SHOP商品の一般販売予約は12/23まで（WF関連ではない）。",
+      "en": "General pre-orders for \"Shiboyugi\" pop-up shop goods close Dec 23 (not WF-related)."
+    }
+  },
+  "2135131930920358147": {
+    "items": [
+      {
+        "name": "超かぐや姫！ かぐや"
+      },
+      {
+        "name": "超かぐや姫！ 彩葉"
+      }
+    ],
+    "summary": {
+      "ja": "超かぐや姫のかぐやと彩葉の許諾を取得し、ワンフェスで出品予定。",
+      "en": "Licence granted; will bring Kaguya and Iroha from Cosmic Princess Kaguya! to WF."
+    }
+  },
+  "2135223806948233537": {
+    "items": [],
+    "summary": {
+      "ja": "1月8日からKOTOBUKIYA秋葉原館でSNK作品の新作グッズを販売（WF関連ではない）。",
+      "en": "New SNK goods go on sale at Kotobukiya Akihabara from Jan 8 (not WF-related)."
+    }
+  },
+  "2135306858256859410": {
+    "items": [],
+    "summary": {
+      "ja": "『獣魂戦隊ジュウソルジャー』桜間千咲のフィギュアが予約受付中（WF関連ではない）。",
+      "en": "Pre-orders are open for the Chisaki Sakurama figure (not WF-related)."
+    }
+  },
+  "2135299305791758790": {
+    "items": [],
+    "summary": {
+      "ja": "『雌ガチャ』シリーズの女帝ヴェグナリアのフィギュアが予約受付中（WF関連ではない）。",
+      "en": "Pre-orders are open for the Empress Vegnaria figure (not WF-related)."
+    }
+  },
+  "2135297752217391268": {
+    "items": [
+      {
+        "name": "1/12 ダイタクヘリオス（ウマ娘 プリティーダービー）",
+        "price": "¥13,000",
+        "note": "6色カラーレジン、顔4種8個・手6種、瞳デカール付、3Dプリント出力品"
+      }
+    ],
+    "summary": {
+      "ja": "1/12 ダイタクヘリオス（ウマ娘）を2/14(日)に13,000円で販売。",
+      "en": "1/12 Daitaku Helios (Uma Musume) will be sold on Sunday, Feb 14 for ¥13,000."
+    }
+  },
+  "2135295892311937055": {
+    "items": [
+      {
+        "name": "1/12 トキ（水着）（ブルーアーカイブ）",
+        "price": "¥10,000",
+        "note": "当日版権、2/14(日)販売"
+      }
+    ],
+    "summary": {
+      "ja": "当日版権の許諾を得た1/12 トキ（水着）を2/14(日)に10,000円で販売。",
+      "en": "Licensed 1/12 Toki (Swimsuit) from Blue Archive will be sold on Sunday, Feb 14 for ¥10,000."
+    }
+  },
+  "2135277393141231963": {
+    "items": [],
+    "summary": {
+      "ja": "ヒメヒナの新作カバーCDとオーディオについての投稿（WF関連ではない）。",
+      "en": "A post about a new HIMEHINA cover CD and audio gear (not WF-related)."
+    }
+  },
+  "2135347117837459465": {
+    "items": [],
+    "summary": {
+      "ja": "リベットガイド3種セットを1,100円で通販限定販売（WF関連ではない）。",
+      "en": "Set of three rivet guides on limited sale online for ¥1,100 (not WF-related)."
+    }
+  },
+  "2135345860091560198": {
+    "items": [],
+    "summary": {
+      "ja": "1/35 サンタフェの扉を3,300円で通販再販（WF関連ではない）。",
+      "en": "1/35 Santa Fe door is back on sale online for ¥3,300 (not WF-related)."
+    }
+  },
+  "2135344612088902140": {
+    "items": [],
+    "summary": {
+      "ja": "12/22 21時から12/29 23時まで通販のARCHIVE SALEを開催（WF関連ではない）。",
+      "en": "Online archive sale runs from Dec 22 to Dec 29 (not WF-related)."
+    }
+  },
+  "2135342244123336725": {
+    "items": [
+      {
+        "name": "チアキ 水着ver.（ブルーアーカイブ）",
+        "note": "新作ガレージキット"
+      }
+    ],
+    "summary": {
+      "ja": "ブルーアーカイブ「チアキ 水着ver.」のガレージキットの販売許諾を取得。2日目のみ参加。",
+      "en": "Licence granted to sell a Chiaki (Swimsuit) garage kit from Blue Archive; attending day 2 only."
+    }
+  },
+  "2135282107794735303": {
+    "items": [],
+    "summary": {
+      "ja": "12月30日に38モデルで忘年制作会を開催（WF関連ではない）。",
+      "en": "Year-end model-building party at 38 Model on Dec 30 (not WF-related)."
+    }
+  },
+  "2135225999214449022": {
+    "items": [],
+    "summary": {
+      "ja": "店舗でガンプラとウォーハンマーの新年福袋を販売中（WF関連ではない）。",
+      "en": "New Year lucky bags of Gunpla and Warhammer on sale at the shop (not WF-related)."
+    }
+  },
+  "2135340480271646952": {
+    "items": [
+      {
+        "name": "シャミィ（ピギーワン）",
+        "note": "再販"
+      },
+      {
+        "name": "ユエズ（ピギーワン）",
+        "note": "再販"
+      },
+      {
+        "name": "フーラン（ピギーワン）",
+        "note": "新規"
+      },
+      {
+        "name": "フーラン（ガオーポーズ）（ピギーワン）",
+        "note": "新規"
+      }
+    ],
+    "summary": {
+      "ja": "ピギーワンの許諾を取得。シャミィとユエズを再販、フーランとフーラン（ガオーポーズ）が新規。",
+      "en": "Piggy One licences granted: Shamy and Yuez reruns, plus new Fulan and Fulan (roar pose)."
+    }
+  },
+  "2135327093739446435": {
+    "items": [],
+    "summary": {
+      "ja": "ぎりぎりで作った新作を展示のみにするか検討中。",
+      "en": "Undecided whether to only display a new piece finished at the last minute."
+    }
+  },
+  "2135238909151850522": {
+    "items": [],
+    "summary": {
+      "ja": "鉄拳8 ニーナ・ウィリアムズDX版スタチューの業者向け予約案内（WF関連ではない）。",
+      "en": "Trade pre-orders open for the Tekken 8 Nina Williams DX statue (not WF-related)."
+    }
+  },
+  "2135193610006278327": {
+    "items": [],
+    "summary": {
+      "ja": "モンスターハンター スタンダードモデル Plus Vol.31の業者向け予約案内（WF関連ではない）。",
+      "en": "Trade pre-orders open for Monster Hunter Standard Model Plus Vol.31 (not WF-related)."
+    }
+  },
+  "2135171891698765931": {
+    "items": [],
+    "summary": {
+      "ja": "護火竜 護竜リオレウスのフィギュアの業者向け予約案内（WF関連ではない）。",
+      "en": "Trade pre-orders open for the Guardian Rathalos figure (not WF-related)."
+    }
+  },
+  "2135298819139215846": {
+    "items": [
+      {
+        "name": "ライングフィギュア（SILENT HILL 2）",
+        "note": "ガレージキット再販"
+      }
+    ],
+    "summary": {
+      "ja": "SILENT HILL 2 ライングフィギュアのガレージキットの再販許諾を取得。二日間参加。",
+      "en": "Licence granted to rerun the Lying Figure garage kit from Silent Hill 2; attending both days."
+    }
+  },
+  "2135337931615457380": {
+    "items": [],
+    "summary": {
+      "ja": "GODIVAのチロルチョコを買ったという投稿（WF関連ではない）。",
+      "en": "A post about buying GODIVA Tirol chocolate (not WF-related)."
+    }
+  },
+  "2135206084860428587": {
+    "items": [],
+    "summary": {
+      "ja": "29年使ったアルミ鍋の話題を紹介する投稿（WF関連ではない）。",
+      "en": "A post sharing a story about a 29-year-old aluminium pot (not WF-related)."
+    }
+  },
+  "2135289757659992153": {
+    "items": [],
+    "summary": {
+      "ja": "ペンダントをminneとSquareの通販で販売中（WF関連ではない）。",
+      "en": "Pendants on sale online via minne and Square (not WF-related)."
+    }
+  },
+  "2135328215048569304": {
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス2027冬に申請していたもう一種類の版権も許諾を取得。作品名は未公表。",
+      "en": "A second licence applied for at WF2027 Winter was granted; the title is not announced yet."
+    }
+  },
+  "2135265363378258221": {
+    "items": [],
+    "summary": {
+      "ja": "「LUFFY's WEEKLY SHONEN JUMP -LOGOTYPE-」が魂ウェブ商店で受注開始（WF関連ではない）。",
+      "en": "LUFFY's WEEKLY SHONEN JUMP -LOGOTYPE- is open for orders at Tamashii Web Shop (not WF-related)."
+    }
+  },
+  "2135327915453956418": {
+    "items": [],
+    "summary": {
+      "ja": "DTMオーケストラ制作の書籍が予約開始（WF関連ではない）。",
+      "en": "Pre-orders open for a book on DTM orchestra production (not WF-related)."
+    }
+  },
+  "2135236494495506935": {
+    "items": [
+      {
+        "name": "コレクター・ユイ&IR",
+        "note": "当日版権キット"
+      },
+      {
+        "name": "コレクター・アイ",
+        "note": "当日版権キット"
+      }
+    ],
+    "summary": {
+      "ja": "コレクター・ユイ&IRとコレクター・アイの当日版権を取得し、キット販売に向けて準備中。",
+      "en": "Event licences granted for Corrector Yui & IR and Corrector Ai; kits are in preparation."
+    }
+  },
+  "2135330351224615100": {
+    "items": [
+      {
+        "name": "ねんどろいど用 鷹梁ミナト ヘアパーツ",
+        "note": "新作、デカール付属"
+      }
+    ],
+    "summary": {
+      "ja": "新作のねんどろいど用 鷹梁ミナト ヘアパーツに付属するデカールを制作中。",
+      "en": "Making the decals included with the new Minato Takahashi hair part for Nendoroids."
+    }
+  },
+  "2135312489596522946": {
+    "items": [
+      {
+        "name": "狼嵜光（メダリスト）",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "メダリストの新作、狼嵜光の版権許諾を取得し制作中。",
+      "en": "Licence granted for a new Hikaru Kamisaki from Medalist; now being finished."
+    }
+  },
+  "2135329521285156929": {
+    "items": [
+      {
+        "name": "変若の御子（SEKIRO: SHADOWS DIE TWICE）"
+      }
+    ],
+    "summary": {
+      "ja": "SEKIRO「変若の御子」の版権許諾を取得し、WF2027冬で展示・販売予定。",
+      "en": "Licence granted for the Divine Child of Rejuvenation from Sekiro; to be shown and sold at WF2027 Winter."
+    }
+  },
+  "2135224392372400344": {
+    "items": [
+      {
+        "name": "苗木野そら（カレイドスター）",
+        "note": "展示許諾"
+      }
+    ],
+    "summary": {
+      "ja": "カレイドスターの苗木野そらの展示許諾を取得。初めてのフィギュア制作。",
+      "en": "Permission granted to display Sora Naegino from Kaleido Star, the maker's first figure."
+    }
+  },
+  "2135330883687137539": {
+    "items": [],
+    "summary": {
+      "ja": "ジャンプフェスタ2027記念のLUFFY'sがプレミアムバンダイで予約開始（WF関連ではない）。",
+      "en": "Jump Festa 2027 LUFFY's figure is open for pre-order at Premium Bandai (not WF-related)."
+    }
+  },
+  "2135261649707901089": {
+    "items": [],
+    "summary": {
+      "ja": "ONE PIECE BASE SHOPで第2回WT100のイラストを展示（WF関連ではない）。",
+      "en": "WT100 illustration on display at ONE PIECE BASE SHOP (not WF-related)."
+    }
+  },
+  "2135240391402438701": {
+    "items": [],
+    "summary": {
+      "ja": "熊本復興支援Tシャツを熊本のユニクロ店舗で12/25から販売（WF関連ではない）。",
+      "en": "Kumamoto recovery T-shirts go on sale at Uniqlo stores in Kumamoto from Dec 25 (not WF-related)."
+    }
+  },
+  "2135208998479811010": {
+    "items": [],
+    "summary": {
+      "ja": "今年の完成品はワンフェス商品の見本ひとつだけだったと振り返る投稿。",
+      "en": "Looks back on the year: the only finished model was the sample of a WF product."
+    }
+  },
+  "2135279090844512531": {
+    "items": [
+      {
+        "name": "蒼崎青子（Fate/Grand Order）",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "新作のFGO「蒼崎青子」の版権許諾を取得し、制作中。",
+      "en": "Licence granted for a new Aoko Aozaki from FGO; in production."
+    }
+  },
+  "2135259596709310482": {
+    "items": [],
+    "summary": {
+      "ja": "工作室6階B-2の空き状況と貸切料金の案内（WF関連ではない）。",
+      "en": "Workshop room 6F B-2 availability and private hire price (not WF-related)."
+    }
+  },
+  "2135255902412484795": {
+    "items": [],
+    "summary": {
+      "ja": "工作室6階B-1の利用状況と貸切料金の案内（WF関連ではない）。",
+      "en": "Workshop room 6F B-1 use and private hire price (not WF-related)."
+    }
+  },
+  "2135221777936875805": {
+    "items": [],
+    "summary": {
+      "ja": "工作室の12月22日の営業案内（WF関連ではない）。",
+      "en": "Workshop opening notice for Dec 22 (not WF-related)."
+    }
+  },
+  "2135196883845034327": {
+    "items": [],
+    "summary": {
+      "ja": "工作室の来店客へのお礼と子ども無料の案内（WF関連ではない）。",
+      "en": "Thanks to a workshop visitor and a note on free entry for children (not WF-related)."
+    }
+  },
+  "2135186921089552722": {
+    "items": [],
+    "summary": {
+      "ja": "工作室の年末年始の営業日と予約状況の案内（WF関連ではない）。",
+      "en": "Workshop year-end opening days and booking status (not WF-related)."
+    }
+  },
+  "2135283842860880167": {
+    "items": [
+      {
+        "name": "前回作品の再販",
+        "qty": "6点",
+        "note": "当日版権、詳細は後日"
+      }
+    ],
+    "summary": {
+      "ja": "前回の再販6点の当日版権許諾を取得。詳細は後日。",
+      "en": "Event licences granted for reruns of six items from last time; details to follow."
+    }
+  },
+  "2135317936172826969": {
+    "items": [],
+    "summary": {
+      "ja": "当日版権の許諾を取得し、金曜日にお品書きを公開予定。",
+      "en": "Event licence granted; the item list will be published on Friday."
+    }
+  },
+  "2135306854368727393": {
+    "items": [
+      {
+        "name": "久慈川りせ（ペルソナ4）"
+      }
+    ],
+    "summary": {
+      "ja": "ペルソナ4の久慈川りせの許諾を取得。原型は@I_Wwwww333。",
+      "en": "Licence granted for Rise Kujikawa from Persona 4; prototype by @I_Wwwww333."
+    }
+  },
+  "2135330552895193401": {
+    "items": [],
+    "summary": {
+      "ja": "来年、松坂屋上野店の展示会に一点物の作品を出品（WF関連ではない）。",
+      "en": "One-of-a-kind works will be shown at Matsuzakaya Ueno next year (not WF-related)."
+    }
+  },
+  "2135125998060585105": {
+    "items": [
+      {
+        "name": "つままれリオプレウロドン",
+        "note": "レジンキット"
+      },
+      {
+        "name": "つままれモササウルス",
+        "note": "レジンキット"
+      }
+    ],
+    "summary": {
+      "ja": "レジンキットの入り口として「つままれ」リオプレウロドンとモササウルスを紹介。",
+      "en": "Shows \"pinched\" Liopleurodon and Mosasaurus as entry-level resin kits."
+    }
+  },
+  "2135328394577580205": {
+    "items": [
+      {
+        "name": "トト〜ガメラ2006",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "再販のトト〜ガメラ2006の許諾を取得し、申請した全作品が許諾済みに。",
+      "en": "Licence granted for the Toto (Gamera 2006) rerun, so every item applied for is now approved."
+    }
+  },
+  "2135344258337194268": {
+    "items": [
+      {
+        "name": "ヴィータ（魔法少女リリカルなのは EXCEEDS）",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "新作『魔法少女リリカルなのは EXCEEDS』ヴィータの版権許諾を取得。コミック版がモチーフ。",
+      "en": "Licence granted for a new Vita from Magical Girl Lyrical Nanoha EXCEEDS, based on the comic version."
+    }
+  },
+  "2135304078913855769": {
+    "items": [
+      {
+        "name": "1/100 ゲムズ・ボック（電脳戦機バーチャロン オラトリオ・タングラム）",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "新作の1/100ゲムズ・ボック（電脳戦機バーチャロン オラトリオ・タングラム）の許諾を取得。",
+      "en": "Licence granted for a new 1/100 Gemuz-Bok from Virtual On: Oratorio Tangram."
+    }
+  },
+  "2135256179156918356": {
+    "items": [],
+    "summary": {
+      "ja": "版権元ごとのweb告知の可否について疑問を述べる投稿。",
+      "en": "Wonders which rights holders allow licensed works to be announced online."
+    }
+  },
+  "2135208348471738767": {
+    "items": [
+      {
+        "name": "超かぐや姫！ かぐや",
+        "note": "当日版権"
+      }
+    ],
+    "summary": {
+      "ja": "超かぐや姫！「かぐや」の当日版権許諾を新たに取得。",
+      "en": "Newly granted an event licence for Kaguya from Cosmic Princess Kaguya!"
+    }
+  },
+  "2135204295763202517": {
+    "items": [],
+    "summary": {
+      "ja": "シリコンRC-8000RTVの交換案内（WF関連ではない）。",
+      "en": "Exchange notice for RC-8000RTV silicone (not WF-related)."
+    }
+  },
+  "2135238166508683769": {
+    "items": [
+      {
+        "name": "ジェラール・フェルナンデス（FAIRY TAIL）",
+        "qty": "少数",
+        "note": "未塗装・未組立ガレージキット、当日版権"
+      }
+    ],
+    "summary": {
+      "ja": "FAIRY TAILのジェラール・フェルナンデスのガレージキット（未塗装・未組立）を少数販売。",
+      "en": "A small number of unpainted, unassembled Jellal Fernandes garage kits from Fairy Tail will be sold."
+    }
   }
 }
