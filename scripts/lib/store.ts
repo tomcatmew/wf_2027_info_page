@@ -20,6 +20,8 @@ export const files = {
   xBackfill: path.join(DATA_DIR, "x-backfill.json"),
   /** Accounts that filled an X search they shared with others: searched alone (scripts/lib/busy.ts). */
   xBusy: path.join(DATA_DIR, "x-busy.json"),
+  /** Lowercase handles whose history since October is to be searched again, after the accounts that had no search yet. */
+  xRedo: path.join(DATA_DIR, "x-redo.json"),
 };
 
 /** Verified X handles of one curated entry, without "@": its own accounts (`x`), then its members'. */

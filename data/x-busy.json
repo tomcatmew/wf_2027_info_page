@@ -2,6 +2,9 @@
   "akami1028": {
     "history": "2026-12-22"
   },
+  "akihabarakousak": {
+    "history": "2026-12-22"
+  },
   "blokees_jp": {
     "history": "2026-12-22"
   },
@@ -14,10 +17,22 @@
   "cospa_inc": {
     "history": "2026-12-22"
   },
+  "darklibrary_toy": {
+    "history": "2026-12-22"
+  },
   "dolkstation": {
     "history": "2026-12-22"
   },
   "edo_lhc": {
+    "history": "2026-12-22"
+  },
+  "enkavinyl": {
+    "history": "2026-12-22"
+  },
+  "eyewater_e": {
+    "history": "2026-12-22"
+  },
+  "fg_nano": {
     "history": "2026-12-22"
   },
   "furyu_hm": {
@@ -33,8 +48,12 @@
     "history": "2026-12-22",
     "nightly": "2026-12-22"
   },
+  "icraft_base": {
+    "history": "2026-12-22"
+  },
   "junhagemay": {
-    "nightly": "2026-12-22"
+    "nightly": "2026-12-22",
+    "history": "2026-12-22"
   },
   "kaiyodo_pr": {
     "history": "2026-12-22"
@@ -58,11 +77,21 @@
   "milliplanets": {
     "history": "2026-12-22"
   },
+  "monoeye1010": {
+    "history": "2026-12-22"
+  },
+  "nainicut": {
+    "history": "2026-12-22"
+  },
   "nakayosi_manga": {
     "history": "2026-12-22"
   },
   "nimbus_gtr": {
-    "nightly": "2026-12-22"
+    "nightly": "2026-12-22",
+    "history": "2026-12-22"
+  },
+  "noorigineventup": {
+    "history": "2026-12-22"
   },
   "numatino29": {
     "history": "2026-12-22"
@@ -82,11 +111,20 @@
   "sisioumaru": {
     "history": "2026-12-22"
   },
+  "studiomh5": {
+    "history": "2026-12-22"
+  },
   "syerihu": {
     "nightly": "2026-12-22"
   },
   "syutei_o": {
     "nightly": "2026-12-22"
+  },
+  "takatinp": {
+    "history": "2026-12-22"
+  },
+  "tanigawa152": {
+    "history": "2026-12-22"
   },
   "tsuburayastore": {
     "history": "2026-12-22"
@@ -100,10 +138,16 @@
   "umemomo_s": {
     "history": "2026-12-22"
   },
+  "usa_p_house": {
+    "history": "2026-12-22"
+  },
   "votorakichi": {
     "history": "2026-12-22"
   },
   "watanabe_sawada": {
+    "history": "2026-12-22"
+  },
+  "zan_nekotama": {
     "history": "2026-12-22"
   }
 }

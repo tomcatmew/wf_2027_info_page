@@ -53,7 +53,7 @@ const allHandles = exhibitors
 const handles = [...new Map(allHandles.map((h) => [h.toLowerCase(), h] as const)).values()].sort();
 const KW = "(ワンフェス OR WF2027 OR WF OR 頒布 OR 新作 OR お品書き OR 卓番 OR 当日版権 OR 許諾 OR 予約 OR 円)";
 const BATCH = 16;
-/** Most history pages in one night: about an hour at X's limit of 50 pages / 15 min. */
+/** History pages planned for one night: about an hour at X's limit of 50 pages / 15 min. */
 const HISTORY_PAGES = 200;
 const hashSearches: [string, number, string][] = [
   [`#WF2027W since:${since}`, full ? 60 : 15, "hash"],
@@ -100,17 +100,30 @@ const busy = loadBusy();
 const alone = (h: string) => isBusy(busy, h, full ? "history" : "nightly");
 const aloneInHistory = (h: string) => isBusy(busy, h, "history");
 // History searches have a limit per night; accounts beyond it get the recent search and wait for the next night.
-// Shared searches go first: each covers 16 accounts.
+// First come the accounts without one, then those queued for another (x-redo.json, in its order); shared searches before
+// the others, since each covers 16 accounts. A shared one may read 8 pages but usually needs 3 to 5, so 4 count here.
+const redo = full ? [] : readJson<string[]>(files.xRedo, []);
 const unread = fromHandles.filter((h) => fresh.has(h.toLowerCase()));
-const historyShared = unread.filter((h) => !aloneInHistory(h)).slice(0, Math.floor(HISTORY_PAGES / 4) * BATCH);
-const historyAlone = unread.filter(aloneInHistory).slice(0, Math.floor((HISTORY_PAGES - Math.ceil(historyShared.length / BATCH) * 4) / 8));
+const asWritten = new Map(fromHandles.map((h) => [h.toLowerCase(), h]));
+const queued = redo.filter((h) => !fresh.has(h)).flatMap((h) => asWritten.get(h) ?? []);
+const historyShared: string[] = [];
+const historyAlone: string[] = [];
+let pagesLeft = HISTORY_PAGES;
+for (const list of [unread, queued]) {
+  const shared = list.filter((h) => !aloneInHistory(h)).slice(0, Math.floor(pagesLeft / 4) * BATCH);
+  pagesLeft -= Math.ceil(shared.length / BATCH) * 4;
+  const single = list.filter(aloneInHistory).slice(0, Math.floor(pagesLeft / 8));
+  pagesLeft -= single.length * 8;
+  historyShared.push(...shared);
+  historyAlone.push(...single);
+}
 const tonight = new Set([...historyShared, ...historyAlone]);
 const recent = fromHandles.filter((h) => !tonight.has(h));
 // History comes last: when a night is cut short, recent posts matter more, and the next night repeats what is missing.
 const groups: [string[], string, number, number][] = [
   [recent.filter((h) => !alone(h)), since, full ? 4 : 2, BATCH],
   [recent.filter(alone), since, full ? 8 : 4, 1],
-  [historyShared, HISTORY_SINCE, 4, BATCH],
+  [historyShared, HISTORY_SINCE, 8, BATCH],
   [historyAlone, HISTORY_SINCE, 8, 1],
 ];
 for (const [list, from, pages, size] of groups) {
@@ -126,5 +139,6 @@ for (const [list, from, pages, size] of groups) {
 const plan = { createdAt: new Date().toISOString(), mode: full ? "full" : "daily", since, typeahead, searches };
 fs.writeFileSync(path.join(dir, "plan.json"), JSON.stringify(plan));
 console.error(`plan: ${typeahead.length} suggestion lookups, ${searches.length} searches (${handles.length} accounts), since ${since}`);
-if (unread.length) console.error(`history: ${tonight.size} accounts tonight, ${unread.length - tonight.size} on a later night`);
+const waiting = unread.length + queued.length - tonight.size;
+if (tonight.size) console.error(`history: ${tonight.size} accounts tonight, ${waiting} on a later night`);
 console.log(dir);

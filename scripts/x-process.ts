@@ -346,9 +346,17 @@ function main() {
   for (const a of Object.values(accounts)) if (backfilledHandles.has(a.handle.toLowerCase())) a.backfilled = true;
   // Curated handles keep the same flag in x-backfill.json (they have no x-accounts.json entry of their own).
   const xBackfill = readJson<Record<string, boolean>>(files.xBackfill, {});
-  for (const h of [...curatedHandles(curated), ...Object.values(artistsBefore).flatMap((l) => l.map((a) => a.handle.toLowerCase()))])
-    if (backfilledHandles.has(h)) xBackfill[h] = true;
+  const withoutEntry = [...curatedHandles(curated), ...Object.values(artistsBefore).flatMap((l) => l.map((a) => a.handle.toLowerCase()))];
+  for (const h of withoutEntry) if (backfilledHandles.has(h)) xBackfill[h] = true;
   writeJson(files.xBackfill, Object.fromEntries(Object.entries(xBackfill).sort((a, b) => a[0].localeCompare(b[0]))));
+  // Accounts queued for another history search leave the queue once it is done, or when they no longer match anyone.
+  const redo = readJson<string[]>(files.xRedo, []);
+  if (redo.length) {
+    const known = new Set([...Object.values(accounts).map((a) => a.handle.toLowerCase()), ...withoutEntry]);
+    const left = redo.filter((h) => known.has(h) && !backfilledHandles.has(h));
+    writeJson(files.xRedo, left);
+    console.log(`queue: ${left.length} of ${redo.length} accounts still to be searched again`);
+  }
   const busy = noteBusy(loadBusy(), searchLog, pages);
   writeJson(files.xBusy, busy);
   console.log(`searches: ${searchLog.filter(isCrowded).length} filled up by busy accounts; ${Object.keys(busy).length} accounts are searched alone`);
