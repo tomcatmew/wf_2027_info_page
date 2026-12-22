@@ -8,6 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { loadAutoArtists, trustedAutoArtists } from "./lib/artists";
+import { HISTORY_SINCE, isBusy, loadBusy } from "./lib/busy";
 import { artistHandlesOf, curatedHandles, DATA_DIR, files, loadExhibitors, readJson, ROOT, todayJst, xHandlesOf } from "./lib/store";
 import type { CuratedInfo } from "../src/lib/types";
 
@@ -21,7 +22,7 @@ const dir = path.resolve(args.includes("--dir") && dirArg ? dirArg : path.join(R
 fs.mkdirSync(dir, { recursive: true });
 
 const daysAgo = (n: number) => todayJst(new Date(Date.now() - n * 86_400_000));
-const since = full ? "2026-10-01" : daysAgo(3);
+const since = full ? HISTORY_SINCE : daysAgo(3);
 
 const exhibitors = loadExhibitors().filter((e) => !e.withdrawn);
 const curated = readJson<Record<string, CuratedInfo>>(files.curated, {});
@@ -45,21 +46,15 @@ const window = full ? unmatched : unmatched.filter((_, i) => i % 7 === dayIndex 
 const typeahead = skip.has("typeahead") ? [] : window.map((e) => ({ id: e.id, q: clean(e.name) })).filter((t) => t.q.length >= 2);
 
 // 2) Searches: event hashtags + every known exhibitor and artist account (batched "from:" queries).
-const ownHandles = [
-  ...new Set(
-    exhibitors
-      .flatMap((e) => [accounts[e.id]?.handle, ...xHandlesOf(curated[e.id]), ...(curated[e.id]?.xUnverified ?? [])])
-      .filter(Boolean) as string[],
-  ),
-].sort();
-const ownSet = new Set(ownHandles.map((h) => h.toLowerCase()));
-// Artists are searched in batches of their own. X matches the keywords against display names too, so an account
-// named "…卓番F-8" or "…@次はWF" returns every post it makes; in a shared batch it would crowd the exhibitors out.
-const artistOnly = [...new Set(exhibitors.flatMap((e) => artistHandles(e.id)))].filter((h) => !ownSet.has(h.toLowerCase())).sort();
-const handles = [...ownHandles, ...artistOnly];
+const allHandles = exhibitors
+  .flatMap((e) => [accounts[e.id]?.handle, ...xHandlesOf(curated[e.id]), ...(curated[e.id]?.xUnverified ?? []), ...artistHandles(e.id)])
+  .filter((h) => !!h) as string[];
+// The same account may be written with different capitals in two places.
+const handles = [...new Map(allHandles.map((h) => [h.toLowerCase(), h] as const)).values()].sort();
 const KW = "(ワンフェス OR WF2027 OR WF OR 頒布 OR 新作 OR お品書き OR 卓番 OR 当日版権 OR 許諾 OR 予約 OR 円)";
 const BATCH = 16;
-const ARTIST_BATCH = 8;
+/** Most history pages in one night: about an hour at X's limit of 50 pages / 15 min. */
+const HISTORY_PAGES = 200;
 const hashSearches: [string, number, string][] = [
   [`#WF2027W since:${since}`, full ? 60 : 15, "hash"],
   [`#ワンフェス2027冬 since:${since}`, full ? 40 : 10, "hash"],
@@ -99,23 +94,37 @@ const fresh = new Set(
           .filter((h) => xBackfill[h] !== true),
       ],
 );
-const isFresh = (h: string) => fresh.has(h.toLowerCase());
-const isArtist = (h: string) => !ownSet.has(h.toLowerCase());
+// An account that fills the searches it shares is searched alone (data/x-busy.json), so it cannot crowd the others out.
+// Alone it gets more pages: 4 hold two days of posts even from the busiest account, 8 reach October for most of them.
+const busy = loadBusy();
+const alone = (h: string) => isBusy(busy, h, full ? "history" : "nightly");
+const aloneInHistory = (h: string) => isBusy(busy, h, "history");
+// History searches have a limit per night; accounts beyond it get the recent search and wait for the next night.
+// Shared searches go first: each covers 16 accounts.
+const unread = fromHandles.filter((h) => fresh.has(h.toLowerCase()));
+const historyShared = unread.filter((h) => !aloneInHistory(h)).slice(0, Math.floor(HISTORY_PAGES / 4) * BATCH);
+const historyAlone = unread.filter(aloneInHistory).slice(0, Math.floor((HISTORY_PAGES - Math.ceil(historyShared.length / BATCH) * 4) / 8));
+const tonight = new Set([...historyShared, ...historyAlone]);
+const recent = fromHandles.filter((h) => !tonight.has(h));
+// History comes last: when a night is cut short, recent posts matter more, and the next night repeats what is missing.
 const groups: [string[], string, number, number][] = [
-  [fromHandles.filter((h) => !isArtist(h) && isFresh(h)), "2026-10-01", 4, BATCH],
-  [fromHandles.filter((h) => !isArtist(h) && !isFresh(h)), since, full ? 4 : 2, BATCH],
-  [fromHandles.filter((h) => isArtist(h) && isFresh(h)), "2026-10-01", 4, ARTIST_BATCH],
-  [fromHandles.filter((h) => isArtist(h) && !isFresh(h)), since, full ? 4 : 2, ARTIST_BATCH],
+  [recent.filter((h) => !alone(h)), since, full ? 4 : 2, BATCH],
+  [recent.filter(alone), since, full ? 8 : 4, 1],
+  [historyShared, HISTORY_SINCE, 4, BATCH],
+  [historyAlone, HISTORY_SINCE, 8, 1],
 ];
 for (const [list, from, pages, size] of groups) {
   for (let i = 0; i < list.length; i += size) {
-    const group = list.slice(i, i + size).map((h) => `from:${h}`).join(" OR ");
+    const batch = list.slice(i, i + size);
+    // X leaves reposts out of a search for several accounts but not out of a search for one, where they can fill every page.
+    const noReposts = batch.length === 1 ? " -filter:nativeretweets" : "";
     // X allows 50 searches / 15 min: a few pages (the most recent matching posts of the batch) is enough.
-    searches.push([`(${group}) ${KW} since:${from}`, pages, "from"]);
+    searches.push([`(${batch.map((h) => `from:${h}`).join(" OR ")}) ${KW} since:${from}${noReposts}`, pages, "from"]);
   }
 }
 
 const plan = { createdAt: new Date().toISOString(), mode: full ? "full" : "daily", since, typeahead, searches };
 fs.writeFileSync(path.join(dir, "plan.json"), JSON.stringify(plan));
 console.error(`plan: ${typeahead.length} suggestion lookups, ${searches.length} searches (${handles.length} accounts), since ${since}`);
+if (unread.length) console.error(`history: ${tonight.size} accounts tonight, ${unread.length - tonight.size} on a later night`);
 console.log(dir);

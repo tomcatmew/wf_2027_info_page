@@ -43,8 +43,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "2660968941": {
     "handle": "modmagic2024",
@@ -126,8 +125,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "009246b66d": {
     "handle": "atikonian",
@@ -197,8 +195,7 @@
     "confidence": "high",
     "source": "typeahead",
     "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "011c41b450": {
     "handle": "jokuprodhk",
@@ -232,7 +229,6 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "015412b80b": {
@@ -243,8 +239,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "0173abb167": {
     "handle": "J______barabara",
@@ -303,8 +298,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "01cff7ff3d": {
     "handle": "NJWWnvMPKgpB6Iz",
@@ -340,8 +334,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "024289d50a": {
     "handle": "KiasmaMuseum",
@@ -459,8 +452,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "042c6df5d4": {
     "handle": "heyano_kadodesu",
@@ -495,8 +487,7 @@
     "source": "typeahead",
     "score": 0.85,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "0593d275ad": {
     "handle": "OreconYamamoto",
@@ -569,8 +560,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "06c32f593e": {
     "handle": "CCPJP_official",
@@ -603,8 +593,7 @@
     "confidence": "high",
     "source": "typeahead",
     "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "07ea729d4b": {
     "handle": "garage299",
@@ -624,8 +613,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "085e513ccf": {
     "handle": "OMO_Gallery",
@@ -647,7 +635,6 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "086c3b14be": {
@@ -719,7 +706,6 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "099ceae8ce": {
@@ -803,7 +789,6 @@
     "score": 0.95,
     "evidence": "https://x.com/namochi_3/status/2121767957143642226",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "0b14f355cc": {
@@ -838,8 +823,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "0bb426f267": {
     "handle": "greenbe34715779",
@@ -873,8 +857,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.8200000000000001,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "0ca90f943e": {
     "handle": "Wabin_Statue",
@@ -1042,8 +1025,7 @@
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true,
-    "evidence": "https://x.com/wild1324/status/2123791173634732122",
-    "backfilled": true
+    "evidence": "https://x.com/wild1324/status/2123791173634732122"
   },
   "0f03af4976": {
     "handle": "sdesignlabo",
@@ -1099,8 +1081,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "1016b22352": {
     "handle": "Suu_purrhugs",
@@ -1156,8 +1137,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "110afac8da": {
     "handle": "NDAC_1968",
@@ -1193,8 +1173,7 @@
     "source": "typeahead",
     "score": 0.95,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "118e82a84f": {
     "handle": "Bird_Store",
@@ -1242,7 +1221,6 @@
     "score": 0.95,
     "evidence": "https://x.com/Hn_77/status/2127723435602460796",
     "matchedAt": "2026-12-21T15:51:54.079Z",
-    "backfilled": true,
     "context": true
   },
   "11f79e935a": {
@@ -1288,8 +1266,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "1221010d3e": {
     "handle": "fullscale",
@@ -1372,8 +1349,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "138713e747": {
     "handle": "ArTreee_tw",
@@ -1562,8 +1538,7 @@
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true,
-    "evidence": "https://x.com/anime3dcg/status/2129169788220080142",
-    "backfilled": true
+    "evidence": "https://x.com/anime3dcg/status/2129169788220080142"
   },
   "1814e1c049": {
     "handle": "sanukikb",
@@ -1609,8 +1584,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-21T18:10:58.922Z",
-    "backfilled": true
+    "matchedAt": "2026-12-21T18:10:58.922Z"
   },
   "18a36abca0": {
     "handle": "kenmin_jp",
@@ -1716,7 +1690,6 @@
     "score": 0.95,
     "evidence": "https://x.com/smistTW/status/2128692069267026345",
     "matchedAt": "2026-12-21T04:24:14.750Z",
-    "backfilled": true,
     "context": true
   },
   "1b2a374038": {
@@ -1752,8 +1725,7 @@
     "source": "typeahead",
     "score": 0.9,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "1c0ce566b4": {
     "handle": "BshOpu54623",
@@ -1837,7 +1809,6 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "1d9db16c0f": {
@@ -1922,8 +1893,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "1ed179d84d": {
     "handle": "OHZMEKUfxvw687a",
@@ -1960,7 +1930,6 @@
     "score": 0.95,
     "evidence": "https://x.com/urakami_koubou/status/2117562366481031540",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "1f8103101d": {
@@ -2007,8 +1976,7 @@
     "source": "typeahead",
     "score": 0.9,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "1fc1b562cc": {
     "handle": "CdaanMade",
@@ -2018,8 +1986,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.85,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "1fd1c423d0": {
     "handle": "Replyfromyoure1",
@@ -2303,8 +2270,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "2325e06c01": {
     "handle": "theebty",
@@ -2409,8 +2375,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "245835968f": {
     "handle": "kitamurakoubou",
@@ -2457,7 +2422,6 @@
     "score": 0.95,
     "evidence": "https://x.com/www1aaa1kkk1aaa/status/2134219693808300381",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "24ebf25a1b": {
@@ -2612,8 +2576,7 @@
     "source": "manual",
     "score": 1,
     "matchedAt": "2026-12-20T00:00:00.000Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "270c39e91c": {
     "handle": "pacosg",
@@ -2648,8 +2611,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "27b8d8a60d": {
     "handle": "kujiraskie",
@@ -2710,8 +2672,7 @@
     "source": "typeahead",
     "score": 0.95,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "28a829bcee": {
     "handle": "kai77206",
@@ -2746,8 +2707,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "2911134cfd": {
     "handle": "heppoco_seijin",
@@ -2793,8 +2753,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "294f9603d0": {
     "handle": "osaka_freestyle",
@@ -2829,8 +2788,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "29e93af504": {
     "handle": "moaiex06",
@@ -2877,8 +2835,7 @@
     "source": "typeahead",
     "score": 0.95,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "2ae018918e": {
     "handle": "gruezi_lab",
@@ -2902,8 +2859,7 @@
     "source": "typeahead",
     "score": 1.12,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "2b0aafc30b": {
     "handle": "AtelierGodziban",
@@ -2937,8 +2893,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.8200000000000001,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "2b7322e06a": {
     "handle": "happybell30",
@@ -3034,7 +2989,6 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "2d7423ac61": {
@@ -3186,8 +3140,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "2f91b74041": {
     "handle": "LunaArmstronk",
@@ -3209,8 +3162,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "2fd2f827dd": {
     "handle": "Reply_Guy11",
@@ -3231,8 +3183,7 @@
     "confidence": "high",
     "source": "typeahead",
     "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "302b80be78": {
     "handle": "aobaranzoukeibu",
@@ -3363,8 +3314,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "31c79e3464": {
     "handle": "kagirinakinegai",
@@ -3452,7 +3402,6 @@
     "score": 0.95,
     "evidence": "https://x.com/Hijiki_256/status/2134616717364249004",
     "matchedAt": "2026-12-21T04:24:14.750Z",
-    "backfilled": true,
     "context": true
   },
   "32f2e9dfa0": {
@@ -3487,8 +3436,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "333904bb42": {
     "handle": "mercs3rd",
@@ -3499,7 +3447,6 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "33653b3be4": {
@@ -3609,8 +3556,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "3553348b4f": {
     "handle": "onigiri_figure",
@@ -3766,8 +3712,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "3705eb07ca": {
     "handle": "sorairoRXT2R",
@@ -3840,8 +3785,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "3793da488e": {
     "handle": "projectmar8",
@@ -3852,8 +3796,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "37d41699bd": {
     "handle": "iamwill",
@@ -3863,8 +3806,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.8200000000000001,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "380f56ece4": {
     "handle": "sofvilife1318",
@@ -3875,8 +3817,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "383dfad8a3": {
     "handle": "kj4wsg2",
@@ -3959,8 +3900,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "3a093ea059": {
     "handle": "tsukishigure_nk",
@@ -3972,7 +3912,6 @@
     "score": 0.95,
     "evidence": "https://x.com/tsukishigure_nk/status/2119620232478408904",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "3a5f708458": {
@@ -3985,7 +3924,6 @@
     "score": 0.95,
     "evidence": "https://x.com/ohno_yuya_works/status/2121220997991088423",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "3a6b853c34": {
@@ -4044,8 +3982,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "3b1ea6e810": {
     "handle": "figgeeks",
@@ -4179,8 +4116,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "3d16b5c513": {
     "handle": "morecats4",
@@ -4255,7 +4191,6 @@
     "score": 0.95,
     "evidence": "https://x.com/brave_metal/status/2128129677332291791",
     "matchedAt": "2026-12-18T15:31:57.898Z",
-    "backfilled": true,
     "context": true
   },
   "3ddf3e614c": {
@@ -4304,8 +4239,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "3e75dcda82": {
     "handle": "245Bst",
@@ -4328,8 +4262,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "3e8f832477": {
     "handle": "EireneEririnTw",
@@ -4463,7 +4396,6 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "4049f6f895": {
@@ -4511,8 +4443,7 @@
     "source": "typeahead",
     "score": 0.85,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "423267e7d1": {
     "handle": "COOL90604977",
@@ -4536,8 +4467,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "425087a180": {
     "handle": "rittaizoukeibu",
@@ -4548,8 +4478,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "4254f0142b": {
     "handle": "beastie_O",
@@ -4572,8 +4501,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "42af393fb2": {
     "handle": "oculus99999",
@@ -4820,8 +4748,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.85,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "46bd6a671a": {
     "handle": "pokemon_mpw",
@@ -4880,8 +4807,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "477fece406": {
     "handle": "claymanlabo",
@@ -4905,8 +4831,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "48a14d4538": {
     "handle": "TOKYOGUNS",
@@ -5013,8 +4938,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "4a283bfac5": {
     "handle": "Minhthanh510",
@@ -5132,7 +5056,6 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "4da23df2f6": {
@@ -5444,8 +5367,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "5115289e1b": {
     "handle": "AnnaERed",
@@ -5514,8 +5436,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "51b460efb4": {
     "handle": "FECT_zoukei",
@@ -5575,8 +5496,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "5312a8e97e": {
     "handle": "kinokobear",
@@ -5649,8 +5569,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "5494fe1b45": {
     "handle": "fg_nano",
@@ -5744,8 +5663,7 @@
     "source": "typeahead",
     "score": 0.85,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "5680ab5193": {
     "handle": "Space3_gg",
@@ -5815,8 +5733,7 @@
     "confidence": "high",
     "source": "typeahead",
     "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "578e02abea": {
     "handle": "farbe",
@@ -5886,8 +5803,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "588a50a1c9": {
     "handle": "XRAGEJP",
@@ -5992,8 +5908,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "5abb165d56": {
     "handle": "hiro16",
@@ -6027,8 +5942,7 @@
     "confidence": "high",
     "source": "typeahead",
     "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "5b00a345f0": {
     "handle": "arato_san",
@@ -6267,8 +6181,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.8200000000000001,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "5ea16f83f6": {
     "handle": "dott0y",
@@ -6444,8 +6357,7 @@
     "score": 1.1,
     "evidence": "https://x.com/masa_art1129/status/2126956419555655736",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "6100b7e717": {
     "handle": "plusat_osaka",
@@ -6482,7 +6394,6 @@
     "score": 0.95,
     "evidence": "https://x.com/turquoise_rock/status/2116456651427607029",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "61348d3545": {
@@ -6629,8 +6540,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "6349aed431": {
     "handle": "MZ_CRAFT417",
@@ -6666,8 +6576,7 @@
     "source": "typeahead",
     "score": 0.85,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "64315b65f5": {
     "handle": "SuperDropKick",
@@ -6726,8 +6635,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "64a86ddaa5": {
     "handle": "Sendyyy0_0",
@@ -6749,8 +6657,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "64b9ffb646": {
     "handle": "Vispo_katagiri",
@@ -6845,8 +6752,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "65ca2df635": {
     "handle": "komejirushi_toy",
@@ -6907,8 +6813,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.8200000000000001,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "66210a5c91": {
     "handle": "KyotoFigure2014",
@@ -6944,8 +6849,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "667fb477d0": {
     "handle": "mitarashilab",
@@ -6957,7 +6861,6 @@
     "score": 0.95,
     "evidence": "https://x.com/mitarashilab/status/2134565750052671700",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "66c0152cfb": {
@@ -7039,8 +6942,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.8200000000000001,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "67f9dc3456": {
     "handle": "sawawa_craft",
@@ -7088,8 +6990,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.85,
-    "matchedAt": "2026-12-21T18:10:58.922Z",
-    "backfilled": true
+    "matchedAt": "2026-12-21T18:10:58.922Z"
   },
   "6869c447cf": {
     "handle": "manzokumura",
@@ -7111,8 +7012,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.85,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "688fb1a88a": {
     "handle": "PlayToyverse_JP",
@@ -7158,8 +7058,7 @@
     "source": "typeahead",
     "score": 1.04,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "68ef492707": {
     "handle": "modmodel",
@@ -7181,8 +7080,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "692e877909": {
     "handle": "yamihusa1977",
@@ -7229,8 +7127,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "69fa2c526b": {
     "handle": "mokeikobopermil",
@@ -7290,7 +7187,6 @@
     "source": "typeahead",
     "score": 0.95,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "6af7e271bd": {
@@ -7339,8 +7235,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "6b4e5c1662": {
     "handle": "zinbei415",
@@ -7398,8 +7293,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "6c4cc8ad3b": {
     "handle": "shira_yukishiro",
@@ -7520,8 +7414,7 @@
     "source": "typeahead",
     "score": 1.0699999999999998,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "6e48fd0ad5": {
     "handle": "yn_sfx_kk",
@@ -7700,8 +7593,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "7062254415": {
     "handle": "kata_studio",
@@ -7783,8 +7675,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "71d582cd87": {
     "handle": "_ko_mon",
@@ -7843,7 +7734,6 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "7299b85c93": {
@@ -7854,8 +7744,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "72e446728d": {
     "handle": "terminusTR505",
@@ -7878,8 +7767,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "7316808ee9": {
     "handle": "megllZombie",
@@ -7889,8 +7777,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "73282c05a0": {
     "handle": "o_hige_no_pon",
@@ -7997,8 +7884,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "7521ad3345": {
     "handle": "sparkling",
@@ -8034,8 +7920,7 @@
     "score": 0.95,
     "evidence": "https://x.com/mattutarichien/status/2129167007799181352",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "75be6259dd": {
     "handle": "vomitgorelover",
@@ -8046,8 +7931,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "75f13c1935": {
     "handle": "Xhashi1",
@@ -8094,8 +7978,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "76cc92283d": {
     "handle": "aniy508",
@@ -8190,8 +8073,7 @@
     "source": "typeahead",
     "score": 1.02,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "77c9cb4abb": {
     "handle": "hanakirinIF",
@@ -8309,8 +8191,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "7988511bb3": {
     "handle": "siub_0178",
@@ -8321,8 +8202,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "7998a6c86e": {
     "handle": "q_net1977",
@@ -8333,8 +8213,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "79ad59cecf": {
     "handle": "Y4K_PRODUCTSjp",
@@ -8464,8 +8343,7 @@
     "score": 0.95,
     "evidence": "https://x.com/marugoshigangu2/status/2131936909501006225",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "7b1384b1c6": {
     "handle": "denboku2004",
@@ -8575,8 +8453,7 @@
     "confidence": "high",
     "source": "typeahead",
     "score": 1,
-    "matchedAt": "2026-12-21T18:10:58.922Z",
-    "backfilled": true
+    "matchedAt": "2026-12-21T18:10:58.922Z"
   },
   "7c3cb915c1": {
     "handle": "StargazerWorks",
@@ -8829,8 +8706,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "7e50b4f30c": {
     "handle": "s_peach_doll",
@@ -8866,8 +8742,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "7e61d9132b": {
     "handle": "oldkonekokoubou",
@@ -9015,7 +8890,6 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "80b1c4c117": {
@@ -9076,8 +8950,7 @@
     "source": "typeahead",
     "score": 0.85,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "824d55e7a6": {
     "handle": "peterpanguy",
@@ -9159,8 +9032,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "82f9be98c0": {
     "handle": "doll_azone",
@@ -9266,8 +9138,7 @@
     "score": 0.95,
     "evidence": "https://x.com/rockdenothigang/status/2133184717113757846",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "84816d5db9": {
     "handle": "afterthottm",
@@ -9373,8 +9244,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "858f2fbe18": {
     "handle": "TOHOcenterline",
@@ -9421,8 +9291,7 @@
     "source": "typeahead",
     "score": 0.95,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "86f0d44b15": {
     "handle": "torinoankakent",
@@ -9632,8 +9501,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "899dd581ff": {
     "handle": "takasuka407",
@@ -9873,8 +9741,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.85,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "8cbf5ebd06": {
     "handle": "MDaimando80306",
@@ -9920,8 +9787,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "8dc573dff2": {
     "handle": "murasakikobo",
@@ -9933,8 +9799,7 @@
     "score": 0.95,
     "evidence": "https://x.com/murasakikobo/status/2130700521011105944",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "8de6b5f325": {
     "handle": "acropolis1989",
@@ -10051,7 +9916,6 @@
     "source": "typeahead",
     "score": 0.9,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "8f3a45b8fd": {
@@ -10186,8 +10050,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "911f7ffcf7": {
     "handle": "ARTJUNKIEART",
@@ -10233,8 +10096,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "91c32f3d63": {
     "handle": "TnyTnyShpShp",
@@ -10281,8 +10143,7 @@
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true,
-    "evidence": "https://x.com/DEVIL__JOKER/status/2128490923193761988",
-    "backfilled": true
+    "evidence": "https://x.com/DEVIL__JOKER/status/2128490923193761988"
   },
   "925563143f": {
     "handle": "fuuny_soul",
@@ -10292,8 +10153,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "925ce1cd29": {
     "handle": "takurou19930322",
@@ -10365,8 +10225,7 @@
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true,
-    "evidence": "https://x.com/arinutan/status/2130287239439810638",
-    "backfilled": true
+    "evidence": "https://x.com/arinutan/status/2130287239439810638"
   },
   "93766f411d": {
     "handle": "tm____",
@@ -10390,8 +10249,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "939fe455f7": {
     "handle": "maochuanjan",
@@ -10475,7 +10333,6 @@
     "score": 0.95,
     "evidence": "https://x.com/nakakuma68/status/2124402852957397450",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "9559013cae": {
@@ -10737,7 +10594,6 @@
     "score": 0.95,
     "evidence": "https://x.com/toshihikoito/status/2118496257236942987",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "9aecb590f5": {
@@ -10919,8 +10775,7 @@
     "source": "typeahead",
     "score": 1.04,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "9bf1be4732": {
     "handle": "monacafe201909",
@@ -10954,8 +10809,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "9c9dabd896": {
     "handle": "yuzururi2",
@@ -11074,8 +10928,7 @@
     "source": "typeahead",
     "score": 0.95,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "9e069ae16a": {
     "handle": "gomi_kann",
@@ -11232,8 +11085,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "9fa7d4a281": {
     "handle": "TekeretuKoubou",
@@ -11305,8 +11157,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "a0459b73fd": {
     "handle": "adlabgg",
@@ -11476,8 +11327,7 @@
     "source": "manual",
     "score": 1,
     "matchedAt": "2026-12-21T05:03:45.734Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "a4597f7b5d": {
     "handle": "Classic_Modern_",
@@ -11500,8 +11350,7 @@
     "source": "typeahead",
     "score": 0.9,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "a499f8c511": {
     "handle": "milliplanets",
@@ -11512,8 +11361,7 @@
     "source": "typeahead",
     "score": 0.98,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "a4c7098b1a": {
     "handle": "dainanaban",
@@ -11524,7 +11372,6 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "a4c93dc119": {
@@ -11619,8 +11466,7 @@
     "confidence": "high",
     "source": "typeahead",
     "score": 0.95,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "a571574171": {
     "handle": "AmToys23",
@@ -11727,8 +11573,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "a7a5414e96": {
     "handle": "tsfactory2013",
@@ -11739,8 +11584,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "a7c3572fc0": {
     "handle": "plantsBTheU",
@@ -11823,8 +11667,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "a8772b1d1d": {
     "handle": "DEVILDOMTOY",
@@ -11872,8 +11715,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "a908587d63": {
     "handle": "Kune_kune_Esse",
@@ -11969,7 +11811,6 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "aa89848f25": {
@@ -11981,8 +11822,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "aac9145dcc": {
     "handle": "jyosyumanzi",
@@ -12004,8 +11844,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "ab5405af12": {
     "handle": "keiondo",
@@ -12052,8 +11891,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "abbcd1b792": {
     "handle": "PointToyTW",
@@ -12103,7 +11941,6 @@
     "score": 0.95,
     "evidence": "https://x.com/sind_583/status/2128476721871819067",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "aca87cc5e9": {
@@ -12127,7 +11964,6 @@
     "score": 0.95,
     "evidence": "https://x.com/toyosakifactory/status/2118276546402337202",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "ad20d144ad": {
@@ -12199,8 +12035,7 @@
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true,
-    "evidence": "https://x.com/DORO_KOKURYU/status/2119804290411975158",
-    "backfilled": true
+    "evidence": "https://x.com/DORO_KOKURYU/status/2119804290411975158"
   },
   "addc4c5253": {
     "handle": "togetoge_nezumi",
@@ -12222,8 +12057,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.8200000000000001,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "ae16637e7e": {
     "handle": "GajumaruTada",
@@ -12258,8 +12092,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "aea2239600": {
     "handle": "monoeye1010",
@@ -12355,8 +12188,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "af988d72c8": {
     "handle": "InfinityToyzOKC",
@@ -12402,7 +12234,6 @@
     "score": 0.95,
     "evidence": "https://x.com/tuteseya/status/2125479423692693806",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "aff8b96f01": {
@@ -12500,7 +12331,6 @@
     "score": 0.95,
     "evidence": "https://x.com/turunoyakata2/status/2126561151282708577",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "b169e1e649": {
@@ -12584,8 +12414,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "b2cac5d74c": {
     "handle": "eddy_murao_bis",
@@ -12609,8 +12438,7 @@
     "source": "typeahead",
     "score": 1.12,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "b30e348ffd": {
     "handle": "1littleplanetx",
@@ -12729,8 +12557,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "b69c140465": {
     "handle": "Coyote",
@@ -12740,8 +12567,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.85,
-    "matchedAt": "2026-12-21T04:24:14.750Z",
-    "backfilled": true
+    "matchedAt": "2026-12-21T04:24:14.750Z"
   },
   "b6cecd794a": {
     "handle": "studio_ren",
@@ -12824,8 +12650,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "b8a4276530": {
     "handle": "okayu_pos",
@@ -12872,8 +12697,7 @@
     "source": "typeahead",
     "score": 1.0699999999999998,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "b91e7edb32": {
     "handle": "pirulitamanda",
@@ -12932,8 +12756,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "ba92882c99": {
     "handle": "amps_info",
@@ -13054,7 +12877,6 @@
     "source": "typeahead",
     "score": 1.02,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "bc6c5054a1": {
@@ -13089,8 +12911,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.8200000000000001,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "bcae60f91f": {
     "handle": "maten78",
@@ -13102,7 +12923,6 @@
     "score": 0.95,
     "evidence": "https://x.com/maten78/status/2133735537320325294",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "bcf103b015": {
@@ -13171,8 +12991,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "be24209084": {
     "handle": "godzillayoshino",
@@ -13195,8 +13014,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "be3b1a8407": {
     "handle": "Onblackdrums",
@@ -13219,8 +13037,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "bf823b88e2": {
     "handle": "ahnitol",
@@ -13243,7 +13060,6 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "bfb3536823": {
@@ -13255,8 +13071,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "bfc0628cca": {
     "handle": "laamy_o",
@@ -13266,8 +13081,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "bfd95cbe7c": {
     "handle": "gabriela_mfm",
@@ -13300,8 +13114,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "c01a3f0e67": {
     "handle": "setuki_sp",
@@ -13347,8 +13160,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "c10ba88e1a": {
     "handle": "reaplush",
@@ -13443,8 +13255,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "c286458766": {
     "handle": "mamerutokoubou",
@@ -13694,8 +13505,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-21T18:10:58.922Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "c7a91089b2": {
     "handle": "shima2cgstudio",
@@ -13896,8 +13706,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "cb3c61acde": {
     "handle": "ShadowEagleCS",
@@ -13955,8 +13764,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "cbdfba541b": {
     "handle": "ganaoshi0121",
@@ -14060,8 +13868,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "cda53995a7": {
     "handle": "BigBoysToys_HK",
@@ -14156,8 +13963,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "ce95ff9b1e": {
     "handle": "maruanshoukai",
@@ -14206,8 +14012,7 @@
     "score": 0.95,
     "evidence": "https://x.com/cococolab/status/2130299349389521010",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "cec06fe905": {
     "handle": "tTkoroJicW2Ys1w",
@@ -14266,8 +14071,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "cfe19d2321": {
     "handle": "taro_Hanuma",
@@ -14290,8 +14094,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "d04a7c15b1": {
     "handle": "Yuumo1007",
@@ -14389,7 +14192,6 @@
     "score": 0.95,
     "evidence": "https://x.com/miyabimokei/status/2128000003511841235",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "d155da9502": {
@@ -14593,7 +14395,6 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "d46fc25673": {
@@ -14605,8 +14406,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "d4756a9384": {
     "handle": "tsuburayastore",
@@ -14617,8 +14417,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "d49f292f91": {
     "handle": "Destined_Gamut",
@@ -14773,8 +14572,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "d6c127f966": {
     "handle": "bucho_bu",
@@ -14810,8 +14608,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "d7cce7cf71": {
     "handle": "fugaku777",
@@ -14836,7 +14633,6 @@
     "score": 0.95,
     "evidence": "https://x.com/tuisekimode/status/2134084683478786411",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "d82f42ba73": {
@@ -14847,8 +14643,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "d8338f5dc3": {
     "handle": "OfGrainn",
@@ -14954,8 +14749,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "d9c5a0ac23": {
     "handle": "HrPDltUxjIsUiwV",
@@ -15041,7 +14835,6 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "db178b40bc": {
@@ -15077,7 +14870,6 @@
     "score": 0.95,
     "evidence": "https://x.com/uzura_goya/status/2129107546887852191",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "db95c9d965": {
@@ -15113,8 +14905,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "dcc6bb1edc": {
     "handle": "op_robotommy",
@@ -15149,8 +14940,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.8200000000000001,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "ddc5a2df45": {
     "handle": "puriyapuriwo",
@@ -15162,7 +14952,6 @@
     "score": 0.95,
     "evidence": "https://x.com/puriyapuriwo/status/2131237580171837855",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "dde0c8dc72": {
@@ -15173,8 +14962,7 @@
     "confidence": "high",
     "source": "typeahead",
     "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "dde5622d39": {
     "handle": "Wonderful_Works",
@@ -15234,8 +15022,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "de8d4a82e8": {
     "handle": "hakoandco",
@@ -15291,8 +15078,7 @@
     "source": "typeahead",
     "score": 0.95,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "df6b1305eb": {
     "handle": "numatino29",
@@ -15303,8 +15089,7 @@
     "source": "typeahead",
     "score": 1.12,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "df6f6bc792": {
     "handle": "getem5420",
@@ -15584,7 +15369,6 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "e3a9adc741": {
@@ -15620,8 +15404,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "e3e872db58": {
     "handle": "RunninRiotBC",
@@ -15654,8 +15437,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.8200000000000001,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "e41f9e1ec8": {
     "handle": "ranaho_factory",
@@ -15754,8 +15536,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "e50c641d35": {
     "handle": "TotonoProdu",
@@ -15800,8 +15581,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "e607f09e71": {
     "handle": "Mys_Clo",
@@ -15850,8 +15630,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "e6ac743ac3": {
     "handle": "hacchilock",
@@ -15992,8 +15771,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.85,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "e89776f0b9": {
     "handle": "YAMABIKO32O",
@@ -16076,8 +15854,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "e9a4be8595": {
     "handle": "rizaadou",
@@ -16089,7 +15866,6 @@
     "score": 0.95,
     "evidence": "https://x.com/rizaadou/status/2130797145607516357",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "e9e64339b0": {
@@ -16221,8 +15997,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "ebf1485296": {
     "handle": "ma_0riguchi",
@@ -16246,7 +16021,6 @@
     "score": 0.95,
     "evidence": "https://x.com/jjj_toys/status/2121119808095912268",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "ec0563ee34": {
@@ -16283,7 +16057,6 @@
     "score": 0.95,
     "evidence": "https://x.com/pucooon1/status/2130986856850555115",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "ec67ace7e1": {
@@ -16427,7 +16200,6 @@
     "score": 0.95,
     "evidence": "https://x.com/sisioumaru/status/2128132051585159435",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "ef3cc99d6b": {
@@ -16487,7 +16259,6 @@
     "score": 0.95,
     "evidence": "https://x.com/ushimodels/status/2126608232085078174",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "efcb341325": {
@@ -16559,7 +16330,6 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "f09fc71f60": {
@@ -16571,8 +16341,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "f0e982b2c0": {
     "handle": "nuts_toys",
@@ -16583,8 +16352,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "f0f9596af1": {
     "handle": "rkb_info",
@@ -16595,8 +16363,7 @@
     "source": "typeahead",
     "score": 0.85,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "f10dfe0538": {
     "handle": "78ultrastarshow",
@@ -16616,8 +16383,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "f177567890": {
     "handle": "yutani75",
@@ -16653,8 +16419,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "f24e6b4d36": {
     "handle": "kuroosyou",
@@ -16748,8 +16513,7 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "f37f06a7d4": {
     "handle": "chiharu_ichiba",
@@ -16833,8 +16597,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "f44fde52a6": {
     "handle": "Regalecus_GP",
@@ -17057,8 +16820,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "f71efff85f": {
     "handle": "Craft_158",
@@ -17069,8 +16831,7 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "f74b008370": {
     "handle": "IFNA",
@@ -17116,8 +16877,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "f7ec098431": {
     "handle": "oskyao",
@@ -17261,8 +17021,7 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "context": true
   },
   "fa129aac4e": {
     "handle": "KouhouOua",
@@ -17437,8 +17196,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "fd52cc3384": {
     "handle": "CHERRYMILKDOLL",
@@ -17460,8 +17218,7 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   },
   "fdb74cd53c": {
     "handle": "nazomeki_9",
@@ -17665,7 +17422,6 @@
     "score": 0.95,
     "evidence": "https://x.com/votorakichi/status/2128602733162983483",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
     "context": true
   },
   "ffdf8c66d3": {
@@ -17687,7 +17443,6 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "matchedAt": "2026-12-18T12:37:38.962Z"
   }
 }

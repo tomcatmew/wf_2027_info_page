@@ -61,6 +61,7 @@ data/                    committed dataset (updated nightly)
   x-items.json           post → AI-extracted items (name, price, quantity)   │ nightly X scan
   x-sells.json           exhibitor → "what they sell" summary (ja/en)        │
   x-artists.json         exhibitor → artists sold at its table (checked)     │
+  x-busy.json            accounts that post too much to share an X search    │
   x-updates.json         X-derived UPDATED events                            ┘
   news.json, meta.json, x-state.json, web-state.json
 scripts/

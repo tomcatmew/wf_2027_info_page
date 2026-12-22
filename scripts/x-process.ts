@@ -4,13 +4,15 @@
  *   data/x-accounts.json  exhibitor id → matched X account (confidence + evidence)
  *   data/x-artists.json   exhibitor id → artists sold at its table (consignment, shared table, credited prototypes)
  *   data/x-posts.json     exhibitor id → WF2027-related posts (text, photos, prices, quantities), its artists' included
- * and record UPDATED events for posts that are new since the previous run.
+ * and record UPDATED events for posts that are new since the previous run. Accounts that crowded others out of a
+ * search are noted in data/x-busy.json; x-plan.ts searches them alone.
  *
  *   npx tsx scripts/x-process.ts [rawDir]      (default: ./x-raw)
  */
 import fs from "node:fs";
 import path from "node:path";
 import { ARTISTS_FILE, type AutoArtist, eventOf, eventRank, findArtists, loadAutoArtists, trustedAutoArtists } from "./lib/artists";
+import { fromHandles, HISTORY_SINCE, isCrowded, loadBusy, noteBusy, type SearchRecord } from "./lib/busy";
 import { matchKey, nameSimilarity } from "./lib/normalize";
 import { artistHandlesOf, curatedHandles, files, loadExhibitors, readJson, ROOT, writeJson, DATA_DIR, xHandlesOf } from "./lib/store";
 import type { ArtistKind, CuratedInfo, ExhibitorRecord, UpdateEvent } from "../src/lib/types";
@@ -331,14 +333,15 @@ function main() {
     if (hasJa(a.name) || WF_MARK.test(a.name) || authors.has(a.handle.toLowerCase())) a.context = true;
 
   // Mark accounts whose full history (since October) was searched in this raw data. Searches the harvester
-  // had to cut short (background tab, rate limits: searches.jsonl) do not count; the next run repeats them.
-  const searchLog = readJsonl<{ query: string; stalled?: boolean }>(path.join(RAW, "searches.jsonl"));
-  const completed = new Set(searchLog.filter((r) => !r.stalled).map((r) => r.query));
-  const cutShort = new Set(searchLog.filter((r) => r.stalled && !completed.has(r.query)).map((r) => r.query));
+  // had to cut short (background tab, rate limits: searches.jsonl) do not count, nor do shared searches that busy
+  // accounts filled up; the next run repeats them.
+  const searchLog = readJsonl<SearchRecord>(path.join(RAW, "searches.jsonl"));
+  const completed = new Set(searchLog.filter((r) => !r.stalled && !isCrowded(r)).map((r) => r.query));
+  const cutShort = new Set(searchLog.filter((r) => !completed.has(r.query)).map((r) => r.query));
   const backfilledHandles = new Set<string>();
   for (const p of pages) {
-    if (!p.query?.includes("since:2026-10-01") || !p.query.includes("from:") || cutShort.has(p.query)) continue;
-    for (const m of p.query.matchAll(/from:([A-Za-z0-9_]{1,15})/g)) backfilledHandles.add(m[1].toLowerCase());
+    if (!p.query?.includes(`since:${HISTORY_SINCE}`) || cutShort.has(p.query)) continue;
+    for (const h of fromHandles(p.query)) backfilledHandles.add(h);
   }
   for (const a of Object.values(accounts)) if (backfilledHandles.has(a.handle.toLowerCase())) a.backfilled = true;
   // Curated handles keep the same flag in x-backfill.json (they have no x-accounts.json entry of their own).
@@ -346,6 +349,9 @@ function main() {
   for (const h of [...curatedHandles(curated), ...Object.values(artistsBefore).flatMap((l) => l.map((a) => a.handle.toLowerCase()))])
     if (backfilledHandles.has(h)) xBackfill[h] = true;
   writeJson(files.xBackfill, Object.fromEntries(Object.entries(xBackfill).sort((a, b) => a[0].localeCompare(b[0]))));
+  const busy = noteBusy(loadBusy(), searchLog, pages);
+  writeJson(files.xBusy, busy);
+  console.log(`searches: ${searchLog.filter(isCrowded).length} filled up by busy accounts; ${Object.keys(busy).length} accounts are searched alone`);
 
   // 4) Verified accounts (high confidence or curated, members included). An unverified match is confirmed by a WF post
   //    of its own that names the exhibitor.

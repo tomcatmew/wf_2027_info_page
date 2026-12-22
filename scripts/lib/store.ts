@@ -18,6 +18,8 @@ export const files = {
    * searched. A handle missing here (or false) gets the full backfill in the next nightly X scan.
    */
   xBackfill: path.join(DATA_DIR, "x-backfill.json"),
+  /** Accounts that filled an X search they shared with others: searched alone (scripts/lib/busy.ts). */
+  xBusy: path.join(DATA_DIR, "x-busy.json"),
 };
 
 /** Verified X handles of one curated entry, without "@": its own accounts (`x`), then its members'. */

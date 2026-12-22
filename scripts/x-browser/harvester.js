@@ -256,7 +256,7 @@
   };
   W.harvest = async (query, maxPages, tag, st) => {
     const seen = new Set();
-    let pages = 0, empty = 0, retries = 0, stalled = false;
+    let pages = 0, last = 0, empty = 0, retries = 0, stalled = false;
     const open = () => { W.inbox.length = 0; W.go('/search?q=' + encodeURIComponent(query) + '&src=typed_query&f=live'); };
     await W.rlWait(st);
     if (!W.guard()) return { query, stopped: true };
@@ -288,18 +288,22 @@
       fresh.forEach((t) => seen.add(t.id));
       if (fresh.length) W.send('search', { tag, query, page: pages, tweets: fresh }, true);
       pages++; st.pages = (st.pages || 0) + 1; st.tweets = (st.tweets || 0) + fresh.length;
-      empty = fresh.length ? 0 : empty + 1;
-      if (empty >= 2 || !p.bottom) break;
+      last = fresh.length;
+      empty = last ? 0 : empty + 1;
+      if (empty >= 2 || !p.bottom || pages >= maxPages) break;
       // A hidden tab does not load more results on scroll: keep the first page and note the search as cut short.
-      if (pages < maxPages && document.visibilityState === 'hidden') { stalled = true; break; }
+      if (document.visibilityState === 'hidden') { stalled = true; break; }
       if (!W.guard()) break;
       await W.rlWait(st);
       await W.sleep(1800 + Math.random() * 1200);
       window.scrollTo(0, document.body.scrollHeight);
     }
     if (stalled) st.stalled = (st.stalled || 0) + 1;
-    W.send('searches', { query, tag, pages, tweets: seen.size, stalled, at: Date.now() }, true);
-    return { query, pages, tweets: seen.size, stalled };
+    // Stopped by the page limit with posts still coming (a page holds about 20): older posts were not read.
+    const more = pages >= maxPages && last >= 10;
+    if (more) st.full = (st.full || 0) + 1;
+    W.send('searches', { query, tag, pages, tweets: seen.size, stalled, more, at: Date.now() }, true);
+    return { query, pages, tweets: seen.size, stalled, more };
   };
 
   /** Run plan.json (served by the receiver): { typeahead: [{id,q}], searches: [[query, maxPages, tag]] }.
