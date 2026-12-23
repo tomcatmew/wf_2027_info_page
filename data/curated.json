@@ -6146,5 +6146,49 @@
       "https://x.com/shaypopopo",
       "https://x.com/Nellmist_/status/2121936017053945872"
     ]
+  },
+  "f5f0b7bbcd": {
+    "name": "マテリズムワークス",
+    "x": [
+      "m_r_works"
+    ],
+    "artists": [
+      {
+        "name": "よしゅあん。（しおぱん工房。）",
+        "x": "Yoshuan_shiopan",
+        "kind": "shared",
+        "works": {
+          "ja": "ロックマンDASH「ロック・ヴォルナット」（再販）、「コブンと特殊武器のセット」（いずれも版権本申請済み・許諾待ち、11月10日時点）",
+          "en": "Mega Man Legends: Mega Man Volnutt (re-release) and a Servbot (コブン) and special weapons set (licences applied for, approval pending as of 10 November)"
+        },
+        "event": "WF2027W",
+        "source": "https://x.com/Yoshuan_shiopan/status/2098536244070453330"
+      },
+      {
+        "name": "しおぱん工房。",
+        "x": "shiopankobo",
+        "kind": "shared",
+        "works": {
+          "ja": "よしゅあん。の工房の販売・告知用アカウント",
+          "en": "Sales and announcement account of よしゅあん。's workshop"
+        },
+        "event": "WF2027W",
+        "source": "https://x.com/Yoshuan_shiopan/status/2098536244070453330"
+      }
+    ],
+    "wfInfo": {
+      "ja": "WF2027冬は2日間、しおぱん工房。（よしゅあん。）との合同卓。よしゅあん。は『ロックマンDASH』の「ロック・ヴォルナット」再販と「コブンと特殊武器のセット」を版権本申請済みで、許諾されれば持ち込む予定（11月10日時点）。「アビ・エシュフ」の再販は今回ありません（12月18日の本人の投稿）。マテリズムワークス自身の頒布物の告知は、まだ見当たりません（2026年12月23日時点）。",
+      "en": "At WF2027 Winter, マテリズムワークス shares its table with しおぱん工房。 (よしゅあん。) on both days. よしゅあん。 has applied for Mega Man Legends licences and, if approved, will bring a re-release of Mega Man Volnutt and a set of a Servbot (コブン) and special weapons (as of 10 November). Abi-Eshuh will not be re-released this time (posted 18 December). We found no announcement yet of what マテリズムワークス itself will sell (as of 23 December 2026)."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://x.com/m_r_works",
+      "https://x.com/m_r_works/status/2032582625676939378",
+      "https://x.com/Yoshuan_shiopan/status/2098536244070453330",
+      "https://x.com/Yoshuan_shiopan/status/2091852488655950154",
+      "https://x.com/Yoshuan_shiopan/status/2120152038638244298",
+      "https://x.com/Yoshuan_shiopan/status/2133942918386012466",
+      "https://x.com/shiopankobo"
+    ]
   }
 }
