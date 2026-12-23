@@ -60,6 +60,6 @@ npx tsx scripts/x-extract.ts merge x-raw/2026-12-19/extract
 npm run data && git add data && git commit -m "data: X scan" && git push
 ```
 
-The nightly Claude scheduled task (`wf2027-x-scan`, about 05:10 JST) performs exactly these steps
+The nightly Claude scheduled task (`wf2027-x-scan`, about 03:10 JST) performs exactly these steps
 (runbook: `nightly-task.md`). It needs this PC on, Chrome open with the Claude extension, and
 `@TomCat_Chan` logged in on x.com.
