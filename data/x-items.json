@@ -3385,10 +3385,11 @@
     }
   },
   "2121586028662407294": {
+    "wf": true,
     "items": [],
     "summary": {
-      "ja": "となモ等の他イベントや配信に関する投稿（WF出展品の記載なし）。",
-      "en": "Post about another event or stream; no WF items named."
+      "ja": "となモの案内。2月のWFは一般エリア出展のため、成人向けの販売はないとのこと。",
+      "en": "Tonamo notes; at WF in February it is in the general area, so no adult kits will be sold there."
     }
   },
   "2121540142553059834": {
@@ -5710,24 +5711,27 @@
     }
   },
   "2133851010141700201": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "一般販売・予約商品の告知。WF出展情報ではない。",
-      "en": "Retail pre-order announcement; not WF exhibit info."
+      "ja": "超像可動ジョジョシリーズの予約案内。",
+      "en": "Pre-orders for JoJo action figures."
     }
   },
   "2133850758298866017": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "一般販売・予約商品の告知。WF出展情報ではない。",
-      "en": "Retail pre-order announcement; not WF exhibit info."
+      "ja": "超像可動ジョジョシリーズの予約案内。",
+      "en": "Pre-orders for JoJo action figures."
     }
   },
   "2133850506368049502": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "一般販売・予約商品の告知。WF出展情報ではない。",
-      "en": "Retail pre-order announcement; not WF exhibit info."
+      "ja": "超像可動ジョジョシリーズの予約案内。",
+      "en": "Pre-orders for JoJo action figures."
     }
   },
   "2133850254936285637": {
@@ -6139,17 +6143,19 @@
     }
   },
   "2133812044822626795": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "魂ウェブ等の一般販売商品の告知。",
-      "en": "Retail product announcement; not WF exhibit info."
+      "ja": "魂ウェブ商店での受注・予約の案内。",
+      "en": "Orders and pre-orders on the Tamashii web shop."
     }
   },
   "2133715127560253459": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "魂ウェブ等の一般販売商品の告知。",
-      "en": "Retail product announcement; not WF exhibit info."
+      "ja": "魂ウェブ商店での受注・予約の案内。",
+      "en": "Orders and pre-orders on the Tamashii web shop."
     }
   },
   "2127653953471234524": {
@@ -6211,10 +6217,11 @@
     }
   },
   "2119741137330340143": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "となモ参加の告知。WFではない。",
-      "en": "Notice for となモ attendance; not WF."
+      "ja": "となモ10で販売するキットの案内。",
+      "en": "Kits for sale at Tonamo 10."
     }
   },
   "2120433640287219824": {
@@ -9247,10 +9254,11 @@
     }
   },
   "2130861166121664862": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "ONE PIECE公式の商品・イベント情報。",
-      "en": "Official ONE PIECE merchandise/event news."
+      "ja": "アニメ『THE ONE PIECE』のサントラの案内。",
+      "en": "THE ONE PIECE anime soundtrack release."
     }
   },
   "2129743277364854941": {
@@ -13273,24 +13281,27 @@
     }
   },
   "2134085051289940109": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "ジョジョ超像チャームコレクションの発売告知。WF情報なし。",
-      "en": "Release notice for JoJo charm collection items; no WF2027W info."
+      "ja": "ジョジョの超像チャームコレクションの店舗発売の案内。",
+      "en": "JoJo charm collection sold at THE JOJO WORLD shops."
     }
   },
   "2134084799677837566": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "ジャンプフェスタ2027でのSBRねんどろいど展示告知。WF情報なし。",
-      "en": "Notice of Steel Ball Run Nendoroid displays at Jump Festa 2027; no WF2027W info."
+      "ja": "ジャンプフェスタでのジョジョのフィギュア展示の案内。",
+      "en": "JoJo figures on display at Jump Festa."
     }
   },
   "2134084548325487038": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "ジャンプフェスタ2027でのSBR超像Artコレクション展示告知。WF情報なし。",
-      "en": "Notice of SBR statue samples shown at Jump Festa 2027; no WF2027W info."
+      "ja": "ジャンプフェスタでのジョジョのフィギュア展示の案内。",
+      "en": "JoJo figures on display at Jump Festa."
     }
   },
   "2134582082697343315": {
@@ -26490,6 +26501,2629 @@
     "summary": {
       "ja": "ワンフェスに向けて小さなマンドラゴラの苗を製作中。",
       "en": "Making small Mandragora seedlings for WonFes."
+    }
+  },
+  "2135564059030516010": {
+    "wf": true,
+    "items": [
+      {
+        "name": "仮面アメリカ 五人衆 1/7（アメリカ／コメット／ラーメン／ヴィクトリー／テラ）"
+      }
+    ],
+    "summary": {
+      "ja": "1/7「仮面アメリカ」五人衆が揃い、展示予定品を公開。WFは2月13・14日の両日参加予定。",
+      "en": "All five 1/7 Kamen America figures are ready; display pieces shown. Attending WF both days, Feb 13–14."
+    }
+  },
+  "2116496428088578359": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ぴたけっと大阪で販売するデスクトップ拘束ちゃんの案内。",
+      "en": "Kits for sale at Pitaket Osaka."
+    }
+  },
+  "2135627576655933518": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "そごう千葉の催事へのポーチ出品の案内。",
+      "en": "Pouches on sale at a Sogo Chiba department store event."
+    }
+  },
+  "2129144210012221598": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "別イベントでのミニチュアや革小物のお品書き。",
+      "en": "Item list of miniatures and leather goods for another event."
+    }
+  },
+  "2108201047172984902": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "サンライズワンフェスの発表への驚き。",
+      "en": "Excitement over the Sunrise WonFes announcement."
+    }
+  },
+  "2135695062873039059": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "トレフェスの作業で燃え尽き、ワンフェスを忘れているという雑談。",
+      "en": "Small talk: burnt out from Treasure Festa work and forgetting WonFes."
+    }
+  },
+  "2135554569707135222": {
+    "wf": true,
+    "items": [
+      {
+        "name": "オルクセンユニット02 アドヴィン（オルクセン王国史）",
+        "note": "新作"
+      },
+      {
+        "name": "オルクセンユニット01 グスタフ&ディネルース（オルクセン王国史）",
+        "qty": "少量",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "オルクセン王国史の許諾を取得。新作「アドヴィン」と「グスタフ&ディネルース」の少量再販を予定。",
+      "en": "Licensed for Orcsen Oukokushi: new Advin kit, plus a small rerun of Gustav & Dinerus."
+    }
+  },
+  "2135711140508479866": {
+    "wf": true,
+    "items": [
+      {
+        "name": "遠野秋葉（MELTY BLOOD: TYPE LUMINA）",
+        "price": "¥16,000"
+      },
+      {
+        "name": "琥珀（MELTY BLOOD: TYPE LUMINA）",
+        "price": "¥17,000"
+      },
+      {
+        "name": "両儀式（空の境界）",
+        "price": "¥20,000"
+      }
+    ],
+    "summary": {
+      "ja": "MELTY BLOODの遠野秋葉・琥珀、空の境界の両儀式の許諾を取得。2月14日に未塗装3Dプリントキットを展示・販売。",
+      "en": "Licensed: Akiha Tohno, Kohaku and Shiki Ryougi unpainted 3D-printed kits, on show and for sale on Feb 14."
+    }
+  },
+  "2135706611037659629": {
+    "wf": true,
+    "items": [
+      {
+        "name": "MIDNIGHT & 知能怪獣ブレンドン",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "新作「MIDNIGHT & 知能怪獣ブレンドン」の素体が届き、2月のワンフェスで販売できるとのこと。",
+      "en": "Blank casts of the new MIDNIGHT & Brendon arrived; they will be sold at WonFes in February."
+    }
+  },
+  "2135518319306498491": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "銀座の展示会の休廊日と映画の話。",
+      "en": "About a Ginza exhibition's closing day and a film."
+    }
+  },
+  "2122524459966107990": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WF2027冬には間に合わない商品の価格アンケート。",
+      "en": "Price survey for a product that will not be ready for WF2027 Winter."
+    }
+  },
+  "2116143178252505547": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "AKガーデン30での再販と新作ユニットの案内。",
+      "en": "Reruns and a new unit for AK Garden 30."
+    }
+  },
+  "2135518661544915362": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ペリーヌへの反響に驚いたという感想。",
+      "en": "Thoughts on the strong response to the Perrine kit."
+    }
+  },
+  "2106523113907483110": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "次のワンフェスで買いたいものがあるという話。",
+      "en": "Saving money for something to buy at the next WonFes."
+    }
+  },
+  "2105559924055167145": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスに参加できそうで安心したという一言。",
+      "en": "A short note of relief about being able to attend WonFes."
+    }
+  },
+  "2106224559678795862": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス上海の灼眼のシャナの作品への感想。",
+      "en": "Reaction to a Shakugan no Shana piece at WF Shanghai."
+    }
+  },
+  "2121034567041822730": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新キャラ「極道」の紹介。販売は公式サイトにて。",
+      "en": "Introduces the new character Kyokumichi, first sold on its own website."
+    }
+  },
+  "2116297234975506552": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "樽抱っこスケルトンの新作情報。販売は公式サイトにて。",
+      "en": "New barrel-hugging skeleton, sold on its own website."
+    }
+  },
+  "2112915001350717727": {
+    "wf": true,
+    "items": [
+      {
+        "name": "箸置きスケルトン（ゾンパラ）",
+        "price": "¥3,000",
+        "qty": "限定10個",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "新作「箸置きスケルトン」を限定10個、3,000円で案内。",
+      "en": "New skeleton chopstick rest, limited to 10 at ¥3,000."
+    }
+  },
+  "2110511774680444930": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "磔スケルトンの新作情報。詳細は公式サイトにて。",
+      "en": "New crucified skeleton stand; details on its own website."
+    }
+  },
+  "2109971964639224052": {
+    "wf": true,
+    "items": [
+      {
+        "name": "奇形胎児ゾンビホルマリン漬け vol.1（ゾンパラ）",
+        "note": "製作中・販売方法未定"
+      }
+    ],
+    "summary": {
+      "ja": "ゾンパラの「奇形胎児ゾンビホルマリン漬けvol.1」を製作中。販売方法は未定。",
+      "en": "Making a zombie foetus specimen piece from Zombies Paradise; how it will be sold is undecided."
+    }
+  },
+  "2109246368305037795": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ゾンパラのYouTubeアニメの案内。",
+      "en": "About a Zombies Paradise YouTube episode."
+    }
+  },
+  "2107650722070421994": {
+    "wf": true,
+    "items": [
+      {
+        "name": "アンデッドスケルトン三人衆（ゾンパラ）"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス2027冬で「アンデッドスケルトン三人衆」を販売。",
+      "en": "The Undead Skeleton Trio will be sold at WF2027 Winter."
+    }
+  },
+  "2106726173086793769": {
+    "wf": true,
+    "items": [
+      {
+        "name": "キング（ゾンパラ）"
+      }
+    ],
+    "summary": {
+      "ja": "「キング」のフィギュア化が決定し、ワンフェス2027冬で販売。",
+      "en": "King becomes a figure, on sale at WF2027 Winter."
+    }
+  },
+  "2106714209048498395": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ボブの愛犬キング（ノーマル／ゾンビver.）",
+        "note": "ニコガチャ商品予定"
+      }
+    ],
+    "summary": {
+      "ja": "ボブの愛犬キングのノーマルとゾンビ版を、ニコガチャの商品として予定。",
+      "en": "Bob's dog King, in normal and zombie versions, planned as Nico Gacha prizes."
+    }
+  },
+  "2106179246528094244": {
+    "wf": true,
+    "items": [
+      {
+        "name": "アンデッドスケルトン三人衆ペン立て",
+        "price": "¥15,000",
+        "qty": "現品限り"
+      }
+    ],
+    "summary": {
+      "ja": "「アンデッドスケルトン三人衆ペン立て」は15,000円。受注販売で、即売会では現品限り。",
+      "en": "Undead Skeleton Trio pen stand at ¥15,000; made to order, with only stock on hand at events."
+    }
+  },
+  "2113540587345559928": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "BOOTHで販売予定のオリジナルロボの紹介。",
+      "en": "An original robot to be sold on BOOTH."
+    }
+  },
+  "2109926991780774202": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "来年夏のWFに検討中のスコープドッグの製作状況。",
+      "en": "A Scopedog in progress, considered for next summer's WF."
+    }
+  },
+  "2135662949079421320": {
+    "wf": true,
+    "items": [
+      {
+        "name": "Altria Pendragon [Alter] Ver.2（FGO セイバーオルタ）"
+      }
+    ],
+    "summary": {
+      "ja": "Altria Pendragon[Alter] Ver.2の完成見本写真。ワンフェス冬で展示販売。",
+      "en": "Photos of the finished Altria Pendragon [Alter] Ver.2, on show and for sale at winter WonFes."
+    }
+  },
+  "2111626119153852831": {
+    "wf": true,
+    "items": [
+      {
+        "name": "怪獣ソフビ（初展示）"
+      }
+    ],
+    "summary": {
+      "ja": "2027冬は超ゴジラとは別の怪獣ソフビを初展示する予定。",
+      "en": "A kaiju soft vinyl other than Super Godzilla will be shown for the first time in winter 2027."
+    }
+  },
+  "2130992470003683506": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "展示の名前を忘れた話と、くじをしてよいかという疑問。",
+      "en": "Forgot a display's name and wonders whether a lottery is allowed."
+    }
+  },
+  "2124663586245197876": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "直前まで塗装し、作品が壊れないか心配する話。",
+      "en": "Painting until the last minute and worrying about fragile parts."
+    }
+  },
+  "2121975953773527377": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "当日版権キットのルールへの意見についての感想。",
+      "en": "Reaction to an opinion on event-licence kit rules."
+    }
+  },
+  "2131336943665389603": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョナサン・ジョースター・サード 超像可動（ジョジョ第1部）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョナサン・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、WF限定特典付き。",
+      "en": "WF advance lottery for the Jonathan Joestar Third action figure: 1,600 online, with a WF-exclusive bonus."
+    }
+  },
+  "2128792930294903152": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョナサン・ジョースター・サード 超像可動（ジョジョ第1部）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョナサン・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、WF限定特典付き。",
+      "en": "WF advance lottery for the Jonathan Joestar Third action figure: 1,600 online, with a WF-exclusive bonus."
+    }
+  },
+  "2126255460512583830": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョナサン・ジョースター・サード 超像可動（ジョジョ第1部）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョナサン・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、WF限定特典付き。",
+      "en": "WF advance lottery for the Jonathan Joestar Third action figure: 1,600 online, with a WF-exclusive bonus."
+    }
+  },
+  "2123719248715334052": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョナサン・ジョースター・サード 超像可動（ジョジョ第1部）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョナサン・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、WF限定特典付き。",
+      "en": "WF advance lottery for the Jonathan Joestar Third action figure: 1,600 online, with a WF-exclusive bonus."
+    }
+  },
+  "2121181276384403791": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョナサン・ジョースター・サード 超像可動（ジョジョ第1部）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョナサン・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、WF限定特典付き。",
+      "en": "WF advance lottery for the Jonathan Joestar Third action figure: 1,600 online, with a WF-exclusive bonus."
+    }
+  },
+  "2118282675735683244": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョナサン・ジョースター・サード 超像可動（ジョジョ第1部）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョナサン・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、WF限定特典付き。",
+      "en": "WF advance lottery for the Jonathan Joestar Third action figure: 1,600 online, with a WF-exclusive bonus."
+    }
+  },
+  "2116108600129008032": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョナサン・ジョースター・サード 超像可動（ジョジョ第1部）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョナサン・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、WF限定特典付き。",
+      "en": "WF advance lottery for the Jonathan Joestar Third action figure: 1,600 online, with a WF-exclusive bonus."
+    }
+  },
+  "2128793181726880086": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョニィ・ジョースター・サード 超像可動（ジョジョ第7部 SBR）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョニィ・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、限定特典2種付き。",
+      "en": "WF advance lottery for the Johnny Joestar Third action figure: 1,600 online, with two exclusive bonuses."
+    }
+  },
+  "2126255712255009077": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョニィ・ジョースター・サード 超像可動（ジョジョ第7部 SBR）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョニィ・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、限定特典2種付き。",
+      "en": "WF advance lottery for the Johnny Joestar Third action figure: 1,600 online, with two exclusive bonuses."
+    }
+  },
+  "2123719499820265508": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョニィ・ジョースター・サード 超像可動（ジョジョ第7部 SBR）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョニィ・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、限定特典2種付き。",
+      "en": "WF advance lottery for the Johnny Joestar Third action figure: 1,600 online, with two exclusive bonuses."
+    }
+  },
+  "2121181526880866726": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョニィ・ジョースター・サード 超像可動（ジョジョ第7部 SBR）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョニィ・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、限定特典2種付き。",
+      "en": "WF advance lottery for the Johnny Joestar Third action figure: 1,600 online, with two exclusive bonuses."
+    }
+  },
+  "2118282424723321111": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョニィ・ジョースター・サード 超像可動（ジョジョ第7部 SBR）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョニィ・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、限定特典2種付き。",
+      "en": "WF advance lottery for the Johnny Joestar Third action figure: 1,600 online, with two exclusive bonuses."
+    }
+  },
+  "2116108348659515403": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョニィ・ジョースター・サード 超像可動（ジョジョ第7部 SBR）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョニィ・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、限定特典2種付き。",
+      "en": "WF advance lottery for the Johnny Joestar Third action figure: 1,600 online, with two exclusive bonuses."
+    }
+  },
+  "2113571381589741732": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョニィ・ジョースター・サード 超像可動（ジョジョ第7部 SBR）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョニィ・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、限定特典2種付き。",
+      "en": "WF advance lottery for the Johnny Joestar Third action figure: 1,600 online, with two exclusive bonuses."
+    }
+  },
+  "2125339030728622226": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "となモの御礼。次は2027年2月14日のワンフェスに参加。",
+      "en": "Thanks after Tonamo; next appearance is WonFes on Feb 14, 2027."
+    }
+  },
+  "2124035323411984501": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "となモのWeb即売会で売る作品は、2027冬のワンフェスには持っていかないとのこと。",
+      "en": "Works sold in the Tonamo web sale will not be brought to WF2027 Winter."
+    }
+  },
+  "2106217695871975743": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス上海2026での展示・販売・サイン会の案内。",
+      "en": "Displays, sales and signings at WF Shanghai 2026."
+    }
+  },
+  "2105583514880209299": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス上海2026での展示・販売・サイン会の案内。",
+      "en": "Displays, sales and signings at WF Shanghai 2026."
+    }
+  },
+  "2105575948594643335": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス上海2026での展示・販売・サイン会の案内。",
+      "en": "Displays, sales and signings at WF Shanghai 2026."
+    }
+  },
+  "2105523106244706311": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス上海2026での展示・販売・サイン会の案内。",
+      "en": "Displays, sales and signings at WF Shanghai 2026."
+    }
+  },
+  "2105500452121178323": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス上海2026での展示・販売・サイン会の案内。",
+      "en": "Displays, sales and signings at WF Shanghai 2026."
+    }
+  },
+  "2130606745953423539": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ベヘリットを12年間販売してきたという返信。",
+      "en": "A reply looking back on 12 years of selling the Behelit."
+    }
+  },
+  "2135691732503474447": {
+    "wf": true,
+    "items": [
+      {
+        "name": "瑠璃（瑠璃の宝石）ガレージキット",
+        "qty": "15個",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "新作「瑠璃」は15個販売予定。石を叩くギミックの様子を紹介。",
+      "en": "The new Ruri kit is planned at 15 units; shows its hammering gimmick."
+    }
+  },
+  "2115395428762226901": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "没案や今後の制作方針の話。",
+      "en": "About shelved ideas and future production plans."
+    }
+  },
+  "2135704393681195197": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "他の人のWF原型を見た感想と、WF後の制作の話。",
+      "en": "Thoughts on others' WF prototypes and what to make afterwards."
+    }
+  },
+  "2135707950446788704": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "グレートの怪獣と亡き友人についての投稿。",
+      "en": "About an Ultraman Great kaiju and a late friend."
+    }
+  },
+  "2129590157502513381": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ダイダイダイ2026で見た作例への感謝。",
+      "en": "Thanks for builds seen at the DaiDaiDai 2026 show."
+    }
+  },
+  "2115652158100271507": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "日付についての一言。",
+      "en": "A one-line remark about a date."
+    }
+  },
+  "2113189685552201969": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "AKガーデン30の卓番とお品書きの予定。",
+      "en": "Booth number and item list plans for AK Garden 30."
+    }
+  },
+  "2113189379271479400": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "AKガーデン30の卓番とお品書きの予定。",
+      "en": "Booth number and item list plans for AK Garden 30."
+    }
+  },
+  "2135719231669076348": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ミシンを予約し、ワンフェスに使えるかもという話。",
+      "en": "Ordering a sewing machine that might be in time for WonFes."
+    }
+  },
+  "2135312323929842065": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "超かぐや姫の作品が多くて嬉しいという感想。",
+      "en": "Happy to see so many Cosmic Princess Kaguya works at this WonFes."
+    }
+  },
+  "2135734110325035174": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ向けのセット制作とお品書きの話。",
+      "en": "Making sets and an item list for Comiket."
+    }
+  },
+  "2135723101614899624": {
+    "wf": true,
+    "items": [
+      {
+        "name": "1/12 トキ（水着）（ブルーアーカイブ）"
+      }
+    ],
+    "summary": {
+      "ja": "ブルーアーカイブのキットの出力中。ビキニの結び目を刷り直し。",
+      "en": "Printing a Blue Archive kit; the bikini knot needs a reprint."
+    }
+  },
+  "2135693423487373601": {
+    "wf": true,
+    "items": [
+      {
+        "name": "マルルク（メイドインアビス）ガレージキット"
+      }
+    ],
+    "summary": {
+      "ja": "メイドインアビス「マルルク」の許諾を取得。未組立のホワイトレジンキットを展示・販売。",
+      "en": "Licensed for Marulk from Made in Abyss: an unassembled white resin kit, on show and for sale."
+    }
+  },
+  "2133139129319948468": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "シャドウレディの過去ポストの検索の話。",
+      "en": "About searching for an older Shadow Lady post."
+    }
+  },
+  "2125558096441573805": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "冬WFが2日とも雪だったらという心配。",
+      "en": "Worry about snow on both days of winter WF."
+    }
+  },
+  "2125245219084128273": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "冬WFは本申請を忘れたため白紙状態で、出品内容を検討中。",
+      "en": "Missed the final licence application for winter WF, so the lineup is open and being reconsidered."
+    }
+  },
+  "2121597604501037416": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "となモの案内の中で、2月のWFでは版権キャラのキットを販売しないと告知。",
+      "en": "Tonamo notice that also says no licensed character kits will be sold at WF in February."
+    }
+  },
+  "2126991795372626003": {
+    "wf": true,
+    "items": [
+      {
+        "name": "オリジナル作品",
+        "note": "制作中"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス2027冬に向けてオリジナル作品を制作中。",
+      "en": "An original piece in progress for WF2027 Winter."
+    }
+  },
+  "2135738446664896574": {
+    "wf": true,
+    "items": [
+      {
+        "name": "葬送のフリーレン キット3種",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の当日版権で、フリーレンの再販3件の許諾を取得。",
+      "en": "Licences granted for three Frieren reruns at WF2027 Winter."
+    }
+  },
+  "2135711297010344231": {
+    "wf": true,
+    "items": [
+      {
+        "name": "BBドバイ（FGO・リヨver.）"
+      }
+    ],
+    "summary": {
+      "ja": "FGO「BBドバイ（リヨさんイラスト）」の許諾を取得。2日間とも参加予定。",
+      "en": "Licensed for BB Dubai (Riyo art) from FGO; attending both days."
+    }
+  },
+  "2135613479327608979": {
+    "wf": true,
+    "items": [
+      {
+        "name": "TSUNOID",
+        "note": "製作中"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027Wに向けた「TSUNOID」のカスタムの様子。",
+      "en": "Customising TSUNOID for WF2027W."
+    }
+  },
+  "2135615091479613783": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの準備が忙しく、フィルソに出られないという話。",
+      "en": "Too busy with WonFes prep to join another event."
+    }
+  },
+  "2135713081313689636": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ソフトの認証への不安の話。",
+      "en": "Worry about software activation."
+    }
+  },
+  "2135703937697321376": {
+    "wf": true,
+    "items": [
+      {
+        "name": "守護ケモ神シリーズ 新作2点・過去作"
+      }
+    ],
+    "summary": {
+      "ja": "守護ケモ神シリーズの新作2点と過去作を、WF2027Wに向けて量産する。",
+      "en": "Producing two new Guardian Kemo God pieces and older works for WF2027W."
+    }
+  },
+  "2135742252739879091": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "商品やセールのニュース記事の紹介。",
+      "en": "News articles about products and sales."
+    }
+  },
+  "2135724650584023421": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "商品やセールのニュース記事の紹介。",
+      "en": "News articles about products and sales."
+    }
+  },
+  "2135714608782696684": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "商品やセールのニュース記事の紹介。",
+      "en": "News articles about products and sales."
+    }
+  },
+  "2135712092166713772": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "商品やセールのニュース記事の紹介。",
+      "en": "News articles about products and sales."
+    }
+  },
+  "2135674344865190049": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "商品やセールのニュース記事の紹介。",
+      "en": "News articles about products and sales."
+    }
+  },
+  "2135659250886250670": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "商品やセールのニュース記事の紹介。",
+      "en": "News articles about products and sales."
+    }
+  },
+  "2135606330014744614": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WF2027冬の公式ステージプログラム公開のニュース。",
+      "en": "News that the official WF2027 Winter stage programme is out."
+    }
+  },
+  "2135702170184171603": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ディフォルメスーパージェリー（Ma.K）",
+        "note": "新作"
+      },
+      {
+        "name": "ディフォルメファルケ（Ma.K）",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "再販のMa.Kファルケの生産を終え、新作のディフォルメMa.Kスーパージェリーを生産中。",
+      "en": "Finished the Ma.K Falke rerun and now producing the new deformed Super Jerry."
+    }
+  },
+  "2135609978660790581": {
+    "wf": true,
+    "items": [
+      {
+        "name": "デフォルメファルケ（Ma.K）",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "デフォルメMa.Kファルケの再販分の製造が完了。仮組10分の簡単組立仕様。",
+      "en": "Rerun parts of the deformed Ma.K Falke are done; it test-assembles in ten minutes."
+    }
+  },
+  "2135682040783900977": {
+    "wf": true,
+    "items": [
+      {
+        "name": "アマツキツネ"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027W向け「アマツキツネ」のサンプルが到着。全4パーツ。",
+      "en": "The Amatsukitsune sample for WF2027W arrived; it has four parts."
+    }
+  },
+  "2130290540340191680": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WF用原型の複製発注と営業の話。",
+      "en": "Sent WF prototypes off for casting; also about sales calls."
+    }
+  },
+  "2128680646201815384": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの複製代や材料費の話。",
+      "en": "About casting and material costs for WonFes."
+    }
+  },
+  "2123761144473288746": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの複製代や材料費の話。",
+      "en": "About casting and material costs for WonFes."
+    }
+  },
+  "2120803359053762680": {
+    "wf": true,
+    "items": [
+      {
+        "name": "パゴス（レジンキャスト）"
+      }
+    ],
+    "summary": {
+      "ja": "WFの「パゴス」はレジンキャストの予定。",
+      "en": "The Pagos for WF is planned as a resin cast."
+    }
+  },
+  "2119081156897624566": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "前回の冬WFで展示した作品の写真。",
+      "en": "Photos of a piece shown at the previous winter WF."
+    }
+  },
+  "2116124556918485073": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "アイプラのサービス終了を嘆く投稿。",
+      "en": "Sad about the IDOLY PRIDE game shutting down."
+    }
+  },
+  "2115581521197473998": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "冬のワンフェスは日曜のみ参加と、エリア配置への感想。",
+      "en": "Attending winter WonFes on Sunday only; comments on the hall layout."
+    }
+  },
+  "2134650840443167049": {
+    "wf": true,
+    "items": [
+      {
+        "name": "地獄のフブキ（ワンパンマン）"
+      },
+      {
+        "name": "弩S（ワンパンマン）"
+      }
+    ],
+    "summary": {
+      "ja": "『ワンパンマン』の「地獄のフブキ」と「弩S」の許諾を取得。",
+      "en": "Licensed for Hellish Blizzard and Do-S from One-Punch Man."
+    }
+  },
+  "2134645057940856942": {
+    "wf": true,
+    "items": [
+      {
+        "name": "地獄のフブキ（ワンパンマン）"
+      },
+      {
+        "name": "弩S（ワンパンマン）"
+      }
+    ],
+    "summary": {
+      "ja": "『ワンパンマン』の「地獄のフブキ」と「弩S」の許諾を取得。",
+      "en": "Licensed for Hellish Blizzard and Do-S from One-Punch Man."
+    }
+  },
+  "2134638762428965276": {
+    "wf": true,
+    "items": [
+      {
+        "name": "甲河アスカ（対魔忍）"
+      },
+      {
+        "name": "鬼崎きらら（対魔忍）"
+      }
+    ],
+    "summary": {
+      "ja": "『対魔忍』の甲河アスカと鬼崎きららの許諾を取得。",
+      "en": "Licensed for Asuka Koukawa and Kirara Onisaki from Taimanin."
+    }
+  },
+  "2121093445590958097": {
+    "wf": true,
+    "items": [
+      {
+        "name": "鬼崎きらら（対魔忍）"
+      },
+      {
+        "name": "甲河アスカ（対魔忍）"
+      },
+      {
+        "name": "地獄のフブキ（ワンパンマン）"
+      },
+      {
+        "name": "弩S（ワンパンマン）"
+      }
+    ],
+    "summary": {
+      "ja": "対魔忍2点とワンパンマン2点、計4点の当日版権を本申請。",
+      "en": "Applied for four licences: two Taimanin and two One-Punch Man characters."
+    }
+  },
+  "2135613330786291816": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ラジオ会館でのfigmaとリボルテックの販売の話。",
+      "en": "About figma and Revoltech figures on sale at Radio Kaikan."
+    }
+  },
+  "2135506955271807191": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの版権で、まだ許諾の確認待ちのものがある。",
+      "en": "Still waiting for a licence decision for WonFes."
+    }
+  },
+  "2114524992084079101": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ブルアカの件についての感想。",
+      "en": "A comment on the Blue Archive situation."
+    }
+  },
+  "2119782923973124356": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64で販売した化石や頭骨のリングの紹介。",
+      "en": "Fossil and skull rings for Design Festa 64."
+    }
+  },
+  "2118171673166016543": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64で販売した化石や頭骨のリングの紹介。",
+      "en": "Fossil and skull rings for Design Festa 64."
+    }
+  },
+  "2116726064219377906": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64で販売した化石や頭骨のリングの紹介。",
+      "en": "Fossil and skull rings for Design Festa 64."
+    }
+  },
+  "2116411571551498667": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64で販売した化石や頭骨のリングの紹介。",
+      "en": "Fossil and skull rings for Design Festa 64."
+    }
+  },
+  "2116105638661243158": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64で販売した化石や頭骨のリングの紹介。",
+      "en": "Fossil and skull rings for Design Festa 64."
+    }
+  },
+  "2114288538959458543": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64で販売した化石や頭骨のリングの紹介。",
+      "en": "Fossil and skull rings for Design Festa 64."
+    }
+  },
+  "2114172367333413288": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64で販売した化石や頭骨のリングの紹介。",
+      "en": "Fossil and skull rings for Design Festa 64."
+    }
+  },
+  "2113948347446997460": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64で販売した化石や頭骨のリングの紹介。",
+      "en": "Fossil and skull rings for Design Festa 64."
+    }
+  },
+  "2119311251969040742": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ホモサピエンスの頭骨リング",
+        "note": "製作中"
+      }
+    ],
+    "summary": {
+      "ja": "ホモサピエンスの頭骨リングをテスト出力。WFには間に合わせるつもり。",
+      "en": "Test-printed a Homo sapiens skull ring, meant to be ready for WF."
+    }
+  },
+  "2118725016967934198": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ホモサピエンスの頭骨リング",
+        "note": "製作中"
+      }
+    ],
+    "summary": {
+      "ja": "ホモサピエンスの頭骨のデータが完成。1月のクリマか2月のWFに持参できるかも。",
+      "en": "Homo sapiens skull data finished; may come to Creators Market in January or WF in February."
+    }
+  },
+  "2112782863351554487": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "スミロドンの頭骨リングの過去の在庫不足と別イベントの話。",
+      "en": "About a Smilodon ring selling out at past events and stock for another event."
+    }
+  },
+  "2135583482466488717": {
+    "wf": true,
+    "items": [
+      {
+        "name": "吉野ニコ 武装なし&FoxEats（ブルーアーカイブ）",
+        "note": "新作"
+      },
+      {
+        "name": "吉野ニコ 武装あり（ブルーアーカイブ）",
+        "note": "再販・今回で終売予定"
+      }
+    ],
+    "summary": {
+      "ja": "ブルーアーカイブ「吉野ニコ」の新作と再販の許諾を取得。武装ありは今回で終売予定。",
+      "en": "Licensed for new and rerun Nico Yoshino kits from Blue Archive; the armed version is being sold for the last time."
+    }
+  },
+  "2122288963050467713": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ターボババア（ミエグレ都市伝説シリーズ）"
+      }
+    ],
+    "summary": {
+      "ja": "都市伝説シリーズ「ターボババア」のデコマス。ガレージキットとして販売予定。",
+      "en": "Painted master of Turbo Granny from the urban legends series, to be sold as a kit."
+    }
+  },
+  "2121080432993489051": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ターボババア（ミエグレ都市伝説シリーズ）"
+      }
+    ],
+    "summary": {
+      "ja": "都市伝説シリーズ「ターボババア」の造形が完了。ガレージキットとして販売予定。",
+      "en": "Turbo Granny sculpt finished, to be sold as a kit."
+    }
+  },
+  "2120752008684793863": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ミエグレ都市伝説シリーズ 新作",
+        "note": "造形中"
+      }
+    ],
+    "summary": {
+      "ja": "都市伝説シリーズの新作を造形中。",
+      "en": "Sculpting a new piece in the urban legends series."
+    }
+  },
+  "2118538343806099890": {
+    "wf": true,
+    "items": [
+      {
+        "name": "八尺様（ミエグレ都市伝説シリーズ）",
+        "note": "全高約30cm"
+      }
+    ],
+    "summary": {
+      "ja": "都市伝説シリーズ「八尺様」が完成。全高約30cmのガレージキットを販売予定。",
+      "en": "Hasshaku-sama is finished: a kit about 30 cm tall, to be sold at the event."
+    }
+  },
+  "2117492092754870506": {
+    "wf": true,
+    "items": [
+      {
+        "name": "八尺様（ミエグレ都市伝説シリーズ）",
+        "note": "全高約30cm"
+      }
+    ],
+    "summary": {
+      "ja": "都市伝説シリーズの新作「八尺様」を造形中。",
+      "en": "Sculpting Hasshaku-sama for the urban legends series."
+    }
+  },
+  "2117210931029786644": {
+    "wf": true,
+    "items": [
+      {
+        "name": "鬼（ミエグレUMA）"
+      }
+    ],
+    "summary": {
+      "ja": "相撲の立ち合いを造形したUMA「鬼」が完成。ガレージキットとして販売予定。",
+      "en": "Oni, posed for a sumo bout, is finished and will be sold as a kit."
+    }
+  },
+  "2135552511377637528": {
+    "wf": true,
+    "items": [
+      {
+        "name": "版権キット",
+        "note": "再販のみ"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェスの版権が全て許諾。再販のみ。",
+      "en": "All WonFes licences granted; reruns only."
+    }
+  },
+  "2121810868724011171": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "となモ10での原型展示の案内。",
+      "en": "Prototype displays at Tonamo 10."
+    }
+  },
+  "2120144276105711736": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの本申請を3件完了。",
+      "en": "Three final licence applications sent for WonFes."
+    }
+  },
+  "2118194784808665365": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "申請に使う画像の条件に気づいて慌てる話。",
+      "en": "Panic over the image rules for a licence application."
+    }
+  },
+  "2111391110849540571": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ココ（とんがりボウシと魔法のお店）",
+        "note": "製作予定"
+      }
+    ],
+    "summary": {
+      "ja": "仮申請が1件通り、「とんがりボウシと魔法のお店」のココを制作する。",
+      "en": "A preliminary licence passed; making Coco from Magician's Quest."
+    }
+  },
+  "2128778515457962120": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ドルアニのお品書きの予告。",
+      "en": "Item list notice for the Doll Ani event."
+    }
+  },
+  "2121544048184041670": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書きと作品の案内。",
+      "en": "Works and item lists for Design Festa 64."
+    }
+  },
+  "2121394496797884669": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書きと作品の案内。",
+      "en": "Works and item lists for Design Festa 64."
+    }
+  },
+  "2121184124551721370": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書きと作品の案内。",
+      "en": "Works and item lists for Design Festa 64."
+    }
+  },
+  "2121155734658580908": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書きと作品の案内。",
+      "en": "Works and item lists for Design Festa 64."
+    }
+  },
+  "2120837894109888901": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書きと作品の案内。",
+      "en": "Works and item lists for Design Festa 64."
+    }
+  },
+  "2120830855153324261": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書きと作品の案内。",
+      "en": "Works and item lists for Design Festa 64."
+    }
+  },
+  "2116758344526692687": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書きと作品の案内。",
+      "en": "Works and item lists for Design Festa 64."
+    }
+  },
+  "2118280923741626844": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスで展示販売する当日版権を本申請。",
+      "en": "Sent the final licence application for works to show and sell at WonFes."
+    }
+  },
+  "2135670205896696128": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ネコマタ"
+      }
+    ],
+    "summary": {
+      "ja": "「ネコマタ」の許諾を取得。",
+      "en": "Licensed for Nekomata."
+    }
+  },
+  "2135579483214393514": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ステージの詳細が解禁。「アメイジング・ヤマグチ×S.H.Figuarts ゴール・D・ロジャー」を原型担当と企画担当が語る。",
+      "en": "Stage details: sculptors and planners discuss the Amazing Yamaguchi × S.H.Figuarts Gol D. Roger."
+    }
+  },
+  "2133337143108145482": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "魂ウェブ商店での受注・予約の案内。",
+      "en": "Orders and pre-orders on the Tamashii web shop."
+    }
+  },
+  "2133336891441451425": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "魂ウェブ商店での受注・予約の案内。",
+      "en": "Orders and pre-orders on the Tamashii web shop."
+    }
+  },
+  "2133336640789868924": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "魂ウェブ商店での受注・予約の案内。",
+      "en": "Orders and pre-orders on the Tamashii web shop."
+    }
+  },
+  "2131280344519422278": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "魂ウェブ商店での受注・予約の案内。",
+      "en": "Orders and pre-orders on the Tamashii web shop."
+    }
+  },
+  "2120848246302195789": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き。",
+      "en": "Item list for Design Festa 64."
+    }
+  },
+  "2113232915270353122": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "SofviQ福岡での販売の案内。",
+      "en": "Sales at SofviQ Fukuoka."
+    }
+  },
+  "2124647846414811308": {
+    "wf": true,
+    "items": [
+      {
+        "name": "新作キット",
+        "note": "冬WFで初売り予定"
+      }
+    ],
+    "summary": {
+      "ja": "となモで新作の仮出力原型を展示。冬WFで初売り予定。",
+      "en": "Test print of a new work shown at Tonamo; first sale planned at winter WF."
+    }
+  },
+  "2135673707821748237": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ライン・ヴァイスリッターSD（スーパーロボット大戦OG）",
+        "qty": "少数"
+      }
+    ],
+    "summary": {
+      "ja": "スーパーロボット大戦OG「ライン・ヴァイスリッターSD」をワンフェスで展示・販売。未塗装・未組立で少数。",
+      "en": "SD Rein Weissritter from Super Robot Wars OG, on show and for sale in small numbers, unpainted and unassembled."
+    }
+  },
+  "2135662593775898990": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "今後の販売予定。ワンフェスは2月14日（日）のみ参加。",
+      "en": "Upcoming sales dates; at WonFes on Sunday, Feb 14 only."
+    }
+  },
+  "2125742259589255362": {
+    "wf": true,
+    "items": [
+      {
+        "name": "瓶詰 新作",
+        "note": "制作中"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス冬の新作を制作中。",
+      "en": "Working on new pieces for winter WonFes."
+    }
+  },
+  "2124440814881558802": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "仕事とワンフェス作業の進み具合の話。",
+      "en": "About balancing work and WonFes preparation."
+    }
+  },
+  "2122320230374654450": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "仕事とワンフェス作業の進み具合の話。",
+      "en": "About balancing work and WonFes preparation."
+    }
+  },
+  "2120492344931967439": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ハルちゃん（デフォルメ）"
+      },
+      {
+        "name": "ルナちゃん（デフォルメ）"
+      }
+    ],
+    "summary": {
+      "ja": "冬はデフォルメのハルちゃんとルナちゃんの2種のみ頒布で本申請。スケールは来年夏の予定。",
+      "en": "Applied for two items only this winter, deformed Haru and Luna; the scale versions are planned for summer."
+    }
+  },
+  "2117839919637000640": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "本申請後に釣りに行った話。",
+      "en": "Went fishing after the licence application."
+    }
+  },
+  "2114703405579165817": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス上海の滞在記。",
+      "en": "Notes from a trip to WF Shanghai."
+    }
+  },
+  "2108921810804932768": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス上海の滞在記。",
+      "en": "Notes from a trip to WF Shanghai."
+    }
+  },
+  "2106209320820244849": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス上海の滞在記。",
+      "en": "Notes from a trip to WF Shanghai."
+    }
+  },
+  "2121218159244099944": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "過去のWFで発表した東映特撮作品の紹介。",
+      "en": "Toei tokusatsu works shown at past WFs."
+    }
+  },
+  "2116391151704141948": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "過去のWFで発表した東映特撮作品の紹介。",
+      "en": "Toei tokusatsu works shown at past WFs."
+    }
+  },
+  "2115298254342828223": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "過去のWFで発表した東映特撮作品の紹介。",
+      "en": "Toei tokusatsu works shown at past WFs."
+    }
+  },
+  "2110076817961095575": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "過去のWFで発表した東映特撮作品の紹介。",
+      "en": "Toei tokusatsu works shown at past WFs."
+    }
+  },
+  "2107560754371297568": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "過去のWFで発表した東映特撮作品の紹介。",
+      "en": "Toei tokusatsu works shown at past WFs."
+    }
+  },
+  "2105377439811785168": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "過去のWFで発表した東映特撮作品の紹介。",
+      "en": "Toei tokusatsu works shown at past WFs."
+    }
+  },
+  "2133538958097494146": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス2026冬の福袋の残りの通販。",
+      "en": "Online sale of leftover WF2026 Winter lucky bags."
+    }
+  },
+  "2135626165536927978": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "もう1体も許諾を取得し、2体とも許諾済み。",
+      "en": "The second figure is licensed too, so both are approved."
+    }
+  },
+  "2116471270854586817": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "入院と手術の経過報告。",
+      "en": "Update on a hospital stay and surgery."
+    }
+  },
+  "2113822367814410513": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ホビーラウンド35のお品書き。",
+      "en": "Item list for Hobby Round 35."
+    }
+  },
+  "2112711184231338068": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ホビーラウンド35のお品書き。",
+      "en": "Item list for Hobby Round 35."
+    }
+  },
+  "2135535748392829139": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ドライブラシ用 天然毛筆",
+        "note": "形状3種・全5種、間に合えば先行販売"
+      }
+    ],
+    "summary": {
+      "ja": "新作の筆（形状3種・全5種）を、間に合えば2月のワンフェスで先行販売。一般発売は4月予定。",
+      "en": "New brushes (3 shapes, 5 types) may go on early sale at WonFes in February; general release is planned for April."
+    }
+  },
+  "2135533339050447316": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ドライブラシ用 天然毛筆",
+        "note": "形状3種・全5種、間に合えば先行販売"
+      }
+    ],
+    "summary": {
+      "ja": "パステルや半固形顔料のドライブラシに特化した天然毛の筆を紹介。",
+      "en": "Introduces natural-hair brushes made for dry-brushing pastels and semi-solid pigments."
+    }
+  },
+  "2121209018484244858": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "BOOTHで開催の装備市の案内。",
+      "en": "An online equipment sale on BOOTH."
+    }
+  },
+  "2115814858558226643": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "モデフェス2026での物販の案内。",
+      "en": "Items for sale at Modefes 2026."
+    }
+  },
+  "2108550488094646652": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "モデラーズダンジョンでの物販の案内。",
+      "en": "Items for sale at Modelers Dungeon."
+    }
+  },
+  "2135661942689743116": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "アニメグッズの予約と特典キャンペーンの案内。",
+      "en": "Pre-orders and bonus campaigns for anime goods."
+    }
+  },
+  "2135661693698994422": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "アニメグッズの予約と特典キャンペーンの案内。",
+      "en": "Pre-orders and bonus campaigns for anime goods."
+    }
+  },
+  "2135661692277412096": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "アニメグッズの予約と特典キャンペーンの案内。",
+      "en": "Pre-orders and bonus campaigns for anime goods."
+    }
+  },
+  "2135661691233059317": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "アニメグッズの予約と特典キャンペーンの案内。",
+      "en": "Pre-orders and bonus campaigns for anime goods."
+    }
+  },
+  "2135571096120488125": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "アニメグッズの予約と特典キャンペーンの案内。",
+      "en": "Pre-orders and bonus campaigns for anime goods."
+    }
+  },
+  "2125548876166046024": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "各展示会の会場での交換の話。",
+      "en": "About swapping items around its table at shows."
+    }
+  },
+  "2125178975618289819": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "2月は一般エリア参加のため、変身イリクロ美遊の成人向け再販は先になる。",
+      "en": "In the general area in February, so the adult Illya/Kuro/Miyu rerun has to wait."
+    }
+  },
+  "2125168955669282887": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "となモの御礼。次は2月のワンフェスに2日間参加。",
+      "en": "Thanks after Tonamo; next is WonFes in February, both days."
+    }
+  },
+  "2123616783378858215": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "となモ10で販売するキットの案内。",
+      "en": "Kits for sale at Tonamo 10."
+    }
+  },
+  "2123616307602214948": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "となモ10で販売するキットの案内。",
+      "en": "Kits for sale at Tonamo 10."
+    }
+  },
+  "2123615856253161723": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "となモ10で販売するキットの案内。",
+      "en": "Kits for sale at Tonamo 10."
+    }
+  },
+  "2121166294116692436": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "2月のワンフェスは一般エリア参加で、成人向けキットの販売はない。",
+      "en": "In the general area at WonFes in February; no adult kits will be sold."
+    }
+  },
+  "2120109701694468160": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの本申請を完了。新作1つを取り下げ、1つは予備申請で不許諾。",
+      "en": "Final applications sent; one new work was withdrawn and another was refused at the preliminary stage."
+    }
+  },
+  "2115297881376882986": {
+    "wf": true,
+    "items": [
+      {
+        "name": "新作ガレージキット",
+        "qty": "2〜4体"
+      }
+    ],
+    "summary": {
+      "ja": "土日とも一般エリアで参加。新作は2〜4体予定で、個数を両日で半分ずつに分けて販売する考え。",
+      "en": "In the general area both days with 2–4 new works; stock would be split evenly between the days."
+    }
+  },
+  "2113820184767254713": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "宇崎ママは2月のワンフェスには申請していないとのこと。",
+      "en": "The Uzaki mama kit has not been submitted for WonFes in February."
+    }
+  },
+  "2113819707094737349": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ホビーラウンド35の卓番とお品書き。",
+      "en": "Booth number and items for Hobby Round 35."
+    }
+  },
+  "2113788856218820815": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ホビーラウンド35の卓番とお品書き。",
+      "en": "Booth number and items for Hobby Round 35."
+    }
+  },
+  "2135620565935476790": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの部材で部屋が狭いという話。",
+      "en": "WonFes parts are filling up the room."
+    }
+  },
+  "2116387796592243009": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "前回のWFで購入したキットの完成報告。",
+      "en": "Finished a kit bought at a past WF."
+    }
+  },
+  "2105510346521751611": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "季節の話とWFの準備をしなければという一言。",
+      "en": "About the season and needing to start on WF."
+    }
+  },
+  "2135733187443593343": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "LINEとYouTubeの登録案内。",
+      "en": "Invitation to follow on LINE and YouTube."
+    }
+  },
+  "2132660763676561751": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "今夏のWFで初登場した星汐貝の振り返りと制作の話。",
+      "en": "Looking back on its 星汐貝 creature, which debuted at last summer's WF."
+    }
+  },
+  "2119049310302347736": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "今夏のWFで初登場した星汐貝の振り返りと制作の話。",
+      "en": "Looking back on its 星汐貝 creature, which debuted at last summer's WF."
+    }
+  },
+  "2123398810999427126": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス行きのバスと宿の話。",
+      "en": "About buses and hotels for WonFes."
+    }
+  },
+  "2120166503127691410": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "新ネタを含めてワンフェスの本申請を済ませた。",
+      "en": "Final application for WonFes sent, including something new."
+    }
+  },
+  "2128332709965730243": {
+    "wf": true,
+    "items": [
+      {
+        "name": "帰ってきたベムスター ソフビ（塗装済み完成品・約13cm）",
+        "price": "¥11,000",
+        "qty": "25個",
+        "note": "会場限定"
+      }
+    ],
+    "summary": {
+      "ja": "新作ソフビ「帰ってきたベムスター」を会場限定販売。約13cmの塗装済み完成品、11,000円、25個。",
+      "en": "New Bemstar soft vinyl sold only at the venue: painted, about 13 cm, ¥11,000, 25 units."
+    }
+  },
+  "2121750111441260854": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き。",
+      "en": "Item lists for Design Festa 64."
+    }
+  },
+  "2121384618700288144": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き。",
+      "en": "Item lists for Design Festa 64."
+    }
+  },
+  "2121236924694409619": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き。",
+      "en": "Item lists for Design Festa 64."
+    }
+  },
+  "2131744735685734504": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミティア158のお品書き。",
+      "en": "Item lists for COMITIA 158."
+    }
+  },
+  "2131324270110515424": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミティア158のお品書き。",
+      "en": "Item lists for COMITIA 158."
+    }
+  },
+  "2129534109555073177": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミティア158のお品書き。",
+      "en": "Item lists for COMITIA 158."
+    }
+  },
+  "2120833352043565398": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のお品書き。",
+      "en": "Item list for Design Festa 64."
+    }
+  },
+  "2118296728898339189": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ぶりぶりざえもんソフビ（14cm）",
+        "note": "新作・申請中"
+      },
+      {
+        "name": "ツインテール ペンホルダー（縦置き用）",
+        "note": "新作・申請中"
+      },
+      {
+        "name": "ぶりぶりざえもん ペンホルダー",
+        "note": "再販・申請中"
+      },
+      {
+        "name": "キングジョー ペンホルダー",
+        "note": "再販・申請中"
+      },
+      {
+        "name": "オキシジェンデストロイヤーペン",
+        "note": "再販・申請中"
+      }
+    ],
+    "summary": {
+      "ja": "新作2点と再販3点を本申請。2日間出展。",
+      "en": "Applied for two new works and three reruns; exhibiting both days."
+    }
+  },
+  "2106546429087072500": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス上海での値下げ販売の案内。",
+      "en": "Discounted sale at WF Shanghai."
+    }
+  },
+  "2135573896350863596": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ウォーカーギャリアのプラモデルを予約した話。",
+      "en": "Pre-ordered a Walker Gallia plastic kit."
+    }
+  },
+  "2126233399631507804": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスとトレフェスの準備の話。",
+      "en": "About preparing for WonFes and Treasure Festa."
+    }
+  },
+  "2119812280867315918": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの本申請が全て完了。初めての版権ソフビがある。",
+      "en": "All final applications for WonFes sent, including its first licensed soft vinyl."
+    }
+  },
+  "2120157327726932386": {
+    "wf": true,
+    "items": [
+      {
+        "name": "新作",
+        "qty": "6点",
+        "note": "申請中"
+      },
+      {
+        "name": "再販",
+        "qty": "6点",
+        "note": "申請中"
+      }
+    ],
+    "summary": {
+      "ja": "12個を本申請し、うち6個が新作。再販もあり。",
+      "en": "Applied for 12 items, six of them new; reruns included."
+    }
+  },
+  "2106033855065100743": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "雑誌のWF記事に作品が載った報告。",
+      "en": "Its kit appeared in a magazine's WF article."
+    }
+  },
+  "2128780967519404521": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "狛犬の作業とWFの準備が進まないという話。",
+      "en": "About slow progress on a komainu and WF prep."
+    }
+  },
+  "2135630889321443491": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "店舗で開く模型の筆塗り講習会の案内。",
+      "en": "A brush-painting class at its shop."
+    }
+  },
+  "2125384101733740703": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ゼスティリアのコラボカフェと昔の思い出。",
+      "en": "About a Tales of Zestiria café and old memories."
+    }
+  },
+  "2135720679094047072": {
+    "wf": true,
+    "items": [
+      {
+        "name": "VIEW POINT 自機",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "セガの許諾を取得。新作「VIEW POINT」の自機を出品。",
+      "en": "Licensed by Sega for the new player ship from Viewpoint."
+    }
+  },
+  "2135709888038969718": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ソルジャーブレイド",
+        "note": "再販"
+      },
+      {
+        "name": "ネオ・シーザー",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "コナミの許諾を取得。ソルジャーブレイドとネオ・シーザーを再販。",
+      "en": "Licensed by Konami: Soldier Blade and Neo Caesar reruns."
+    }
+  },
+  "2119803645592264867": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの本申請を完了。",
+      "en": "Final licence application for WonFes sent."
+    }
+  },
+  "2120149306804191385": {
+    "wf": true,
+    "items": [
+      {
+        "name": "私のミギー",
+        "note": "在庫販売"
+      }
+    ],
+    "summary": {
+      "ja": "「私のミギー」の在庫販売で本申請。",
+      "en": "Applied to sell remaining stock of My Migi."
+    }
+  },
+  "2118964438980247611": {
+    "wf": true,
+    "items": [
+      {
+        "name": "新作",
+        "qty": "1点",
+        "note": "申請中"
+      },
+      {
+        "name": "再販",
+        "qty": "5点",
+        "note": "申請中"
+      }
+    ],
+    "summary": {
+      "ja": "新作1点と再販5点で本申請を完了。2日開催に合わせた企画も検討中。",
+      "en": "Applied for one new work and five reruns; planning something different for the two-day show."
+    }
+  },
+  "2133923253165113590": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WFのチケット販売状況の案内。",
+      "en": "Status of WF ticket sales."
+    }
+  },
+  "2128103587226292608": {
+    "wf": true,
+    "items": [
+      {
+        "name": "藤堂平助&アキラ（ブッチギレ！）",
+        "note": "展示"
+      }
+    ],
+    "summary": {
+      "ja": "『ブッチギレ！』の藤堂平助&アキラの展示許諾を取得。",
+      "en": "Licensed to display Heisuke Todo & Akira from Bucchigire!"
+    }
+  },
+  "2125379595931377936": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "となモの御礼。次は2月13・14日のワンフェスに2日間参加。",
+      "en": "Thanks after Tonamo; next is WonFes on both days, Feb 13–14."
+    }
+  },
+  "2125069392589570368": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "2月のワンフェスにも申請中。許諾が下り次第告知する。",
+      "en": "Also applied for WonFes in February; details once licences are granted."
+    }
+  },
+  "2124883589053796800": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "高杉さんは冬WFでは販売しないとのこと。",
+      "en": "The Takasugi kit will not be sold at winter WF."
+    }
+  },
+  "2135739359727067295": {
+    "wf": true,
+    "items": [
+      {
+        "name": "マグーちゃん ソフビ（ファーストカラー）"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェスにソフビも持参。「マグーちゃん」のファーストカラー。",
+      "en": "Bringing soft vinyl to WonFes too: Magu-chan in its first colour."
+    }
+  },
+  "2121638771657674829": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のアクセサリーの案内。",
+      "en": "Jewellery for Design Festa 64."
+    }
+  },
+  "2121076861895864741": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のアクセサリーの案内。",
+      "en": "Jewellery for Design Festa 64."
+    }
+  },
+  "2120888065258647770": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のアクセサリーの案内。",
+      "en": "Jewellery for Design Festa 64."
+    }
+  },
+  "2120859261584781548": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のアクセサリーの案内。",
+      "en": "Jewellery for Design Festa 64."
+    }
+  },
+  "2120723002270838992": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のアクセサリーの案内。",
+      "en": "Jewellery for Design Festa 64."
+    }
+  },
+  "2120539388895809992": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のアクセサリーの案内。",
+      "en": "Jewellery for Design Festa 64."
+    }
+  },
+  "2120531357999018475": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のアクセサリーの案内。",
+      "en": "Jewellery for Design Festa 64."
+    }
+  },
+  "2119721299622957504": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のアクセサリーの案内。",
+      "en": "Jewellery for Design Festa 64."
+    }
+  },
+  "2119089256216010910": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のアクセサリーの案内。",
+      "en": "Jewellery for Design Festa 64."
+    }
+  },
+  "2117934678565142972": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64のアクセサリーの案内。",
+      "en": "Jewellery for Design Festa 64."
+    }
+  },
+  "2135579897951305821": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスのウルトラセブンショーの話。",
+      "en": "About an Ultraseven show at WonFes."
+    }
+  },
+  "2135553708603986201": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "再販の持ち込み数を決める難しさの話。",
+      "en": "On how hard it is to decide rerun quantities."
+    }
+  },
+  "2135682518569582685": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027Wの当日版権の許諾を取得。",
+      "en": "Event licence granted for WF2027W."
+    }
+  },
+  "2135724725091570061": {
+    "wf": true,
+    "items": [
+      {
+        "name": "なのは",
+        "note": "新作"
+      },
+      {
+        "name": "凱",
+        "note": "再販"
+      },
+      {
+        "name": "ピノコ",
+        "note": "再販"
+      },
+      {
+        "name": "ユニコ",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "新作なのはと、再販の凱・ピノコ・ユニコで参加予定。一部は不許諾。",
+      "en": "Bringing a new Nanoha plus Guy, Pinoko and Unico reruns; not everything was licensed."
+    }
+  },
+  "2135723625475084382": {
+    "wf": true,
+    "items": [
+      {
+        "name": "エクシーズなのちゃん",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "「エクシーズなのちゃん」の許諾を取得。",
+      "en": "Licensed for Exceeds Nanoha."
+    }
+  },
+  "2135725502518395192": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "筋トレの話。",
+      "en": "About strength training."
+    }
+  },
+  "2127723227795644573": {
+    "wf": true,
+    "items": [
+      {
+        "name": "セントー（アズールレーン）",
+        "note": "展示予定"
+      }
+    ],
+    "summary": {
+      "ja": "冬に展示予定のセントー（アズールレーン）のポーズに苦心中。",
+      "en": "Working out a pose for the Azur Lane Centaur to be displayed this winter."
+    }
+  },
+  "2124297537838596175": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "寒さや模型イベントについての雑感。",
+      "en": "Musings on the cold and on model events."
+    }
+  },
+  "2124127900161155561": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "寒さや模型イベントについての雑感。",
+      "en": "Musings on the cold and on model events."
+    }
+  },
+  "2124126588749115867": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "寒さや模型イベントについての雑感。",
+      "en": "Musings on the cold and on model events."
+    }
+  },
+  "2124122913720971685": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "寒さや模型イベントについての雑感。",
+      "en": "Musings on the cold and on model events."
+    }
+  },
+  "2122523493879435613": {
+    "wf": true,
+    "items": [
+      {
+        "name": "セントー（アズールレーン）",
+        "note": "展示"
+      },
+      {
+        "name": "アルティナ",
+        "note": "再販"
+      },
+      {
+        "name": "キリカ",
+        "note": "再販"
+      },
+      {
+        "name": "ヒュッケバイン30th",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "新作セントーは展示、アルティナ・キリカ・ヒュッケバイン30thは再販で申請。",
+      "en": "Applied to display the new Centaur and rerun Altina, Kirika and Huckebein 30th."
+    }
+  },
+  "2118887732911177912": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "来年夏のWFを見据えたヒュッケバインの製作の話。",
+      "en": "A Huckebein in progress, aimed at next summer's WF."
+    }
+  },
+  "2118620729319297533": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "出品物を検討中という話と過去作の感想。",
+      "en": "Weighing what to bring and reflecting on an older kit."
+    }
+  },
+  "2135683478289350861": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゴジラ ソフビ"
+      },
+      {
+        "name": "ビオランテ ソフビ"
+      }
+    ],
+    "summary": {
+      "ja": "ゴジラとビオランテのソフビが完成し、ワンフェス冬に登場。通販はなし。",
+      "en": "Godzilla and Biollante soft vinyl figures are finished and coming to winter WonFes; no online sales."
+    }
+  },
+  "2119312828817662383": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ホビーラウンド京都1への出展告知。",
+      "en": "Exhibiting at Hobby Round Kyoto 1."
+    }
+  },
+  "2134648171003588756": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ロック（ロックマンDASH）",
+        "note": "準備中"
+      }
+    ],
+    "summary": {
+      "ja": "WFにロック（ロックマンDASH）を持っていけるよう準備中。",
+      "en": "Preparing to bring Rock from Mega Man Legends to WF."
+    }
+  },
+  "2117532406383366337": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "準備で忙しく低浮上という連絡。",
+      "en": "Busy with preparations and posting less."
+    }
+  },
+  "2116683180120104986": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "AKガーデン30のお品書き。",
+      "en": "Item list for AK Garden 30."
+    }
+  },
+  "2116501176900624504": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "AKガーデン30のお品書き。",
+      "en": "Item list for AK Garden 30."
+    }
+  },
+  "2116499983096758445": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "AKガーデン30のお品書き。",
+      "en": "Item list for AK Garden 30."
+    }
+  },
+  "2135721462917189777": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "当日版権の許諾を得た作品の進捗。イベント名は書かれていない。",
+      "en": "Progress on an event-licensed piece; the event is not named."
+    }
+  },
+  "2135640763656814991": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "2023年冬のワンフェスで買ったフィギュアの話。",
+      "en": "About a figure bought at WF2023 Winter."
+    }
+  },
+  "2118185186894712985": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64の新作とお品書き。",
+      "en": "New work and item list for Design Festa 64."
+    }
+  },
+  "2117873986671673463": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64の新作とお品書き。",
+      "en": "New work and item list for Design Festa 64."
+    }
+  },
+  "2117228089717751987": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64の新作とお品書き。",
+      "en": "New work and item list for Design Festa 64."
+    }
+  },
+  "2113212855038423232": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "卍デマーケットのお品書き。",
+      "en": "Item list for the Manji de Market."
+    }
+  },
+  "2116731342239273417": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザフェス64の出展案内。",
+      "en": "Exhibiting at Design Festa 64."
+    }
+  },
+  "2135631118712062005": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ピクニクでのポップアップストアの案内。",
+      "en": "A pop-up store at Pikuniku."
+    }
+  },
+  "2120425410542678130": {
+    "wf": true,
+    "items": [
+      {
+        "name": "1/35 ウマ娘 16人セット"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス向け1/35は16人セット。フクキタルとマーベラスも収録。",
+      "en": "The 1/35 set for WonFes has 16 figures, including Fukukitaru and Marvelous."
+    }
+  },
+  "2119502044470079835": {
+    "wf": true,
+    "items": [
+      {
+        "name": "1/35 ウマ娘 16人セット"
+      },
+      {
+        "name": "1/7 フィギュア",
+        "note": "予定"
+      }
+    ],
+    "summary": {
+      "ja": "1/12で販売した作品を1/35の16人セットの一人として出品。1/7も予定。",
+      "en": "A figure once sold in 1/12 joins the 1/35 16-figure set; a 1/7 is planned too."
+    }
+  },
+  "2119021662431826331": {
+    "wf": true,
+    "items": [
+      {
+        "name": "1/35 ウマ娘 16人セット（タッカーブライン、カジノドライブほか）"
+      }
+    ],
+    "summary": {
+      "ja": "1/35の16娘セットのタッカーブライン。カジノドライブも収録。",
+      "en": "Tucker Bryne from the 1/35 16-girl set, which also includes Casino Drive."
     }
   }
 }
