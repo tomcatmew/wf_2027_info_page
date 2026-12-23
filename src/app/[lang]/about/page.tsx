@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BellRing, Database, Heart, Map, RefreshCw, ShieldAlert, Sparkles, Tag } from "lucide-react";
+import { SupportCard } from "@/components/SupportCard";
 import { CONTACT_EMAIL, NEW_DAYS, OFFICIAL_SITE, UPDATED_DAYS } from "@/lib/constants";
 import { isLocale, translate } from "@/lib/i18n";
 import { getPublicData } from "@/lib/server-data";
@@ -59,6 +60,8 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
           </div>
         ))}
       </div>
+
+      <SupportCard lang={l} />
 
       <Card icon={Database} title={ja ? "データの出どころ" : "Where the data comes from"}>
         <ul className="list-disc space-y-1.5 pl-5">
