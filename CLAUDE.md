@@ -19,7 +19,7 @@ The project, its nightly X scan task and Claude's notes were packed on the old W
 
 - `data/*.json` is committed and is the source of truth. `scripts/build-data.ts` merges it into `public/data/exhibitors.json` (gitignored). It runs before `npm run dev` and `npm run build`, or on its own with `npm run data`.
 - Official info (dealer list PDF, booth numbers and images from January 2027, news) and exhibitor websites: the GitHub Actions workflow `nightly-scan.yml` runs at 03:00 JST on GitHub and commits `data/` itself. Nothing runs locally for it.
-- X (Twitter) info: the local scheduled task `wf2027-x-scan` (daily around 03:10 JST) drives x.com in Chrome through Claude in Chrome and writes `data/x-*.json`. It also reads posts for artists sold at a dealer's table (委託・合同卓・原型) and judges each find (`data/x-artists.json`).
+- X (Twitter) info: the local scheduled task `wf2027-x-scan` (daily around 03:10 JST) drives x.com in Chrome through Claude in Chrome and writes `data/x-*.json`. It also reads posts for artists sold at a dealer's table (委託・合同卓・原型) and judges each find (`data/x-artists.json`). Its instructions are `scripts/x-browser/nightly-task.md`: the task's own prompt only pulls and then follows that file, so change the scan there.
 - Human and research info: `data/curated.json`, keyed by exhibitor id.
 
 ## Rules
