@@ -111,10 +111,10 @@ export function SupportCard({ lang }: { lang: Locale }) {
       <div className="space-y-1">
         <h2 className="flex items-center gap-2 text-lg font-bold">
           <HandHeart className="size-5 shrink-0 text-brand-500" />
-          <Phrases parts={ja ? ["個人開発者 TomCat を", "応援してください"] : ["Support TomCat, a solo developer"]} />
+          <Phrases parts={ja ? ["このサイトの開発者 TomCat を", "応援してください"] : ["Support TomCat, the developer of this website"]} />
         </h2>
         <p className="text-sm text-zinc-600 dark:text-zinc-300">
-          <Phrases parts={ja ? ["OFUSEかKo-fi、", "お好きなほうを1つ選んでください。"] : ["Choose either OFUSE or Ko-fi. One is plenty."]} />
+          {ja ? "OFUSE または Ko-fi" : "OFUSE or Ko-fi"}
         </p>
       </div>
       <div className="mx-auto max-w-xl overflow-hidden rounded-2xl border border-zinc-200 dark:border-white/10">
