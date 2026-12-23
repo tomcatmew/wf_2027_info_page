@@ -1,7 +1,7 @@
 /**
  * Build plan.json for the X harvester (scripts/x-browser/harvester.js).
  *
- *   npx tsx scripts/x-plan.ts --daily [--dir x-raw/2026-12-19]   (nightly: recent posts only)
+ *   npx tsx scripts/x-plan.ts --daily [--dir x-raw/2026-12-19]   (twice a day: recent posts only)
  *   npx tsx scripts/x-plan.ts --full  [--dir x-raw/full]         (first run: everything since Oct 2026)
  * Prints the run directory.
  */
@@ -18,7 +18,14 @@ const full = args.includes("--full");
 const skip = new Set((args.find((a) => a.startsWith("--skip="))?.split("=")[1] ?? "").split(",").filter(Boolean));
 const dirArg = args[args.indexOf("--dir") + 1];
 const today = todayJst();
-const dir = path.resolve(args.includes("--dir") && dirArg ? dirArg : path.join(ROOT, "x-raw", full ? `full-${today}` : today));
+/** x-raw/<date>, or <date>-2 and so on for a later run that day: in the folder of a run that was stopped, runPlan() would resume it. */
+function newRunDir(name: string): string {
+  const base = path.join(ROOT, "x-raw", name);
+  let dir = base;
+  for (let n = 2; fs.existsSync(dir); n++) dir = `${base}-${n}`;
+  return dir;
+}
+const dir = args.includes("--dir") && dirArg ? path.resolve(dirArg) : newRunDir(full ? `full-${today}` : today);
 fs.mkdirSync(dir, { recursive: true });
 
 const daysAgo = (n: number) => todayJst(new Date(Date.now() - n * 86_400_000));
@@ -39,10 +46,11 @@ const clean = (s: string) =>
     .replace(/\s+/g, " ")
     .trim();
 
-// 1) Suggestion lookups for exhibitors without a confirmed account (rotating window for nightly runs).
+// 1) Suggestion lookups for exhibitors without a confirmed account (a full run takes all of them).
+// The scan runs every 12 hours, so 14 windows, one per half day, look each exhibitor up once a week.
 const unmatched = exhibitors.filter((e) => accounts[e.id]?.confidence !== "high" && !xHandlesOf(curated[e.id]).length);
-const dayIndex = Math.floor(Date.now() / 86_400_000);
-const window = full ? unmatched : unmatched.filter((_, i) => i % 7 === dayIndex % 7);
+const halfDay = Math.floor(Date.now() / 43_200_000);
+const window = full ? unmatched : unmatched.filter((_, i) => i % 14 === halfDay % 14);
 const typeahead = skip.has("typeahead") ? [] : window.map((e) => ({ id: e.id, q: clean(e.name) })).filter((t) => t.q.length >= 2);
 
 // 2) Searches: event hashtags + every known exhibitor and artist account (batched "from:" queries).
@@ -53,7 +61,7 @@ const allHandles = exhibitors
 const handles = [...new Map(allHandles.map((h) => [h.toLowerCase(), h] as const)).values()].sort();
 const KW = "(ワンフェス OR WF2027 OR WF OR 頒布 OR 新作 OR お品書き OR 卓番 OR 当日版権 OR 許諾 OR 予約 OR 円)";
 const BATCH = 16;
-/** History pages planned for one night: about an hour at X's limit of 50 pages / 15 min. */
+/** History pages planned for one run: about an hour at X's limit of 50 pages / 15 min. */
 const HISTORY_PAGES = 200;
 const hashSearches: [string, number, string][] = [
   [`#WF2027W since:${since}`, full ? 60 : 15, "hash"],
@@ -99,7 +107,7 @@ const fresh = new Set(
 const busy = loadBusy();
 const alone = (h: string) => isBusy(busy, h, full ? "history" : "nightly");
 const aloneInHistory = (h: string) => isBusy(busy, h, "history");
-// History searches have a limit per night; accounts beyond it get the recent search and wait for the next night.
+// History searches have a limit per run; accounts beyond it get the recent search and wait for a later run.
 // First come the accounts without one, then those queued for another (x-redo.json, in its order); shared searches before
 // the others, since each covers 16 accounts. A shared one may read 8 pages but usually needs 3 to 5, so 4 count here.
 const redo = full ? [] : readJson<string[]>(files.xRedo, []);
@@ -117,9 +125,9 @@ for (const list of [unread, queued]) {
   historyShared.push(...shared);
   historyAlone.push(...single);
 }
-const tonight = new Set([...historyShared, ...historyAlone]);
-const recent = fromHandles.filter((h) => !tonight.has(h));
-// History comes last: when a night is cut short, recent posts matter more, and the next night repeats what is missing.
+const thisRun = new Set([...historyShared, ...historyAlone]);
+const recent = fromHandles.filter((h) => !thisRun.has(h));
+// History comes last: when a run is cut short, recent posts matter more, and the next run repeats what is missing.
 const groups: [string[], string, number, number][] = [
   [recent.filter((h) => !alone(h)), since, full ? 4 : 2, BATCH],
   [recent.filter(alone), since, full ? 8 : 4, 1],
@@ -139,6 +147,6 @@ for (const [list, from, pages, size] of groups) {
 const plan = { createdAt: new Date().toISOString(), mode: full ? "full" : "daily", since, typeahead, searches };
 fs.writeFileSync(path.join(dir, "plan.json"), JSON.stringify(plan));
 console.error(`plan: ${typeahead.length} suggestion lookups, ${searches.length} searches (${handles.length} accounts), since ${since}`);
-const waiting = unread.length + queued.length - tonight.size;
-if (tonight.size) console.error(`history: ${tonight.size} accounts tonight, ${waiting} on a later night`);
+const waiting = unread.length + queued.length - thisRun.size;
+if (thisRun.size) console.error(`history: ${thisRun.size} accounts in this run, ${waiting} in later runs`);
 console.log(dir);

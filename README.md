@@ -23,12 +23,12 @@ An unofficial, bilingual (日本語 / English) guide to **every exhibitor at Won
 - **Nightly scan** (GitHub Actions, 03:00 JST) that refreshes everything and commits the data; Vercel redeploys on push.
 - **X (Twitter) sale info**: each exhibitor's X account is found on x.com (search-box suggestions + WF booth tags in display
   names + post evidence), and their WF2027 posts — items, photos, prices, quantities, 当日版権 approvals — are collected
-  daily. The latest sale photo becomes the card thumbnail; the detail view shows every photo, the posts and an AI-extracted
+  twice a day. The latest sale photo becomes the card thumbnail; the detail view shows every photo, the posts and an AI-extracted
   item list (name / price / quantity) with a one-line "what they sell" summary in Japanese and English.
   See [scripts/x-browser/README.md](scripts/x-browser/README.md).
 - **Artists at a table** (原型師・委託・合同卓): when a dealer sells other creators' works (prototypes it produces,
   consigned kits, or creators sharing the table), its page lists each artist with their X account and works, and their
-  WF posts appear among the dealer's posts, tagged with the artist's name. The nightly X scan finds new cases in posts
+  WF posts appear among the dealer's posts, tagged with the artist's name. The X scan finds new cases in posts
   (「〇〇さんの卓で」, 委託, 合同卓…) and checks each one from its post.
 
 ## Data sources
@@ -40,7 +40,7 @@ An unofficial, bilingual (日本語 / English) guide to **every exhibitor at Won
 | Official archives (WF2026 Winter / Summer) | past booth, image, licensed titles for 1,931 exhibitors | `scripts/import-past.ts` |
 | Official news (WordPress REST API) | latest official news on the home page | `scripts/lib/official.ts` |
 | Exhibitor websites | new posts via RSS/Atom (robots.txt respected) | `scripts/lib/web.ts` |
-| X (Twitter) — browser harvest | exhibitor accounts, WF2027 sale posts, photos, prices, quantities | `scripts/x-browser/*` + `scripts/x-process.ts` + `scripts/x-extract.ts`, run nightly by a local Claude scheduled task in Chrome with a dedicated X account |
+| X (Twitter) — browser harvest | exhibitor accounts, WF2027 sale posts, photos, prices, quantities | `scripts/x-browser/*` + `scripts/x-process.ts` + `scripts/x-extract.ts`, run every 12 hours by a local Claude scheduled task in Chrome with a dedicated X account |
 | X (Twitter) — API (optional) | profile + WF-related posts | `scripts/lib/x.ts` — official X API (`X_BEARER_TOKEN`) or your own RSS bridge (`X_RSS_URL_TEMPLATE`) in GitHub Actions |
 | OCR of the official exhibitor images | X handles / URLs printed on the circle cuts (shown as unverified) | `scripts/ocr-images.ts` (tesseract.js, cached in `data/ocr.json`) |
 | Research & contributions | confirmed X accounts, websites, descriptions | `data/curated.json` (edit by PR or via the issue form) |
@@ -51,14 +51,14 @@ still shows each exhibitor's live timeline through X's official embed widget (re
 ## Project layout
 
 ```
-data/                    committed dataset (updated nightly)
+data/                    committed dataset (updated by the scans)
   exhibitors.json        scanner-owned records (official info, firstSeen, updates…)
   curated.json           human/research-owned links & descriptions, keyed by exhibitor id
   past.json              past WF appearances from the official archives
   ocr.json               OCR cache per official image
   x-accounts.json        exhibitor → X account (confidence, evidence)       ┐
   x-posts.json           exhibitor → WF2027 posts (text, photos, prices)     │ written by the local
-  x-items.json           post → AI-extracted items (name, price, quantity)   │ nightly X scan
+  x-items.json           post → AI-extracted items (name, price, quantity)   │ X scan
   x-sells.json           exhibitor → "what they sell" summary (ja/en)        │
   x-artists.json         exhibitor → artists sold at its table (checked)     │
   x-busy.json            accounts that post too much to share an X search    │

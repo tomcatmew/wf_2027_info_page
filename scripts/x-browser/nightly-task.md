@@ -1,4 +1,4 @@
-Nightly X scan for the WF2027 Winter Navi site (repo `~/Documents/wf2027-info-page` on the Mac, live at https://wf2027infopage.vercel.app, GitHub tomcatmew/wf_2027_info_page).
+X scan for the WF2027 Winter Navi site, run every 12 hours, around 03:10 and 15:10 JST (repo `~/Documents/wf2027-info-page` on the Mac, live at https://wf2027infopage.vercel.app, GitHub tomcatmew/wf_2027_info_page).
 The scheduled task `wf2027-x-scan` reads this file at the start of every run, after pulling from GitHub. These are its only full instructions: change them here.
 Goal: refresh exhibitors' X accounts, their WF2027 sale posts (items, photos, prices, quantities) and the artists sold at their tables, extract item lists, then deploy.
 
@@ -16,7 +16,7 @@ RULES
 
 STEPS
 1. Shell, in the project folder: `git pull --rebase --autostash` (skip it if you already ran it before reading this file); run `npm install --no-audit --no-fund` only if that pull changed package.json. (Node.js and gh are in ~/.local/opt/node/bin and ~/.local/bin, put on PATH by ~/.zprofile. If `node` or `npx` is not found, start each command with `export PATH="$HOME/.local/bin:$HOME/.local/opt/node/bin:$PATH" && `.)
-2. `npx tsx scripts/x-plan.ts --daily` prints the run directory (x-raw/<date>). Call it RUN.
+2. `npx tsx scripts/x-plan.ts --daily` prints the run directory (x-raw/<date>, or x-raw/<date>-2 for a second run that day). Call it RUN. Run this once per run: it starts a new directory every time.
 3. Start the receiver in the background: `node scripts/x-browser/receiver.mjs RUN` (listens on 127.0.0.1:8787).
 4. Claude in Chrome: load list_connected_browsers, select_browser, tabs_context_mcp, navigate, computer, javascript_tool, find and tabs_close_mcp with ONE ToolSearch call. Call list_connected_browsers. Unless the browser in use is this Mac's (a Mac: isLocal true, and onThisComputer true when shown), call select_browser with this Mac's deviceId; if no browser on this Mac is listed, stop and report. Open https://x.com/home in a new tab (navigate with newTab: true).
    Verify the account with javascript_tool: `(() => { const b = document.querySelector('[data-testid="SideNav_AccountSwitcher_Button"]'); const av = b && b.querySelector('[data-testid^="UserAvatar-Container-"]'); return (b ? b.innerText : '') + ' @' + (av ? av.getAttribute('data-testid').slice(21) : ''); })()` must contain "@TomCat_Chan". If not, stop. (In a window narrower than about 1265px X shows only the avatar, so the button has no text; the avatar's data-testid still names the account.)

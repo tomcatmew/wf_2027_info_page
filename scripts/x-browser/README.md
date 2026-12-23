@@ -50,7 +50,7 @@ How it works:
 ## Run it manually
 
 ```bash
-npx tsx scripts/x-plan.ts --daily          # prints the run dir, e.g. x-raw/2026-12-19
+npx tsx scripts/x-plan.ts --daily          # prints the run dir, e.g. x-raw/2026-12-19 (-2 for a second run that day)
 node scripts/x-browser/receiver.mjs x-raw/2026-12-19
 # in Chrome (x.com, logged in as @TomCat_Chan): run harvester.js, click the orange button,
 # then window.__wf.runPlan() and wait until window.__wf.status.done
@@ -60,7 +60,7 @@ npx tsx scripts/x-extract.ts merge x-raw/2026-12-19/extract
 npm run data && git add data && git commit -m "data: X scan" && git push
 ```
 
-The nightly Claude scheduled task (`wf2027-x-scan`, about 03:10 JST) performs exactly these steps.
+The Claude scheduled task (`wf2027-x-scan`, every 12 hours, about 03:10 and 15:10 JST) performs exactly these steps.
 Its prompt pulls from GitHub and then follows `nightly-task.md`, so edit that file to change what a
 run does. It needs the Mac awake, Chrome open with the Claude extension, and
 `@TomCat_Chan` logged in on x.com.
