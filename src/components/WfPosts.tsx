@@ -8,7 +8,6 @@ import type { Exhibitor, WfPost } from "@/lib/types";
 import { XLogo } from "./BrandIcons";
 import { artistKindClass } from "./Badges";
 import { useI18n } from "./I18nProvider";
-import { Lightbox, type LightboxImage } from "./Lightbox";
 
 const kindClass: Record<WfPost["kind"], string> = {
   sale: "bg-brand-500 text-white",
@@ -18,20 +17,13 @@ const kindClass: Record<WfPost["kind"], string> = {
 };
 
 /** "What they will sell at WF2027": photo gallery + posts from the exhibitor's X account and the artists at its table. */
-export function WfPostsSection({ e, adult }: { e: Exhibitor; adult: boolean }) {
+export function WfPostsSection({ e, adult, onOpenImage }: { e: Exhibitor; adult: boolean; onOpenImage: (src: string, href?: string) => void }) {
   const { t, lang } = useI18n();
   const posts = useMemo(() => e.wfPosts ?? [], [e.wfPosts]);
-  const [open, setOpen] = useState<number | null>(null);
   // Posts by artists sold at this table (consignment, shared table, prototypes) carry the artist's name.
   const artistOf = useMemo(() => new Map((e.artists ?? []).flatMap((a) => (a.x ? [[a.x.toLowerCase(), a] as const] : []))), [e.artists]);
   const [reveal, setReveal] = useState(false);
-  const images: LightboxImage[] = useMemo(
-    () =>
-      posts.flatMap((p) =>
-        p.media.map((m) => ({ src: m, href: p.url, caption: p.text.length > 240 ? `${p.text.slice(0, 240)}…` : p.text })),
-      ),
-    [posts],
-  );
+  const images = useMemo(() => posts.flatMap((p) => p.media.map((m) => ({ src: m, href: p.url }))), [posts]);
   if (!posts.length) return null;
   const blur = (adult || posts.some((p) => p.sensitive)) && !reveal;
   const dateFmt = (iso: string) =>
@@ -66,8 +58,8 @@ export function WfPostsSection({ e, adult }: { e: Exhibitor; adult: boolean }) {
               <button
                 key={`${img.src}-${i}`}
                 type="button"
-                onClick={() => setOpen(i)}
-                className="group relative aspect-square overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800"
+                onClick={() => onOpenImage(img.src, img.href)}
+                className="group relative aspect-square cursor-zoom-in overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800"
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
@@ -128,15 +120,12 @@ export function WfPostsSection({ e, adult }: { e: Exhibitor; adult: boolean }) {
             <p className="line-clamp-[10] whitespace-pre-line text-zinc-700 dark:text-zinc-300">{p.text}</p>
             {p.media.length > 0 && (
               <div className="mt-2 flex gap-1.5 overflow-x-auto">
-                {p.media.map((m) => {
-                  const idx = images.findIndex((im) => im.src === m && im.href === p.url);
-                  return (
-                    <button key={m} type="button" onClick={() => setOpen(idx)} className="shrink-0 overflow-hidden rounded-lg">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={xImg(m, "small")} alt="" loading="lazy" referrerPolicy="no-referrer" className={`h-28 w-auto object-cover ${blur ? "blur-xl" : ""}`} />
-                    </button>
-                  );
-                })}
+                {p.media.map((m) => (
+                  <button key={m} type="button" onClick={() => onOpenImage(m, p.url)} className="shrink-0 cursor-zoom-in overflow-hidden rounded-lg">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={xImg(m, "small")} alt="" loading="lazy" referrerPolicy="no-referrer" className={`h-28 w-auto object-cover ${blur ? "blur-xl" : ""}`} />
+                  </button>
+                ))}
               </div>
             )}
             <a href={p.url} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 hover:underline">
@@ -145,7 +134,6 @@ export function WfPostsSection({ e, adult }: { e: Exhibitor; adult: boolean }) {
           </li>
         ))}
       </ul>
-      {open !== null && open >= 0 && <Lightbox images={images} index={open} onClose={() => setOpen(null)} />}
     </section>
   );
 }

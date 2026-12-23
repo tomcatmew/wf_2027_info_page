@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import {
   BellRing,
   CalendarDays,
@@ -32,6 +32,7 @@ import { BoothIcon, InstagramIcon, PixivIcon, XLogo, YoutubeIcon } from "./Brand
 import { Cover } from "./Cover";
 import { FavoriteButton } from "./FavoriteButton";
 import { useI18n } from "./I18nProvider";
+import { Lightbox, type LightboxImage } from "./Lightbox";
 import { XTimeline } from "./XTimeline";
 import { WfPostsSection } from "./WfPosts";
 
@@ -152,22 +153,54 @@ export function ExhibitorDetail({
   };
   const titles = e.titles ?? [];
   const pastImages = (e.past ?? []).filter((p) => p.image && p.image !== cover?.src);
+  // Every image of this exhibitor, so the viewer's arrows go through all of them: official, WF2027 posts, past events.
+  const gallery = useMemo<LightboxImage[]>(
+    () => [
+      ...(e.image ? [{ src: e.image, caption: e.name, sensitive: adult }] : []),
+      ...(e.wfPosts ?? []).flatMap((p) =>
+        p.media.map((m) => ({
+          src: m,
+          href: p.url,
+          caption: p.text.length > 240 ? `${p.text.slice(0, 240)}…` : p.text,
+          sensitive: adult || p.sensitive,
+        })),
+      ),
+      ...(e.past ?? []).flatMap((p) =>
+        p.image ? [{ src: p.image, caption: [eventLabel(p.event, lang), ...(p.titles ?? [])].join("\n"), sensitive: adult }] : [],
+      ),
+    ],
+    [e, adult, lang],
+  );
+  const [viewing, setViewing] = useState<number | null>(null);
+  const openImage = (src: string, href?: string) => {
+    const i = gallery.findIndex((g) => g.src === src && (!href || g.href === href));
+    if (i >= 0) setViewing(i);
+  };
+  const coverImage = cover?.kind === "product" ? e.thumb : cover?.kind === "avatar" ? undefined : cover;
 
   return (
     <article className={`grid gap-6 ${variant === "page" ? "lg:grid-cols-[minmax(0,420px)_1fr]" : "md:grid-cols-[minmax(0,360px)_1fr]"}`}>
       {/* Left column: images */}
       <div className="space-y-3">
         <div className="relative overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-100 dark:border-white/10 dark:bg-zinc-800">
-          <Cover
-            id={e.id}
-            name={e.name}
-            src={cover?.src}
-            zone={e.zone}
-            fit="contain"
-            priority
-            className="aspect-[5/4] w-full"
-            imgClassName={adult && !reveal ? "blur-xl" : ""}
-          />
+          <button
+            type="button"
+            disabled={!coverImage}
+            onClick={() => (adult && !reveal ? setReveal(true) : coverImage && openImage(coverImage.src))}
+            aria-label={e.name}
+            className="block w-full enabled:cursor-zoom-in"
+          >
+            <Cover
+              id={e.id}
+              name={e.name}
+              src={cover?.src}
+              zone={e.zone}
+              fit="contain"
+              priority
+              className="aspect-[5/4] w-full"
+              imgClassName={adult && !reveal ? "blur-xl" : ""}
+            />
+          </button>
           {adult && !reveal && cover && (
             <button type="button" onClick={() => setReveal(true)} className="btn-ghost absolute inset-x-0 bottom-3 mx-auto w-fit">
               <Eye className="size-4" /> 19+
@@ -187,10 +220,15 @@ export function ExhibitorDetail({
         {pastImages.length > 0 && (
           <div className="grid grid-cols-3 gap-2">
             {pastImages.map((p) => (
-              <a key={p.event} href={p.image} target="_blank" rel="noopener noreferrer" className="group relative overflow-hidden rounded-xl border border-zinc-200 dark:border-white/10">
+              <button
+                key={p.event}
+                type="button"
+                onClick={() => openImage(p.image!)}
+                className="group relative cursor-zoom-in overflow-hidden rounded-xl border border-zinc-200 dark:border-white/10"
+              >
                 <Cover id={`${e.id}-${p.event}`} name={e.name} src={p.image} className="aspect-[5/4]" imgClassName={adult && !reveal ? "blur-md" : ""} />
                 <span className="absolute bottom-1 left-1 rounded bg-black/60 px-1 text-[10px] font-semibold text-white">{p.event}</span>
-              </a>
+              </button>
             ))}
           </div>
         )}
@@ -233,7 +271,7 @@ export function ExhibitorDetail({
           </div>
         </header>
 
-        {e.wfPosts && e.wfPosts.length > 0 && <WfPostsSection e={e} adult={adult} />}
+        {e.wfPosts && e.wfPosts.length > 0 && <WfPostsSection e={e} adult={adult} onOpenImage={openImage} />}
 
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
           <Fact label={t("detail.booth")}>
@@ -511,6 +549,7 @@ export function ExhibitorDetail({
           </a>
         </div>
       </div>
+      {viewing !== null && <Lightbox images={gallery} index={viewing} onClose={() => setViewing(null)} />}
     </article>
   );
 }
