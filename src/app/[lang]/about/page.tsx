@@ -34,7 +34,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   const l: Locale = lang;
-  const { meta, exhibitors } = getPublicData();
+  const { exhibitors } = getPublicData();
   const active = exhibitors.filter((e) => !e.withdrawn);
   const n = (f: (e: (typeof active)[number]) => unknown) => active.filter(f).length.toLocaleString();
   const ja = l === "ja";
@@ -66,31 +66,11 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
       <Card icon={Database} title={ja ? "データの出どころ" : "Where the data comes from"}>
         <ul className="list-disc space-y-1.5 pl-5">
           <li>
-            {ja ? "公式ディーラーリスト（PDF）" : "The official dealer list (PDF)"} — <A href={OFFICIAL_SITE}>wonfes.jp</A>
-            {meta.listCreatedLabel ? ` (${meta.listCreatedLabel}${ja ? "作成" : ""})` : ""}.{" "}
-            {ja ? "ゾーン・出展日・出展内容・五十音順はここから。" : "Zones, days, exhibit types and the official (syllabary) order come from it."}
+            {ja ? "ワンダーフェスティバル公式サイト" : "The official Wonder Festival website"} (<A href={OFFICIAL_SITE}>wonfes.jp</A>)
           </li>
-          <li>
-            {ja
-              ? "公式ディーラー検索（ブース番号・出展画像・当日版権タイトル）— 2027年1月公開予定。"
-              : "The official dealer search (booth numbers, exhibit images, licensed titles) — to be published in January 2027."}
-          </li>
-          <li>
-            {ja
-              ? "過去のワンフェス（2026冬・2026夏）の公式アーカイブ：出展画像・ブース・版権タイトル。今回と内容が異なる場合があります。"
-              : "Official archives of past Wonder Festivals (2026 Winter & Summer): exhibit images, booths and licensed titles. This time may differ."}
-          </li>
-          <li>
-            {ja
-              ? "出展者のX・Webサイト：調査で確認したもの、利用者からの情報提供、X上で自動で見つけたアカウント、公式出展画像に印字されたアカウント（OCRで自動読み取り）。自動で見つけたもののうち、WFに関する投稿で出展者名を挙げているなどの裏付けがないものは「要確認」と表示しています。"
-              : "Exhibitors' X accounts and websites: researched and confirmed links, contributions from visitors, accounts found automatically on X, and handles printed on the official exhibit images (read automatically by OCR). Automatic finds without supporting evidence (such as a WF post naming the dealer) are marked “Needs confirmation”."}
-          </li>
-          <li>
-            {ja
-              ? "出展者のX（旧Twitter）投稿：WF2027冬に向けた頒布物の投稿（写真・価格・数量・当日版権）。頒布物の一覧と概要はAIが投稿から抽出しています（投稿時点の情報です）。"
-              : "Exhibitors' posts on X about items for sale at WF2027 Winter (photos, prices, quantities, licensed items). Item lists and summaries are extracted from the posts by AI (information as posted)."}
-          </li>
-          <li>{ja ? "公式サイトの新着情報。" : "Official news from the WF website."}</li>
+          <li>{ja ? "過去のワンフェスの公式アーカイブ" : "Official archives of past Wonder Festivals"}</li>
+          <li>{ja ? "出展者のX・Webサイト" : "Exhibitors' X accounts and websites"}</li>
+          <li>{ja ? "利用者からの情報提供" : "Information sent in by visitors"}</li>
         </ul>
       </Card>
 
