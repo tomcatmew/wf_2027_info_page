@@ -58,7 +58,7 @@ data/                    committed dataset (updated by the scans)
   ocr.json               OCR cache per official image
   x-accounts.json        exhibitor → X account (confidence, evidence)       ┐
   x-posts.json           exhibitor → WF2027 posts (text, photos, prices)     │ written by the local
-  x-items.json           post → AI-extracted items (name, price, quantity)   │ X scan
+  x-items.json           post → is it about WF2027 (wf), items, prices       │ X scan
   x-sells.json           exhibitor → "what they sell" summary (ja/en)        │
   x-artists.json         exhibitor → artists sold at its table (checked)     │
   x-busy.json            accounts that post too much to share an X search    │

@@ -3,7 +3,8 @@
  * into committed datasets:
  *   data/x-accounts.json  exhibitor id → matched X account (confidence + evidence)
  *   data/x-artists.json   exhibitor id → artists sold at its table (consignment, shared table, credited prototypes)
- *   data/x-posts.json     exhibitor id → WF2027-related posts (text, photos, prices, quantities), its artists' included
+ *   data/x-posts.json     exhibitor id → WF2027-related posts (text, photos, prices, quantities), its artists' included,
+ *                         and candidates the check in x-extract.ts has yet to judge (lib/relevance.ts)
  * and record UPDATED events for posts that are new since the previous run. Accounts that crowded others out of a
  * search are noted in data/x-busy.json; x-plan.ts searches them alone.
  *
@@ -14,6 +15,7 @@ import path from "node:path";
 import { ARTISTS_FILE, type AutoArtist, eventOf, eventRank, findArtists, loadAutoArtists, trustedAutoArtists } from "./lib/artists";
 import { fromHandles, HISTORY_SINCE, isCrowded, loadBusy, noteBusy, type SearchRecord } from "./lib/busy";
 import { matchKey, nameSimilarity } from "./lib/normalize";
+import { byWorth, dropRejected, isRejected, isShown, loadChecks, MAX_POSTS, namesWf } from "./lib/relevance";
 import { artistHandlesOf, curatedHandles, files, loadExhibitors, readJson, ROOT, writeJson, DATA_DIR, xHandlesOf } from "./lib/store";
 import type { ArtistKind, CuratedInfo, ExhibitorRecord, UpdateEvent } from "../src/lib/types";
 
@@ -26,7 +28,12 @@ const UPDATES_FILE = path.join(DATA_DIR, "x-updates.json");
 const SINCE = Date.parse("2026-10-01T00:00:00+09:00");
 /** Artist finds may come from a dealer's earlier lineups (WF2026 Winter on), labelled with their show. */
 const ARTIST_SINCE = Date.parse("2025-08-10T00:00:00+09:00");
-const MAX_POSTS = 12;
+/** Posts per exhibitor that wait for the check, on top of the MAX_POSTS judged ones… */
+const MAX_WAITING = 24;
+/** …of which so many may name neither WF nor a term used there: hardly any of these turn out to be about WF2027. */
+const MAX_WAITING_UNNAMED = 6;
+/** …and only recent ones: a history search would bring in months of shop news. */
+const UNNAMED_DAYS = 14;
 
 interface RawUser {
   id?: string;
@@ -118,9 +125,9 @@ const WF_MARK = /WF|ワンフェス|ワンダーフェス|wonfes|\d{1,2}-\d{1,2}
 export const WF_POST = /ワンフェス|ワンダーフェスティバル|wonder\s*festival|wonfes|#?WF\s*2027|WF27|#WF2027W|WF2027冬|冬ワンフェス|ワンフェス冬|当日版権|卓番|お品書き|おしながき/i;
 const SALE = /[¥￥]\s?\d|\d[\d,，]*\s?円|頒布|販売|新作|予約|限定|完成品|ガレージキット|レジンキット|キット|ソフビ|お品書き|おしながき|価格|値段|税込/;
 const LICENSE = /版権(?:許諾|申請|元)|当日版権|許諾/;
-/** Other conventions: a post about them (without mentioning WF) is not about WF2027. */
 /** Names Wonder Festival itself (卓番 / お品書き / 当日版権 alone are used at other shows too). */
 const WF_NAMED = /ワンフェス|ワンダーフェス|wonder\s*festival|wonfes|(?<![a-z])WF\s?20\d\d|WF2[67]|#WF|WF[冬夏]|[冬夏]WF/i;
+/** Other conventions: a post about them (without mentioning WF) is not about WF2027. */
 const OTHER_EVENT = /コミケ|コミックマーケット|C1\d\d|トレフェス|トレジャーフェスタ|TFO|デザフェス|デザインフェスタ|となモ|コミティア|スーフェス|スーパーフェスティバル|ホビラン|ホビーラウンド|AKガーデン|AKG|キャラホビ|ホビコン|ホビーコン|博麗|例大祭|即売会|オンリー|ゲムマ|ゲームマーケット|イベント限定|通販開始|BOOTH/i;
 const ANNOUNCE = /出展|当選|参加|卓番|ブース|ディーラー/;
 
@@ -267,7 +274,7 @@ function main() {
   // Only the author's own display name counts as evidence: a dealer name inside a post's text is
   // often a licensor, a friend's booth or a shared table, not the author.
   const keyed = exhibitors.map((e) => ({ e, key: matchKey(e.name) })).filter((x) => x.key.length >= 3);
-  const postEvidence = new Map<string, { handle: string; name: string; avatar?: string; userId?: string; url: string; inName: boolean }>();
+  const postEvidence = new Map<string, { handle: string; name: string; avatar?: string; userId?: string; url: string; inName: boolean; exact: boolean }>();
   // An artist sold at a table often names it in their display name ("CS3@左手工房"): that is not the dealer's account.
   const artistsBefore = loadAutoArtists();
   const artistTables = new Map<string, Set<string>>(); // artist handle (lowercase) → exhibitor ids
@@ -282,7 +289,10 @@ function main() {
     for (const { e, key } of keyed) {
       if (key.length <= 4 && matchKey(cleanDisplayName(u.name)) !== key) continue;
       if (!containsName(u.name, e.name) || artistTables.get(u.handle.toLowerCase())?.has(e.id)) continue;
-      if (!postEvidence.has(e.id)) postEvidence.set(e.id, { handle: u.handle, name: u.name, avatar: u.avatar, userId: u.id, url: `https://x.com/${u.handle}/status/${t.id}`, inName: true });
+      const exact = matchKey(cleanDisplayName(u.name)) === key;
+      const had = postEvidence.get(e.id);
+      if (!had || (exact && !had.exact))
+        postEvidence.set(e.id, { handle: u.handle, name: u.name, avatar: u.avatar, userId: u.id, url: `https://x.com/${u.handle}/status/${t.id}`, inName: true, exact });
     }
   }
 
@@ -306,7 +316,8 @@ function main() {
     let m: XAccountMatch | null = null;
     if (ta && pe && ta.handle.toLowerCase() === pe.handle.toLowerCase())
       m = { handle: ta.handle, name: ta.name, avatar: pe.avatar ?? ta.avatar, userId: ta.userId, confidence: "high", source: "both", score: ta.score, evidence: pe.url, matchedAt: nowIso };
-    else if (ta && ta.score >= 0.95)
+    // Of two accounts with the dealer's name, the one that posts about WF is the dealer's (ユキシロ, albERich).
+    else if (ta && ta.score >= 0.95 && !(pe?.exact && !wfAuthors.has(ta.handle.toLowerCase())))
       m = { handle: ta.handle, name: ta.name, avatar: ta.avatar, userId: ta.userId, confidence: "high", source: "typeahead", score: ta.score, matchedAt: nowIso };
     else if (pe && pe.inName)
       m = { handle: pe.handle, name: pe.name, avatar: pe.avatar, userId: pe.userId, confidence: "high", source: "post", score: 0.95, evidence: pe.url, matchedAt: nowIso };
@@ -322,6 +333,9 @@ function main() {
     }
     // Keep an earlier high-confidence match unless the new one is also high-confidence.
     if (prev && prev.confidence === "high" && m.confidence !== "high") continue;
+    // An account whose WF post showed it to be the dealer's stays: neither a namesake nor a second account of the
+    // circle that happened to post this time replaces it.
+    if (prev && (prev.source === "post" || prev.source === "both") && prev.handle.toLowerCase() !== m.handle.toLowerCase()) continue;
     if (!prev || prev.handle.toLowerCase() !== m.handle.toLowerCase() || prev.confidence !== m.confidence) added++;
     const same = prev && prev.handle === m.handle;
     accounts[e.id] = { ...m, matchedAt: same ? prev.matchedAt : nowIso, ...(same && prev.backfilled ? { backfilled: true } : {}), ...(same && prev.context ? { context: true } : {}) };
@@ -452,6 +466,13 @@ function main() {
   const namesTable = (text: string, e: ExhibitorRecord) => mentionsOf(text).some((h) => handlesOf(e).includes(h)) || containsName(text, e.name);
   const namesOtherTable = (text: string, e: ExhibitorRecord) => mentionsOf(text).some((h) => (owners.get(h) ?? []).some((id) => id !== e.id));
 
+  // Posts the check found to be about something else are neither kept nor collected again.
+  const checks = loadChecks();
+  const rejected = dropRejected(postsById, xUpdates, checks);
+  /** Candidates name WF or a term used there, or show something new or for sale. The check decides. */
+  const likelyWf = (t: { text: string }) => WF_POST.test(t.text) || namesWf(t.text);
+  const mayBeWf = (t: RawTweet) => likelyWf(t) || (t.media.length > 0 && SALE.test(t.text) && !OTHER_EVENT.test(t.text));
+
   let newPosts = 0;
   for (const e of exhibitors) {
     const hs = handlesOf(e);
@@ -462,41 +483,42 @@ function main() {
     const fresh: XPostRecord[] = [];
     for (const h of hs)
       for (const t of postsByHandle.get(h) ?? []) {
-        if (prevIds.has(t.id) || replyToOther(t)) continue;
-        const wf = WF_POST.test(t.text);
-        if (!wf && !(t.media.length && SALE.test(t.text) && !OTHER_EVENT.test(t.text))) continue;
+        if (prevIds.has(t.id) || replyToOther(t) || isRejected(t.id, checks) || !mayBeWf(t)) continue;
         fresh.push(toRecord(t, nowIso));
       }
     for (const a of artists)
       for (const t of postsByHandle.get(a.h) ?? []) {
-        if (prevIds.has(t.id) || replyToOther(t)) continue;
+        if (prevIds.has(t.id) || replyToOther(t) || isRejected(t.id, checks)) continue;
         const here = namesTable(t.text, e);
         // An artist with a table of its own, or sold at several tables: only posts that name this one.
         if ((owners.has(a.h) || (tablesOfArtist.get(a.h) ?? 0) > 1) && !here) continue;
         if (!here && namesOtherTable(t.text, e)) continue;
         const ok =
           a.kind === "shared"
-            ? WF_POST.test(t.text) || (t.media.length && SALE.test(t.text) && !OTHER_EVENT.test(t.text))
+            ? mayBeWf(t)
             : WF_NAMED.test(t.text) && !(OTHER_EVENT.test(t.text) && !/ワンフェス|ワンダーフェス|WF\s?2027/i.test(t.text));
         if (ok) fresh.push(toRecord(t, nowIso));
       }
     if (!fresh.length) continue;
-    const ownSet = new Set(hs);
-    const merged = [...fresh, ...prev]
-      .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
-      .filter((p, i, a) => a.findIndex((q) => q.id === p.id) === i)
-      // keep sale / license posts first when trimming, the exhibitor's own before its artists'
-      .sort((a, b) => rank(a) - rank(b) || Number(!ownSet.has(a.handle.toLowerCase())) - Number(!ownSet.has(b.handle.toLowerCase())) || b.createdAt.localeCompare(a.createdAt))
-      .slice(0, MAX_POSTS)
-      .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
-    postsById[e.id] = merged;
+    const all = [...fresh, ...prev].filter((p, i, a) => a.findIndex((q) => q.id === p.id) === i).sort(byWorth(checks, new Set(hs)));
+    // Posts not judged yet have places of their own: most will be rejected and must not push out good ones.
+    const waiting = all.filter((p) => checks[p.id]?.wf === undefined).sort((a, b) => Number(isShown(b, checks)) - Number(isShown(a, checks)));
+    // "新作です" can only be tied to WF2027 by another post of the exhibitor.
+    const unnamed = all.some((p) => isShown(p, checks)) ? waiting.filter((p) => !likelyWf(p) && Date.now() - Date.parse(p.createdAt) < UNNAMED_DAYS * 86_400_000).slice(0, MAX_WAITING_UNNAMED) : [];
+    const merged = [...all.filter((p) => checks[p.id]?.wf).slice(0, MAX_POSTS), ...[...waiting.filter(likelyWf), ...unnamed].slice(0, MAX_WAITING)].sort((a, b) =>
+      b.createdAt.localeCompare(a.createdAt),
+    );
+    if (merged.length) postsById[e.id] = merged;
+    else delete postsById[e.id];
     // Posts beyond the per-exhibitor cap come back as "fresh" on every run: count and label only those kept.
     const kept = new Set(merged.map((p) => p.id));
     const keptFresh = fresh.filter((p) => kept.has(p.id));
     newPosts += keptFresh.length;
-    // UPDATED label: posts published in the last 7 days that we had not seen before.
+    // UPDATED label: posts published in the last 7 days that we had not seen before, those naming WF first. The site
+    // leaves out entries whose post does not name WF until the check accepts it; the check removes rejected ones.
     const evs = (xUpdates[e.id] ??= []);
-    for (const p of keptFresh.filter((p) => Date.now() - Date.parse(p.createdAt) < 7 * 86_400_000).slice(0, 2)) {
+    const recent = keptFresh.filter((p) => Date.now() - Date.parse(p.createdAt) < 7 * 86_400_000);
+    for (const p of recent.sort((a, b) => Number(isShown(b, checks)) - Number(isShown(a, checks))).slice(0, 4)) {
       const snippet = p.text.replace(/\s+/g, " ").slice(0, 70);
       const label =
         p.kind === "sale"
@@ -518,15 +540,11 @@ function main() {
   console.log(
     `accounts: ${vals.length} matched (${vals.filter((v) => v.confidence === "high").length} high, ${vals.filter((v) => v.confidence === "medium").length} medium), ${added} new/changed, ${dropped} dropped`,
   );
-  console.log(`posts: ${newPosts} new WF posts, ${Object.keys(postsById).length} exhibitors with WF2027 posts`);
+  console.log(`posts: ${newPosts} new candidates, ${Object.keys(postsById).length} exhibitors with posts${rejected ? `; ${rejected} rejected posts removed` : ""}`);
   const allArtists = Object.values(xArtists).flat();
   console.log(
     `artists: ${artistsFound} new finds, ${allArtists.length} in all for ${Object.keys(xArtists).length} exhibitors (${allArtists.filter((a) => !a.judged).length} not checked yet)`,
   );
-}
-
-function rank(p: XPostRecord) {
-  return p.kind === "sale" ? 0 : p.kind === "license" ? 1 : p.kind === "announce" ? 2 : 3;
 }
 
 if (process.argv[1]?.replace(/\\/g, "/").endsWith("x-process.ts")) main();

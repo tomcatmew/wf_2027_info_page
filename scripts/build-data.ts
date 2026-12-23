@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import type { CuratedInfo, Exhibitor, PastAppearance, PublicData, WfPost, XPost } from "../src/lib/types";
 import { loadAutoArtists, shownAutoArtists } from "./lib/artists";
+import { byWorth, isShown, loadChecks, MAX_POSTS, postIdOf } from "./lib/relevance";
 import { DATA_DIR, loadCurated, loadExhibitors, loadMeta, loadNews, loadXState, readJson, ROOT, xHandlesOf } from "./lib/store";
 
 const exhibitors = loadExhibitors();
@@ -21,7 +22,7 @@ const xAccounts = readJson<Record<string, { handle: string; name: string; avatar
   {},
 );
 const xPosts = readJson<Record<string, WfPost[]>>(path.join(DATA_DIR, "x-posts.json"), {});
-const xItems = readJson<Record<string, { items?: WfPost["items"]; summary?: WfPost["summary"] }>>(path.join(DATA_DIR, "x-items.json"), {});
+const xItems = loadChecks();
 const xUpdates = readJson<Record<string, Exhibitor["updates"]>>(path.join(DATA_DIR, "x-updates.json"), {});
 const xSellsRaw = readJson<Record<string, { ja?: string; en?: string; posts?: string[] }>>(path.join(DATA_DIR, "x-sells.json"), {});
 const xSells = Object.fromEntries(Object.entries(xSellsRaw).map(([k, v]) => [k, { ja: v.ja, en: v.en }]));
@@ -57,13 +58,26 @@ function artistsOf(id: string, c: CuratedInfo, own: string[]): Exhibitor["artist
 }
 
 const KIND_RANK: Record<WfPost["kind"], number> = { sale: 0, license: 1, announce: 2, other: 3 };
-const WF_TEXT = /ワンフェス|ワンダーフェス|wonder\s*festival|wonfes|WF\s*2027|WF27|#WF|当日版権|卓番/i;
-function wfPostsOf(id: string): WfPost[] | undefined {
+/** The exhibitor's posts about WF2027 Winter; posts about anything else stay out (lib/relevance.ts). */
+function wfPostsOf(id: string, own: string[]): WfPost[] | undefined {
   const list = (xPosts[id] ?? [])
-    // The AI extractor found no WF2027 items and the text never mentions WF: another event / chit-chat.
-    .filter((p) => !(xItems[p.id] && !xItems[p.id].items?.length && !WF_TEXT.test(p.text)))
-    .map((p) => ({ ...p, text: p.text.length > 700 ? `${p.text.slice(0, 700)}…` : p.text, ...(xItems[p.id] ?? {}) }));
+    .filter((p) => isShown(p, xItems))
+    .sort(byWorth(xItems, new Set(own.map((h) => h.toLowerCase()))))
+    .slice(0, MAX_POSTS)
+    .map((p) => {
+      const { items, summary } = xItems[p.id] ?? {};
+      return { ...p, text: p.text.length > 700 ? `${p.text.slice(0, 700)}…` : p.text, ...(items ? { items } : {}), ...(summary ? { summary } : {}) };
+    });
   return list.length ? list.sort((a, b) => b.createdAt.localeCompare(a.createdAt)) : undefined;
+}
+const postText = new Map(Object.values(xPosts).flatMap((list) => list.map((p) => [p.id, p.text] as const)));
+/** Update-history entries from X, without those whose post is not about WF2027 Winter. */
+function xUpdatesOf(id: string): Exhibitor["updates"] {
+  return xUpdates[id]?.filter((u) => {
+    const post = postIdOf(u.url);
+    // A post that is no longer kept is known by the start of its text, quoted in the entry.
+    return !post || isShown({ id: post, text: postText.get(post) ?? u.summary?.ja?.replace(/^[^:]*:/, "") ?? "" }, xItems);
+  });
 }
 function thumbOf(posts?: WfPost[]): Exhibitor["thumb"] {
   const withMedia = (posts ?? []).filter((p) => p.media.length && !p.sensitive && p.kind !== "other");
@@ -200,7 +214,7 @@ const out: Exhibitor[] = exhibitors.map((e, rank) => {
   const handles = [...new Set([...curatedX, ...(xaConfirmed ? [xa.handle] : [])])];
   // Unconfirmed suggestions are shown only with some tie to the figure scene (see XAccountMatch.context).
   const unverified = [...(c.xUnverified ?? []), ...(xa && xa.confidence !== "high" && xa.context ? [xa.handle] : [])];
-  const wfPosts = wfPostsOf(e.id);
+  const wfPosts = wfPostsOf(e.id, handles);
   const states = handles.map((h) => xState[h.toLowerCase()]).filter(Boolean);
   const profile = states[0]?.profile;
   const posts: XPost[] = states
@@ -254,7 +268,7 @@ const out: Exhibitor[] = exhibitors.map((e, rank) => {
     thumb: thumbOf(wfPosts),
     sells: xSells[e.id],
     firstSeen: e.firstSeen,
-    ...mergedUpdates(e.updates, xUpdates[e.id], e.lastUpdated),
+    ...mergedUpdates(e.updates, xUpdatesOf(e.id), e.lastUpdated),
     withdrawn: e.withdrawn || undefined,
   };
   // Drop undefined keys to keep the payload small.

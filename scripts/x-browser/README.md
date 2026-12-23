@@ -28,7 +28,7 @@ How it works:
    search as cut short in `searches.jsonl` and skips the suggestion lookups (the list on screen could still
    belong to the previous name). After a reload, `runPlan()` resumes from `status.json`.
 4. `scripts/x-process.ts` matches accounts to exhibitors (name/handle scoring, WF booth tags in display
-   names, post evidence) and keeps each exhibitor's WF2027 posts → `data/x-accounts.json`,
+   names, post evidence) and collects each exhibitor's posts that may be about WF2027 → `data/x-accounts.json`,
    `data/x-posts.json`, `data/x-updates.json` (UPDATED labels). An account is "confirmed" (high) by an exact
    or distinctive name match or by a WF post that names the exhibitor; otherwise it is a suggestion (medium),
    shown on the site as "@handle?" only when something ties it to the figure scene (Japanese or WF-marked
@@ -40,8 +40,12 @@ How it works:
    naming a partner, 「@a さんとの合同卓」 or 「原型: @a」, or an artist naming the table they sell at, 「@host さんの卓で」)
    → `data/x-artists.json`, and keeps those artists' WF posts with the exhibitor's. Posts that reply to another
    account are not kept; a reply to one's own post (a thread) is.
-5. `scripts/x-extract.ts prep|merge` hands sale posts to an AI extractor (Claude) that lists the items with
-   price and quantity and writes a one-line "what they sell" summary → `data/x-items.json`, `data/x-sells.json`.
+5. `scripts/x-extract.ts prep|merge` hands every new post to an AI checker (Claude), which decides whether it is about
+   the exhibitor at WF2027 Winter (`wf`; the rules are in `nightly-task.md`, step 9 a), lists the items with price and
+   quantity and writes a one-line "what they sell" summary → `data/x-items.json`, `data/x-sells.json`. The keyword
+   filter of step 4 lets much else through (exhibitions, other shows, shop news): `merge` takes rejected posts and
+   their update-history entries out again, and x-process.ts never collects them a second time. Until a post is
+   judged, the site shows it only if it names Wonder Festival (`scripts/lib/relevance.ts`).
    It also hands over the artist finds not checked yet (`artists.json`): the checker confirms or rejects each one
    from its post (`artists-result.json`), and `merge` stores the verdicts in `data/x-artists.json`. Rejected finds
    are hidden on the site.

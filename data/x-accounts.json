@@ -7468,16 +7468,16 @@
     "backfilled": true
   },
   "6c4cc8ad3b": {
-    "handle": "shira_yukishiro",
+    "handle": "yukishiro202525",
     "name": "ユキシロ",
-    "avatar": "https://pbs.twimg.com/profile_images/1979157316151701505/d5VeZBxo_200x200.jpg",
-    "userId": "1388150323894571012",
+    "avatar": "https://pbs.twimg.com/profile_images/1989011152140136453/T06CJE1y_200x200.jpg",
+    "userId": "1887041986030690304",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/yukishiro202525/status/2118333755077415247",
+    "matchedAt": "2026-12-18T12:08:40.572Z",
+    "context": true
   },
   "6c4e9901b3": {
     "handle": "kaijueigakan",
@@ -9128,15 +9128,16 @@
     "backfilled": true
   },
   "823bad4bb7": {
-    "handle": "Alberic81399150",
-    "name": "Alberich",
-    "avatar": "https://pbs.twimg.com/profile_images/2105510588294057984/bYVnkj8w_200x200.jpg",
-    "userId": "1586172466128297984",
+    "handle": "alberichnui",
+    "name": "albERich",
+    "avatar": "https://pbs.twimg.com/profile_images/864090833720442880/nV5UAehb_200x200.jpg",
+    "userId": "864089891319160832",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/alberichnui/status/2131957962247946582",
+    "matchedAt": "2026-12-18T12:08:40.572Z",
+    "context": true
   },
   "824875cc56": {
     "handle": "bigonecraft",
