@@ -6190,5 +6190,19 @@
       "https://x.com/Yoshuan_shiopan/status/2133942918386012466",
       "https://x.com/shiopankobo"
     ]
+  },
+  "45d4fa92e2": {
+    "name": "両国女神造形所",
+    "x": [
+      "jouno_3228"
+    ],
+    "wfInfo": {
+      "ja": "WF2027冬の頒布予定：オリジナル作品1点と版権作品3点。",
+      "en": "Planned for WF2027 Winter: one original work and three licensed works."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://x.com/jouno_3228"
+    ]
   }
 }
