@@ -7,7 +7,11 @@ export const SITE_NAME = { ja: "WF2027冬 ナビ", en: "WF2027 Winter Navi" };
 /** Contact address shown on the site (About page, footer, correction links). */
 export const CONTACT_EMAIL = "tomchancat@gmail.com";
 /** Tip pages for the developer (About page): the OFUSE letter form and the Ko-fi page. */
-export const SUPPORT_LINKS = { ofuse: "https://ofuse.me/8fa99a1d/letter", kofi: "https://ko-fi.com/tomcatmew" };
+export const SUPPORT_LINKS = {
+  ofuse: "https://ofuse.me/8fa99a1d/letter",
+  ofuseProfile: "https://ofuse.me/8fa99a1d",
+  kofi: "https://ko-fi.com/tomcatmew",
+};
 /** Production URL (override with NEXT_PUBLIC_SITE_URL, e.g. for a custom domain). */
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://wf2027infopage.vercel.app").replace(/\/$/, "");
 export const OFFICIAL_SITE = "https://wonfes.jp/specialsite/";

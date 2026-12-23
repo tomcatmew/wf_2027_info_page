@@ -1,14 +1,14 @@
 "use client";
 
 import { type KeyboardEvent, type MouseEvent, useRef, useState } from "react";
-import { Coffee, ExternalLink, HandHeart, Loader2, Mail } from "lucide-react";
+import { Coffee, CreditCard, ExternalLink, HandHeart, Heart, JapaneseYen, Loader2, Mail, UserRoundCheck } from "lucide-react";
 import { SUPPORT_LINKS } from "@/lib/constants";
 import type { Locale } from "@/lib/types";
 
 type Service = "ofuse" | "kofi";
 const SERVICES = [
-  { id: "ofuse", name: "OFUSE", icon: Mail },
-  { id: "kofi", name: "Ko-fi", icon: Coffee },
+  { id: "ofuse", name: "OFUSE" },
+  { id: "kofi", name: "Ko-fi" },
 ] as const;
 
 /** Text that may only wrap between the given parts (Japanese has no spaces, so it would break mid-word). */
@@ -35,31 +35,87 @@ function openWindow(e: MouseEvent<HTMLAnchorElement>) {
   w.opener = null;
 }
 
+/** OFUSE's official icon, in the two colours it comes in (its guideline forbids recolouring it). */
+const OfuseIcon = ({ className }: { className: string }) => (
+  <>
+    {/* eslint-disable-next-line @next/next/no-img-element */}
+    <img src="/ofuse/icon-blue.svg" alt="" className={`${className} dark:hidden`} />
+    {/* eslint-disable-next-line @next/next/no-img-element */}
+    <img src="/ofuse/icon-white.svg" alt="" className={`${className} hidden dark:block`} />
+  </>
+);
+
 /**
- * OFUSE has no embeddable form: its own widget only opens a window, and its letter page pays through
- * Stripe's hosted checkout, which stays blank inside an iframe. So this panel opens the real form in a window.
+ * A small creator page in OFUSE's colours. OFUSE has no embeddable form: its own widget only opens a window,
+ * and its letter page pays through Stripe's hosted checkout, which stays blank inside an iframe. So the button
+ * opens the real form in a window.
+ *
+ * The logo and icon are unaltered files from https://ofuse.me/kit. Its guideline asks for a logo at least 90px
+ * wide with nothing within a letter gap of it, and for OFUSE not to be promoted for tipping (投げ銭): here it is
+ * a fan letter.
  */
 function OfusePanel({ ja }: { ja: boolean }) {
-  const facts = ja
-    ? ["100円から送れます", "会員登録なし（ゲスト）でもOK", "カード・Apple Pay・Google Pay"]
-    : ["From ¥100", "No sign-up needed (send as a guest)", "Card, Apple Pay, Google Pay"];
+  const facts = [
+    { icon: JapaneseYen, parts: ja ? ["100円から"] : ["From ¥100"] },
+    { icon: UserRoundCheck, parts: ja ? ["会員登録", "なしでOK"] : ["No sign\u2011up needed"] },
+    { icon: CreditCard, parts: ja ? ["カード・", "Apple Pay・", "Google Pay"] : ["Card, Apple\u00a0Pay, Google\u00a0Pay"] },
+  ];
   return (
-    <div className="mx-auto flex max-w-sm flex-col items-center gap-4 px-4 py-8 text-center">
-      <span className="grid size-16 place-items-center rounded-full bg-sky-500/10 text-sky-600 dark:text-sky-400">
-        <Mail className="size-7" />
-      </span>
-      <p className="font-bold">
-        <Phrases parts={ja ? ["メッセージを添えて、", "TomCat を応援できます"] : ["Send TomCat a tip with a message"]} />
-      </p>
-      <ul className="space-y-1 text-sm text-zinc-600 dark:text-zinc-300">
-        {facts.map((f) => (
-          <li key={f}>{f}</li>
-        ))}
-      </ul>
-      <a href={SUPPORT_LINKS.ofuse} target="_blank" rel="noopener noreferrer" onClick={openWindow} className="btn-primary w-full !py-3">
-        {ja ? "OFUSEで応援する" : "Support on OFUSE"} <ExternalLink className="size-3.5" />
-      </a>
-      {!ja && <p className="text-xs text-zinc-500 dark:text-zinc-400">The OFUSE form is in Japanese.</p>}
+    <div className="pb-6 text-center">
+      <div className="relative h-28 overflow-hidden bg-[#2882a7]">
+        <Mail className="absolute -bottom-5 left-4 size-20 -rotate-12 text-white/15" strokeWidth={1.25} aria-hidden />
+        <Heart className="absolute right-5 -bottom-3 size-16 rotate-12 text-white/15" strokeWidth={1.25} aria-hidden />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/ofuse/logo-white.svg" alt="OFUSE" className="absolute top-5 left-1/2 h-auto w-32 -translate-x-1/2" />
+      </div>
+      <div className="px-4 sm:px-8">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/tomcat.webp" alt="" width={96} height={96} className="relative mx-auto -mt-12 size-24 rounded-full ring-4 ring-white dark:ring-zinc-900" />
+        <p className="mt-2 text-xl font-extrabold">TomCat</p>
+        <p className="text-sm text-zinc-600 dark:text-zinc-300">{ja ? "このサイトの開発者" : "Developer of this website"}</p>
+        <a
+          href={SUPPORT_LINKS.ofuseProfile}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-2.5 inline-flex items-center gap-1.5 rounded-full border border-zinc-200 px-3 py-1 text-xs font-semibold text-zinc-600 transition hover:border-[#2882a7] dark:border-white/15 dark:text-zinc-300 dark:hover:border-white/50"
+        >
+          <OfuseIcon className="h-4 w-auto" /> {SUPPORT_LINKS.ofuseProfile.replace("https://", "")}
+        </a>
+
+        <div className="mt-5 overflow-hidden rounded-2xl border border-zinc-200 bg-[#eff2f4] dark:border-white/10 dark:bg-white/5">
+          <div
+            aria-hidden
+            className="h-2 bg-white dark:bg-zinc-200"
+            style={{ backgroundImage: "repeating-linear-gradient(-55deg, #2882a7 0 14px, transparent 14px 24px, #ef8493 24px 38px, transparent 38px 48px)" }}
+          />
+          <div className="space-y-4 p-5">
+            <p className="font-bold text-balance">
+              <Phrases parts={ja ? ["ファンレターで\u00a0", "TomCat を応援できます"] : ["Cheer TomCat on with a fan letter"]} />
+            </p>
+            <a
+              href={SUPPORT_LINKS.ofuse}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={openWindow}
+              className="mx-auto flex w-full max-w-xs items-center justify-center gap-2 rounded-full bg-[#237595] px-3 py-3.5 font-bold whitespace-nowrap text-white shadow-md shadow-[#237595]/25 transition hover:bg-[#1c627e] active:scale-[0.98]"
+            >
+              <Mail className="size-5" /> {ja ? "ファンレターを送る" : "Send a fan letter"} <ExternalLink className="size-3.5 opacity-80" />
+            </a>
+            {!ja && <p className="text-xs text-zinc-600 dark:text-zinc-400">The OFUSE form is in Japanese.</p>}
+          </div>
+        </div>
+
+        <ul className="mt-4 grid grid-cols-3 gap-2 text-xs font-semibold text-zinc-600 dark:text-zinc-300">
+          {facts.map((f) => (
+            <li key={f.parts[0]} className="flex flex-col items-center gap-1.5 text-balance">
+              <span className="grid size-9 place-items-center rounded-full bg-[#2882a7]/10 text-[#2882a7] dark:bg-white/10 dark:text-sky-300">
+                <f.icon className="size-4.5" />
+              </span>
+              <Phrases parts={f.parts} />
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   );
 }
@@ -145,7 +201,7 @@ export function SupportCard({ lang }: { lang: Locale }) {
                     : "text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white"
                 }`}
               >
-                <s.icon className="size-4" /> {s.name}
+                {s.id === "ofuse" ? <OfuseIcon className="h-5 w-auto" /> : <Coffee className="size-4" />} {s.name}
               </button>
             );
           })}
