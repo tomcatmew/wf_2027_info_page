@@ -29125,5 +29125,83 @@
       "ja": "1/35の16娘セットのタッカーブライン。カジノドライブも収録。",
       "en": "Tucker Bryne from the 1/35 16-girl set, which also includes Casino Drive."
     }
+  },
+  "2135981400046342608": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゼットン（円谷作品）",
+        "note": "ソフビ"
+      },
+      {
+        "name": "メフィラス（円谷作品）",
+        "note": "ソフビ"
+      }
+    ],
+    "summary": {
+      "ja": "円谷作品の新作は間に合わず版権申請を見送り。ソフビのゼットンとメフィラスは出す予定。",
+      "en": "No new Tsuburaya kit this time (no licence applied for), but the soft vinyl Zetton and Mephilas will be there."
+    }
+  },
+  "2135927555773637102": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの版権料の入金が完了。新作は出せそうとのこと。",
+      "en": "Licence fees for WF are paid, and the new work looks set to make it."
+    }
+  },
+  "2135712026907557931": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "参加は2日目の日曜日（2月14日）のみ。土曜日は不在。",
+      "en": "Taking part on day 2 only (Sunday, Feb 14); not there on Saturday."
+    }
+  },
+  "2135870566426947832": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027Wに2機の出品を目指し、1機目を制作中（機体名は未公表）。",
+      "en": "Aiming to bring two machines to WF2027W; the first is in progress (not named yet)."
+    }
+  },
+  "2135867627394486723": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027冬のブースでディスプレイに使うA1サイズのポスターが到着。",
+      "en": "The A1 poster for the booth display at WF2027 Winter has arrived."
+    }
+  },
+  "2135293976978825554": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ゴジラ映画を見に行く話で、WFには造形作業中と触れるのみ。",
+      "en": "About going to see a Godzilla film; WF is only mentioned as modelling work in progress."
+    }
+  },
+  "2135771404985680218": {
+    "wf": true,
+    "items": [
+      {
+        "name": "このは（忍者と殺し屋のふたりぐらし）",
+        "note": "再販・版権許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "「忍者と殺し屋のふたりぐらし」このはの再販が版権許諾され、WF2027冬に持参予定。",
+      "en": "The reissue of Konoha from \"A Ninja and an Assassin Under One Roof\" is licensed and coming to WF2027 Winter."
+    }
+  },
+  "2135860209180668210": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "転売対策サービスの紹介と感想で、出品内容の情報はなし。",
+      "en": "Shares a service against resellers; nothing about the exhibitor's own items."
+    }
   }
 }
