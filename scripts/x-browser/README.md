@@ -65,7 +65,9 @@ the run before, and about every second page was empty. Since 2026-12-24 (`script
 - Whatever has waited longest comes first. A visit that is skipped or cut short loses nothing.
 - At a human check, or when X refuses a request, the visit ends at once. After a check (`x-plan.ts --human-check`)
   `x-plan.ts` answers "SKIP" for 24 hours, then plans half the pages for three days. Only the user passes the check. To
-  end the rest early, take the last entry out of `checks` in `data/x-scan.json`.
+  end the rest early, take the last entry out of `checks` in `data/x-scan.json`. To let visits run for a while in spite of
+  the rest and the day's limit, at half the pages, set `"exception": { "given": "<now>", "until": "<time>" }` there; it
+  ends at that time or at the next check. Only when the user asks for it.
 
 If checks still come at this pace, lower `VISIT_PAGES` and `DAY_PAGES`. The scan does not disguise itself, and X can object
 to automated reading at any volume; the way X supports is its paid API (`X_BEARER_TOKEN`, `scripts/lib/x.ts`).

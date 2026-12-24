@@ -41,6 +41,11 @@ export interface ScanState {
   accounts: Times;
   /** Exhibitor id → last suggestion lookup. */
   lookups: Times;
+  /**
+   * The user's OK, given at `given`, to visit until `until` in spite of the rest and the day's limit, at half the pages.
+   * It ends at once when X shows another human check. Only ever set because the user asked for it.
+   */
+  exception?: { given: string; until: string };
 }
 
 export const SCAN_STATE_FILE = path.join(DATA_DIR, "x-scan.json");
@@ -76,6 +81,11 @@ export function pagesLastDay(now = Date.now(), root = path.join(ROOT, "x-raw")):
 export function visitBudget(state: ScanState, usedToday: number, now = Date.now()): { pages: number; note: string } {
   const last = state.checks.at(-1);
   const since = last ? (now - Date.parse(last)) / HOUR : Infinity;
+  const ok = state.exception;
+  if (ok && now >= Date.parse(ok.given) && now < Date.parse(ok.until) && !(last && Date.parse(last) >= Date.parse(ok.given))) {
+    const pages = Math.floor(VISIT_PAGES / 2);
+    return { pages, note: `${pages} pages, the user's exception until ${ok.until} to the rest and the day's limit; ${usedToday} read in the last day` };
+  }
   if (since < REST_HOURS) return { pages: 0, note: `resting until ${minute(Date.parse(last!) + REST_HOURS * HOUR)} after X's human check of ${last}` };
   const share = since < EASE_HOURS ? 0.5 : 1;
   const pages = Math.min(Math.floor(VISIT_PAGES * share), Math.floor(DAY_PAGES * share) - usedToday);
@@ -107,5 +117,5 @@ export function noteRun(state: ScanState, log: (SearchRecord & { at?: number })[
   }
   for (const l of lookups) if (l.ok) set(next.lookups, l.id, lookedAt);
   const sorted = (t: Times) => Object.fromEntries(Object.entries(t).sort((a, b) => a[0].localeCompare(b[0])));
-  return { checks: next.checks, topics: sorted(next.topics), accounts: sorted(next.accounts), lookups: sorted(next.lookups) };
+  return { checks: next.checks, ...(next.exception ? { exception: next.exception } : {}), topics: sorted(next.topics), accounts: sorted(next.accounts), lookups: sorted(next.lookups) };
 }
