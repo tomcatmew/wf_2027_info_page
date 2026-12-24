@@ -29444,5 +29444,124 @@
       "ja": "SILENT HILLの版権許諾を取得し、4点の価格を発表。",
       "en": "SILENT HILL licence granted; prices announced for four items."
     }
+  },
+  "2136033198467621279": {
+    "wf": true,
+    "items": [
+      {
+        "name": "メイドインアビス ナナチ（あみぐるみ）"
+      }
+    ],
+    "summary": {
+      "ja": "メイドインアビスのナナチのあみぐるみの許諾を取得し、WF2027冬に向けて量産中。",
+      "en": "Licence granted for the Nanachi (Made in Abyss) amigurumi; now being made in quantity for WF2027 Winter."
+    }
+  },
+  "2135664207550992682": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ドラマ「お前のほうからキスしてくれよ」グッズの予約受付終了の案内。",
+      "en": "Notice that pre-orders for goods of a TV drama are closing."
+    }
+  },
+  "2135661700107907418": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "「逆転裁判」コラボカフェ東京会場の後期メニューの案内。",
+      "en": "Notice about the later menu at the Ace Attorney collaboration cafe in Tokyo."
+    }
+  },
+  "2135661691530539278": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "「美遊」スイートデビルVer.フィギュアの通販予約開始の案内。",
+      "en": "Notice of online pre-orders for the Miyu Sweet Devil Ver. figure."
+    }
+  },
+  "2135571108627902927": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ミルキー☆サブウェイ×志摩スペイン村グッズの一般予約開始の案内。",
+      "en": "General pre-orders open for Milky Subway x Shima Spain Village goods."
+    }
+  },
+  "2135571104874029201": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "『雨森潤奈は湿度が高い』POP UP SHOP商品の一般予約開始の案内。",
+      "en": "General pre-orders open for pop-up shop goods of the Amamori Junna series."
+    }
+  },
+  "2135571099320713383": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "「けものティータイム」POP UP SHOP商品の一般予約開始の案内。",
+      "en": "General pre-orders open for Kemono Teatime pop-up shop goods."
+    }
+  },
+  "2135908926910767496": {
+    "wf": true,
+    "items": [
+      {
+        "name": "メガゾーン23 1/20 ガーランド・マニューバクラフト形態",
+        "note": "再販"
+      },
+      {
+        "name": "メガゾーン23 ビークルコレクション 1/43 フラッガDX",
+        "note": "パイロット追加リニューアル版"
+      }
+    ],
+    "summary": {
+      "ja": "許諾速報第3弾。メガゾーン23の1/20ガーランド（再販）と1/43フラッガDXのリニューアル版の許諾を取得し、許諾が全て出揃った。",
+      "en": "Third licence report: Megazone 23 1/20 Garland (reissue) and a renewed 1/43 Flagger DX with added pilot. All licences are now in."
+    }
+  },
+  "2135905139504615763": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WF事務局からの更新メールへの感想とお礼。",
+      "en": "Thanks to the WF office for an update email, with no details."
+    }
+  },
+  "2136061707080597612": {
+    "wf": true,
+    "items": [
+      {
+        "name": "変幻戦忍アスカ",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "変幻戦忍アスカの許諾を取得。再販キット。",
+      "en": "Licence granted for Hengen Sennin Asuka; the kit is a reissue."
+    }
+  },
+  "2136060793133375531": {
+    "wf": true,
+    "items": [
+      {
+        "name": "魔神竜バリオン",
+        "note": "連載初期〜最後期バージョンを組み替えで再現できるコンパチキット"
+      }
+    ],
+    "summary": {
+      "ja": "魔神竜バリオンの許諾を取得。組み替えで連載初期から最後期までのバージョンを再現できるキット。",
+      "en": "Licence granted for Majinryu Barion, a kit with swappable parts covering the early to final serialisation versions."
+    }
+  },
+  "2136017710215757949": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "スーフェス用かワンフェス用か未定のバリエーションを制作中という近況。",
+      "en": "Status update on making variations, undecided whether for Super Festival or Wonder Festival."
+    }
   }
 }

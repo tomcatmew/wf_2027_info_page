@@ -1034,8 +1034,8 @@
     "score": 0.95,
     "evidence": "https://x.com/paychine/status/2135554569707135222",
     "matchedAt": "2026-12-23T16:58:27.860Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "0e9c9be7e2": {
     "handle": "jyasinnmokkosu",
@@ -1047,8 +1047,8 @@
     "score": 0.95,
     "evidence": "https://x.com/jyasinnmokkosu/status/2135711140508479866",
     "matchedAt": "2026-12-23T16:58:27.860Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "0ea8537a86": {
     "handle": "SKULL_CUBE",
@@ -5426,8 +5426,8 @@
     "score": 0.95,
     "evidence": "https://x.com/arkhamfactory_A/status/2135711297010344231",
     "matchedAt": "2026-12-23T16:58:27.860Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "503fb955d8": {
     "handle": "takatinp",
@@ -14707,7 +14707,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/1X7mzaOBIkDeL82/status/2133949539702784477",
+    "evidence": "https://x.com/1X7mzaOBIkDeL82/status/2136061707080597612",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
