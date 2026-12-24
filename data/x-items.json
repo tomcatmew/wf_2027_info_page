@@ -29203,5 +29203,246 @@
       "ja": "転売対策サービスの紹介と感想で、出品内容の情報はなし。",
       "en": "Shares a service against resellers; nothing about the exhibitor's own items."
     }
+  },
+  "2128036177680961880": {
+    "wf": true,
+    "items": [
+      {
+        "name": "犬シリーズ（コーギー、ハスキー、チワワ、シュナウザー、ピットブル）"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス販売用の犬シリーズ5種の量産が完了。",
+      "en": "Finished producing the dog series for WF: Corgi, Husky, Chihuahua, Schnauzer and Pit Bull."
+    }
+  },
+  "2126963390505771387": {
+    "wf": true,
+    "items": [
+      {
+        "name": "アドヴィン（オルクセン王国史）"
+      }
+    ],
+    "summary": {
+      "ja": "アドヴィンのワンフェス販売用とサンプルの準備は完了、版権の本申請は回答待ち。",
+      "en": "Advin kits for WF and the samples are ready; still waiting for the answer to the final licence application."
+    }
+  },
+  "2122237113366360399": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ウルトラ怪獣イベントの版権申請を誤って取り下げたため、展示はできなくなった。",
+      "en": "The licence application for the Ultra Kaiju event at WF was withdrawn by mistake, so the planned display is off."
+    }
+  },
+  "2120075196308902308": {
+    "wf": true,
+    "items": [
+      {
+        "name": "オルクセンユニット01 グスタフ&ディネルース（オルクセン王国史）",
+        "note": "再販"
+      },
+      {
+        "name": "オルクセンユニット02 アドヴィン（オルクセン王国史）",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "2027年2月のワンフェスに向け、オルクセン王国史の再販と新作を本申請。",
+      "en": "Filed the final licence application for the February 2027 WF: a reissue and a new kit from Orcsen Oukokushi."
+    }
+  },
+  "2117960568804102288": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "引っ越しとワンフェス作品の制作で忙しいという近況。",
+      "en": "Small talk about being busy with moving house and WF work."
+    }
+  },
+  "2115367472627159217": {
+    "wf": true,
+    "items": [
+      {
+        "name": "アドヴィン（オルクセン王国史）",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "新作アドヴィンは版権の予備申請の回答待ちのまま量産開始。シーボーズの展示も予定（投稿時点）。",
+      "en": "Production of the new Advin kit has begun while the preliminary licence is pending; a Seabozu display was also planned at the time."
+    }
+  },
+  "2113202376517832951": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "来年2月の冬ワンフェスへの参加が確定。版権は申請中。",
+      "en": "Confirmed for WF in February 2027; the licence application is still pending."
+    }
+  },
+  "2109911735725339122": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "以前ワンフェスで買った他の作者のオリジナルメカを組み立てた話。",
+      "en": "About building another creator's original mecha bought at a past WF."
+    }
+  },
+  "2108916381601460458": {
+    "wf": true,
+    "items": [
+      {
+        "name": "アドヴィン（オルクセン王国史）"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス用のアドヴィンの白の色味を調整中。",
+      "en": "Repainting the Advin figure for WF to find the right shade of white."
+    }
+  },
+  "2136024101731103004": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "「逆転裁判」コラボカフェ東京会場の案内。",
+      "en": "Notice about the Ace Attorney collaboration café in Tokyo."
+    }
+  },
+  "2136024093266698280": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "パズドラ「アテナ」フィギュアの通販予約と新宿店での展示の案内。",
+      "en": "Online pre-orders and a shop display for the Puzzle & Dragons Athena figure."
+    }
+  },
+  "2136024089651208318": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "時崎狂三1/4フィギュアの通販の案内。",
+      "en": "Online sale of a 1/4 Kurumi Tokisaki figure."
+    }
+  },
+  "2136024081183187052": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "美遊1/4フィギュアの通販予約開始の案内。",
+      "en": "Online pre-orders open for a 1/4 Miyu figure."
+    }
+  },
+  "2136009524955996515": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "「入間くん if魔フィア」のドン・キホーテでの商品と特典の案内。",
+      "en": "Iruma-kun goods and a bonus card campaign at Don Quijote stores."
+    }
+  },
+  "2135933485777051726": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "美遊1/4フィギュアの通販予約開始の案内。",
+      "en": "Online pre-orders open for a 1/4 Miyu figure."
+    }
+  },
+  "2135943887122473004": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "アーマード・コア6の再現機体を紹介するYouTube動画。",
+      "en": "A YouTube short showing a recreated Armored Core VI machine in the game."
+    }
+  },
+  "2135550118610997295": {
+    "wf": true,
+    "items": [
+      {
+        "name": "零崎人識",
+        "price": "¥12,000",
+        "note": "再販、約14cm、フルカラー完成品、通販なし"
+      }
+    ],
+    "summary": {
+      "ja": "零崎人識（約14cm、完成品、12,000円）を両日再販。13日は11時、14日は10時から販売予定。",
+      "en": "Reissue of the finished Hitoshiki Zerozaki figure (about 14cm, ¥12,000) on both days, from 11:00 on the 13th and 10:00 on the 14th."
+    }
+  },
+  "2135664440016253212": {
+    "wf": true,
+    "items": [
+      {
+        "name": "まどか☆マギカ 美樹さやかのグリーフシード（ピューター鋳造）"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス当日版権の美樹さやかのグリーフシードをピューターで鋳造。",
+      "en": "Cast Sayaka Miki's Grief Seed in pewter, a one-day-licence item for WF."
+    }
+  },
+  "2132983726296711618": {
+    "wf": true,
+    "items": [
+      {
+        "name": "『Godzilla Minus Zero』の造形作品"
+      }
+    ],
+    "summary": {
+      "ja": "来年のWFに出す予定の『Godzilla Minus Zero』の造形が、納得できる完成度に近づいた。",
+      "en": "The Godzilla Minus Zero sculpt planned for next year's WF is reaching a satisfying finish, with painting still to come."
+    }
+  },
+  "2136024144076853618": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "DX超合金VF-31AXカイロスプラスの一般店頭での商品化の案内。",
+      "en": "Retail release news for the DX Chogokin VF-31AX Kairos Plus."
+    }
+  },
+  "2121627332997967927": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "別イベントとWFのスケジュールの違いについての感想。",
+      "en": "Thoughts on how another event's schedule differs from WF's."
+    }
+  },
+  "2113240707230253299": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "AKガーデン30の卓番と持ち込み予定の案内。",
+      "en": "Booth number and plans for AK Garden 30, another show."
+    }
+  },
+  "2135676243840467342": {
+    "wf": true,
+    "items": [
+      {
+        "name": "Fox Ending（SILENT HILL）",
+        "price": "¥5,000"
+      },
+      {
+        "name": "Shiromuku（SILENT HILL）",
+        "price": "¥30,000"
+      },
+      {
+        "name": "Heather（SILENT HILL）",
+        "price": "¥15,000"
+      },
+      {
+        "name": "Fukuro-Lady（SILENT HILL）",
+        "price": "¥20,000"
+      }
+    ],
+    "summary": {
+      "ja": "SILENT HILLの版権許諾を取得し、4点の価格を発表。",
+      "en": "SILENT HILL licence granted; prices announced for four items."
+    }
   }
 }

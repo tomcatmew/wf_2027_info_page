@@ -364,7 +364,8 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-24T06:42:43.661Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "028db5c64c": {
     "handle": "arsenalmokei",
@@ -507,8 +508,8 @@
     "source": "typeahead",
     "score": 0.85,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "0593d275ad": {
     "handle": "OreconYamamoto",
@@ -544,8 +545,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "05f4d193df": {
     "handle": "tbsSDGs",
@@ -628,7 +629,8 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-22T20:22:26.503Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "07ea729d4b": {
     "handle": "garage299",
@@ -899,7 +901,8 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-22T20:22:26.503Z"
+    "matchedAt": "2026-12-22T20:22:26.503Z",
+    "backfilled": true
   },
   "0ca90f943e": {
     "handle": "Wabin_Statue",
@@ -1031,7 +1034,8 @@
     "score": 0.95,
     "evidence": "https://x.com/paychine/status/2135554569707135222",
     "matchedAt": "2026-12-23T16:58:27.860Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "0e9c9be7e2": {
     "handle": "jyasinnmokkosu",
@@ -1043,7 +1047,8 @@
     "score": 0.95,
     "evidence": "https://x.com/jyasinnmokkosu/status/2135711140508479866",
     "matchedAt": "2026-12-23T16:58:27.860Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "0ea8537a86": {
     "handle": "SKULL_CUBE",
@@ -3422,7 +3427,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/momomi_momogre/status/2134165638159712663",
+    "evidence": "https://x.com/momomi_momogre/status/2135943887122473004",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -4549,7 +4554,8 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-22T20:22:26.503Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "41dc432e63": {
     "handle": "wsptjapan102",
@@ -5132,7 +5138,8 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-22T20:22:26.503Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "4c9246698e": {
     "handle": "textbelanjaan",
@@ -5419,7 +5426,8 @@
     "score": 0.95,
     "evidence": "https://x.com/arkhamfactory_A/status/2135711297010344231",
     "matchedAt": "2026-12-23T16:58:27.860Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "503fb955d8": {
     "handle": "takatinp",
@@ -5599,7 +5607,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/katou_koubou/status/2134637706965827849",
+    "evidence": "https://x.com/katou_koubou/status/2135664440016253212",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -7486,7 +7494,8 @@
     "score": 0.95,
     "evidence": "https://x.com/yukishiro202525/status/2118333755077415247",
     "matchedAt": "2026-12-18T12:08:40.572Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "6c4e9901b3": {
     "handle": "kaijueigakan",
@@ -8327,7 +8336,8 @@
     "source": "typeahead",
     "score": 1.0699999999999998,
     "matchedAt": "2026-12-23T16:58:27.860Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "78a811e66e": {
     "handle": "Plex_toy",
@@ -9157,7 +9167,8 @@
     "score": 0.95,
     "evidence": "https://x.com/alberichnui/status/2131957962247946582",
     "matchedAt": "2026-12-18T12:08:40.572Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "824875cc56": {
     "handle": "bigonecraft",
@@ -10250,7 +10261,8 @@
     "source": "typeahead",
     "score": 0.95,
     "matchedAt": "2026-12-23T16:58:27.860Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "90563bdc5a": {
     "handle": "Genrei_studio",
@@ -12488,7 +12500,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-23T16:58:27.860Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "afa7cf7343": {
     "handle": "musashi_mb",
@@ -12767,7 +12780,8 @@
     "score": 0.95,
     "evidence": "https://x.com/QINGHUAI5606/status/2128332709965730243",
     "matchedAt": "2026-12-22T20:22:26.503Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "b45829927d": {
     "handle": "ArtisanToy",
@@ -13305,7 +13319,8 @@
     "score": 0.95,
     "evidence": "https://x.com/keycapfk/status/2131744735685734504",
     "matchedAt": "2026-12-22T20:22:26.503Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "bdd811da67": {
     "handle": "pppppndsaaaaan",
@@ -13912,7 +13927,8 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-23T16:58:27.860Z"
+    "matchedAt": "2026-12-23T16:58:27.860Z",
+    "backfilled": true
   },
   "c8a9e99e85": {
     "handle": "StudioSalford",
@@ -14595,7 +14611,8 @@
     "source": "typeahead",
     "score": 0.95,
     "matchedAt": "2026-12-22T20:22:26.503Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "d298457791": {
     "handle": "factory",
@@ -15438,7 +15455,8 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-22T20:22:26.503Z"
+    "matchedAt": "2026-12-22T20:22:26.503Z",
+    "backfilled": true
   },
   "df42b83133": {
     "handle": "wandashop_S",
@@ -17810,7 +17828,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/votorakichi/status/2128602733162983483",
+    "evidence": "https://x.com/votorakichi/status/2135676243840467342",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true
   },
