@@ -13,9 +13,9 @@ How it works:
    - searches for posts about artists sold at a dealer's table (委託, 合同卓, 間借り, 「〇〇さんの卓で」, 「〇〇から発売」…),
    - `(from:a OR from:b …) (ワンフェス OR 頒布 OR 新作 OR 円 …) since:` searches covering every known exhibitor account and
      the artists at their tables, 16 accounts to a search. A new account is first searched for everything since October
-     (its history: `backfilled` in `data/x-accounts.json`, or `data/x-backfill.json`), after that for the last three
-     days. Accounts listed in `data/x-redo.json` get their history searched once more, in that order, after the new
-     ones. All this takes about 200 pages a night; the rest waits for the next night,
+     (its history: `backfilled` in `data/x-accounts.json`, or `data/x-backfill.json`), after that once a day for what
+     is new. Accounts listed in `data/x-redo.json` get their history searched once more, in that order, after the new
+     ones. History searches get the pages that recent posts leave over,
    - searches of their own for accounts that fill the ones they share (`data/x-busy.json`): magazines, makers, and
      accounts named like "…@次はWF", because X matches the keywords against display names too and returns every post
      they make. A search for a single account also returns its reposts, so these leave them out.
@@ -23,7 +23,7 @@ How it works:
    connections to localhost, so the page talks to a small popup window on `127.0.0.1:8787`).
 3. `scripts/x-browser/harvester.js` is injected into an x.com tab. It does not call X's API itself — it
    drives X's own web app (search box, in-app search navigation, scrolling) and captures the responses,
-   pacing itself under X's search limit (50 searches / 15 min). Keep the tab in the foreground: in a
+   one result page every 25 seconds (X allows 50 in 15 minutes). Keep the tab in the foreground: in a
    background tab X loads only the first page of each search, so the harvester keeps that page, notes the
    search as cut short in `searches.jsonl` and skips the suggestion lookups (the list on screen could still
    belong to the previous name). After a reload, `runPlan()` resumes from `status.json`.
@@ -34,7 +34,7 @@ How it works:
    shown on the site as "@handle?" only when something ties it to the figure scene (Japanese or WF-marked
    display name, or posts found by the keyword searches). A short name that is only part of the exhibitor's
    name ("28" in "モンスターメーカー 28") is not a match. Accounts whose history search was cut short are
-   searched again the next night, and so are those in a shared history search that stopped at its page limit
+   searched again in the next visits, and so are those in a shared history search that stopped at its page limit
    with posts still coming (`more` in `searches.jsonl`). The accounts that filled it go into `data/x-busy.json`
    and are searched alone for the next 14 days. Finished accounts leave `data/x-redo.json`. It also reads the posts for artists sold at an exhibitor's table (the exhibitor
    naming a partner, 「@a さんとの合同卓」 or 「原型: @a」, or an artist naming the table they sell at, 「@host さんの卓で」)
@@ -51,10 +51,29 @@ How it works:
    are hidden on the site.
 6. `npm run data` + commit + push → Vercel redeploys.
 
+## How much it reads
+
+X stopped the scan with a "Verify you are human" page on 2026-12-22 and 2026-12-24, both times after 700 to 800 result
+pages in 24 hours, read at X's limit for hours on end. Much of that was waste: up to 78% of a run's posts had been read by
+the run before, and about every second page was empty. Since 2026-12-24 (`scripts/lib/pace.ts`):
+
+- Six small visits a day instead of two long runs: at most 30 pages each (a search that has started is finished, so
+  sometimes a few more), about 180 a day, never near X's own limit.
+- Each post is read from X once. `data/x-scan.json` notes when every account, event search and suggestion lookup was last
+  read; a search stops at posts already read, or at a short page. `x-process.ts` takes the posts of the last three days
+  from the earlier runs in `x-raw/`, so keep those folders for a few days.
+- Whatever has waited longest comes first. A visit that is skipped or cut short loses nothing.
+- At a human check, or when X refuses a request, the visit ends at once. After a check (`x-plan.ts --human-check`)
+  `x-plan.ts` answers "SKIP" for 24 hours, then plans half the pages for three days. Only the user passes the check. To
+  end the rest early, take the last entry out of `checks` in `data/x-scan.json`.
+
+If checks still come at this pace, lower `VISIT_PAGES` and `DAY_PAGES`. The scan does not disguise itself, and X can object
+to automated reading at any volume; the way X supports is its paid API (`X_BEARER_TOKEN`, `scripts/lib/x.ts`).
+
 ## Run it manually
 
 ```bash
-npx tsx scripts/x-plan.ts --daily          # prints the run dir, e.g. x-raw/2026-12-19 (-2 for a second run that day)
+npx tsx scripts/x-plan.ts --daily          # prints the run dir, e.g. x-raw/2026-12-19 (-2 for a second run that day), or SKIP
 node scripts/x-browser/receiver.mjs x-raw/2026-12-19
 # in Chrome (x.com, logged in as @TomCat_Chan): run harvester.js, click the orange button,
 # then window.__wf.runPlan() and wait until window.__wf.status.done
@@ -64,7 +83,7 @@ npx tsx scripts/x-extract.ts merge x-raw/2026-12-19/extract
 npm run data && git add data && git commit -m "data: X scan" && git push
 ```
 
-The Claude scheduled task (`wf2027-x-scan`, every 12 hours, about 03:10 and 15:10 JST) performs exactly these steps.
+The Claude scheduled task (`wf2027-x-scan`, every 4 hours from about 03:10 JST) performs exactly these steps.
 Its prompt pulls from GitHub and then follows `nightly-task.md`, so edit that file to change what a
 run does. It needs the Mac awake, Chrome open with the Claude extension, and
 `@TomCat_Chan` logged in on x.com.

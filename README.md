@@ -23,7 +23,7 @@ An unofficial, bilingual (日本語 / English) guide to **every exhibitor at Won
 - **Nightly scan** (GitHub Actions, 03:00 JST) that refreshes everything and commits the data; Vercel redeploys on push.
 - **X (Twitter) sale info**: each exhibitor's X account is found on x.com (search-box suggestions + WF booth tags in display
   names + post evidence), and their WF2027 posts — items, photos, prices, quantities, 当日版権 approvals — are collected
-  twice a day. The latest sale photo becomes the card thumbnail; the detail view shows every photo, the posts and an AI-extracted
+  once a day per account, in small visits every 4 hours. The latest sale photo becomes the card thumbnail; the detail view shows every photo, the posts and an AI-extracted
   item list (name / price / quantity) with a one-line "what they sell" summary in Japanese and English.
   See [scripts/x-browser/README.md](scripts/x-browser/README.md).
 - **Artists at a table** (原型師・委託・合同卓): when a dealer sells other creators' works (prototypes it produces,
@@ -40,7 +40,7 @@ An unofficial, bilingual (日本語 / English) guide to **every exhibitor at Won
 | Official archives (WF2026 Winter / Summer) | past booth, image, licensed titles for 1,931 exhibitors | `scripts/import-past.ts` |
 | Official news (WordPress REST API) | latest official news on the home page | `scripts/lib/official.ts` |
 | Exhibitor websites | new posts via RSS/Atom (robots.txt respected) | `scripts/lib/web.ts` |
-| X (Twitter) — browser harvest | exhibitor accounts, WF2027 sale posts, photos, prices, quantities | `scripts/x-browser/*` + `scripts/x-process.ts` + `scripts/x-extract.ts`, run every 12 hours by a local Claude scheduled task in Chrome with a dedicated X account |
+| X (Twitter) — browser harvest | exhibitor accounts, WF2027 sale posts, photos, prices, quantities | `scripts/x-browser/*` + `scripts/x-process.ts` + `scripts/x-extract.ts`, run every 4 hours by a local Claude scheduled task in Chrome with a dedicated X account |
 | X (Twitter) — API (optional) | profile + WF-related posts | `scripts/lib/x.ts` — official X API (`X_BEARER_TOKEN`) or your own RSS bridge (`X_RSS_URL_TEMPLATE`) in GitHub Actions |
 | OCR of the official exhibitor images | X handles / URLs printed on the circle cuts (shown as unverified) | `scripts/ocr-images.ts` (tesseract.js, cached in `data/ocr.json`) |
 | Research & contributions | confirmed X accounts, websites, descriptions | `data/curated.json` (edit by PR or via the issue form) |

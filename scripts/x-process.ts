@@ -8,6 +8,8 @@
  * and record UPDATED events for posts that are new since the previous run. Accounts that crowded others out of a
  * search are noted in data/x-busy.json; x-plan.ts searches them alone.
  *
+ * What was searched when goes into data/x-scan.json, so that x-plan.ts asks X for each post only once (lib/pace.ts).
+ *
  *   npx tsx scripts/x-process.ts [rawDir]      (default: ./x-raw)
  */
 import fs from "node:fs";
@@ -16,6 +18,7 @@ import { ARTISTS_FILE, type AutoArtist, eventOf, eventRank, findArtists, loadAut
 import { fromHandles, HISTORY_SINCE, isCrowded, loadBusy, noteBusy, type SearchRecord } from "./lib/busy";
 import { matchKey, nameSimilarity } from "./lib/normalize";
 import { byWorth, dropRejected, isRejected, isShown, loadChecks, MAX_POSTS, namesWf } from "./lib/relevance";
+import { loadScanState, noteRun, SCAN_STATE_FILE } from "./lib/pace";
 import { artistHandlesOf, curatedHandles, files, loadExhibitors, readJson, ROOT, writeJson, DATA_DIR, xHandlesOf } from "./lib/store";
 import type { ArtistKind, CuratedInfo, ExhibitorRecord, UpdateEvent } from "../src/lib/types";
 
@@ -237,6 +240,24 @@ function toRecord(t: RawTweet, nowIso: string): XPostRecord {
   };
 }
 
+/**
+ * Posts of the last three days that the scan's other runs found. A visit reads only what is new, but matching an
+ * account or an artist takes the posts around it too: they are read again from disk, not from X.
+ */
+function recentPosts(raw: string): RawTweet[] {
+  const root = path.join(ROOT, "x-raw");
+  const DATED = /^\d{4}-\d\d-\d\d(?!\d)/;
+  const day = path.dirname(raw) === root && path.basename(raw).match(DATED)?.[0];
+  if (!day) return []; // a run made by hand stands alone
+  const from = Date.parse(day) - 3 * 86_400_000;
+  return fs
+    .readdirSync(root)
+    .filter((d) => d !== path.basename(raw) && DATED.test(d) && Date.parse(d.slice(0, 10)) >= from && d.slice(0, 10) <= day)
+    .flatMap((d) => readJsonl<{ tweets?: RawTweet[] }>(path.join(root, d, "search.jsonl")))
+    .flatMap((p) => p.tweets ?? [])
+    .filter((t) => Date.parse(t.createdAt) >= from);
+}
+
 // ---------- main ----------
 function main() {
   const nowIso = new Date().toISOString();
@@ -250,8 +271,9 @@ function main() {
   const typeahead = readJsonl<TypeaheadRec>(path.join(RAW, "typeahead.jsonl"));
   const pages = readJsonl<{ tag: string; query: string; tweets: RawTweet[] }>(path.join(RAW, "search.jsonl"));
   const tweets = new Map<string, RawTweet>();
-  for (const p of pages) for (const t of p.tweets ?? []) if (t?.user?.handle && !t.rt) tweets.set(t.id, t);
-  console.log(`raw: ${typeahead.length} typeahead records, ${tweets.size} unique posts from ${pages.length} pages`);
+  const earlier = recentPosts(RAW);
+  for (const t of [...earlier, ...pages.flatMap((p) => p.tweets ?? [])]) if (t?.user?.handle && !t.rt) tweets.set(t.id, t);
+  console.log(`raw: ${typeahead.length} typeahead records, ${tweets.size} unique posts from ${pages.length} pages, with those of the last three days`);
 
   // 1) Candidates from typeahead.
   // Accounts that posted about WF2027 (in any harvested search) get a boost.
@@ -349,7 +371,7 @@ function main() {
   // Mark accounts whose full history (since October) was searched in this raw data. Searches the harvester
   // had to cut short (background tab, rate limits: searches.jsonl) do not count, nor do shared searches that busy
   // accounts filled up; the next run repeats them.
-  const searchLog = readJsonl<SearchRecord>(path.join(RAW, "searches.jsonl"));
+  const searchLog = readJsonl<SearchRecord & { at?: number }>(path.join(RAW, "searches.jsonl"));
   const completed = new Set(searchLog.filter((r) => !r.stalled && !isCrowded(r)).map((r) => r.query));
   const cutShort = new Set(searchLog.filter((r) => !completed.has(r.query)).map((r) => r.query));
   const backfilledHandles = new Set<string>();
@@ -371,6 +393,8 @@ function main() {
     writeJson(files.xRedo, left);
     console.log(`queue: ${left.length} of ${redo.length} accounts still to be searched again`);
   }
+  const taFile = path.join(RAW, "typeahead.jsonl");
+  writeJson(SCAN_STATE_FILE, noteRun(loadScanState(), searchLog, typeahead, fs.existsSync(taFile) ? fs.statSync(taFile).mtimeMs : 0));
   const busy = noteBusy(loadBusy(), searchLog, pages);
   writeJson(files.xBusy, busy);
   console.log(`searches: ${searchLog.filter(isCrowded).length} filled up by busy accounts; ${Object.keys(busy).length} accounts are searched alone`);

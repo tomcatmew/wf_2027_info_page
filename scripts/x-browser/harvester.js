@@ -10,6 +10,10 @@
 //   3. window.__wf.runPlan()            // reads plan.json from the receiver and runs it (resumes an interrupted run)
 //   4. poll JSON.stringify(window.__wf.status) until status.done
 //
+// It reads slowly (plan.gapMs between two result pages) and stops for good once it has read plan.budget pages
+// (scripts/lib/pace.ts), at a human check, or when X refuses a search: status.ended says which. The next visit goes on
+// with what is left.
+//
 // Keep the tab in the foreground: X only issues suggestion requests and loads more results while visible.
 // In a background tab it still runs: it takes the first page of each search and records the search as cut
 // short (searches.jsonl), so x-process.ts does not count it as a full history search.
@@ -54,7 +58,10 @@
     const h = av && av.getAttribute('data-testid').slice('UserAvatar-Container-'.length);
     return /^[A-Za-z0-9_]{1,15}$/.test(h || '') ? h : null;
   };
+  // Ends the visit: nothing more is asked of X.
+  W.end = (why) => { W.status.ended = W.status.ended || why; W.status.running = false; };
   W.guard = () => {
+    if (location.pathname.startsWith('/account/access')) { W.end('human check'); return false; }
     const a = W.account();
     if (a && a !== ALLOWED) {
       W.status.stopped = 'wrong account: ' + a;
@@ -233,6 +240,8 @@
         if (resp && resp.status === 200) {
           users = ((resp.json && resp.json.users) || []).map((u) => ({ h: u.screen_name, n: u.name, id: u.id_str, v: !!(u.verified || u.is_blue_verified || u.ext_is_blue_verified), img: (u.profile_image_url_https || '').replace('_normal', '_200x200') }));
           ok = true;
+        } else if (resp && resp.status !== 200 && st.budget) {
+          W.end('X answered a lookup with ' + resp.status);
         } else if (resp && resp.status !== 200) {
           st.pauses = (st.pauses || 0) + 1; flush(); await W.sleep(180000);
         } else {
@@ -240,10 +249,11 @@
           if (input && input.value === d.q) { users = W.readTypeaheadDom(); ok = true; }
         }
       }
+      if (st.ended) break;
       batch.push({ id: d.id, q: d.q, ok, users: (users || []).slice(0, 8) });
       st.taDone = i + 1;
       if (batch.length >= 25) flush();
-      await W.sleep(200);
+      await W.sleep(2000);
     }
     flush();
   };
@@ -254,16 +264,28 @@
       if (ms > 0) { st.waitingUntil = Date.now() + ms; await W.sleep(ms); st.waitingUntil = null; }
     }
   };
-  W.harvest = async (query, maxPages, tag, st) => {
+  // Waits until the next result page may be asked for.
+  W.pace = async (st) => {
+    const ms = (W.nextPageAt || 0) - Date.now();
+    if (ms > 0) await W.sleep(ms);
+    W.nextPageAt = Date.now() + (st.gapMs || 2000);
+  };
+  // `until`: posts before this time have been read by an earlier visit (0: none have). Only searches for recent posts
+  // have it, and they also end at a short page: in 400 of them nothing ever came after one. An empty first page does not
+  // count, X sometimes sends one before the results. History searches (no `until`) do have short pages in the middle.
+  W.harvest = async (query, maxPages, tag, st, until) => {
     const seen = new Set();
-    let pages = 0, last = 0, empty = 0, retries = 0, stalled = false;
+    let pages = 0, last = 0, empty = 0, retries = 0, stalled = false, complete = false;
     const open = () => { W.inbox.length = 0; W.go('/search?q=' + encodeURIComponent(query) + '&src=typed_query&f=live'); };
     await W.rlWait(st);
+    await W.pace(st);
     if (!W.guard()) return { query, stopped: true };
     open();
     const want = (x) => x.op === 'SearchTimeline' && !x.used && x.vars && x.vars.rawQuery === query;
     while (pages < maxPages && st.running) {
       let resp = await W.waitEvent(want, 15000);
+      // No answer because the page turned into a human check: leave it alone.
+      if (!resp && !W.guard()) { stalled = true; break; }
       for (let k = 0; !resp && k < 3 && document.visibilityState !== 'hidden'; k++) {
         window.scrollBy(0, -400); await W.sleep(300);
         window.scrollTo(0, document.body.scrollHeight);
@@ -272,6 +294,12 @@
       // No answer: the first page never came, or more results could not load in a hidden tab.
       if (!resp) { if (!pages || document.visibilityState === 'hidden') stalled = true; break; }
       resp.used = true;
+      // A small visit never needs to push: when X refuses a search, it ends.
+      if (resp.status !== 200 && (st.budget || resp.status !== 429)) {
+        stalled = true;
+        if (st.budget || resp.status === 401 || resp.status === 403) W.end('X answered a search with ' + resp.status);
+        break;
+      }
       if (resp.status === 429) {
         // Rate limited: wait for the window to reset, then reload the same search (X does not retry after an error).
         st.r429 = (st.r429 || 0) + 1;
@@ -290,23 +318,27 @@
       pages++; st.pages = (st.pages || 0) + 1; st.tweets = (st.tweets || 0) + fresh.length;
       last = fresh.length;
       empty = last ? 0 : empty + 1;
-      if (empty >= 2 || !p.bottom || pages >= maxPages) break;
+      if (until !== undefined) {
+        const oldest = Math.min(...p.tweets.map((t) => Date.parse(t.createdAt)).filter((t) => t > 0));
+        complete = p.tweets.length > 0 && (p.tweets.length < 15 || oldest < until);
+      }
+      if (complete || empty >= 2 || !p.bottom || pages >= maxPages) break;
       // A hidden tab does not load more results on scroll: keep the first page and note the search as cut short.
       if (document.visibilityState === 'hidden') { stalled = true; break; }
-      if (!W.guard()) break;
       await W.rlWait(st);
-      await W.sleep(1800 + Math.random() * 1200);
+      await W.pace(st);
+      if (!W.guard()) { stalled = true; break; }
       window.scrollTo(0, document.body.scrollHeight);
     }
     if (stalled) st.stalled = (st.stalled || 0) + 1;
     // Stopped by the page limit with posts still coming (a page holds about 20): older posts were not read.
-    const more = pages >= maxPages && last >= 10;
+    const more = !complete && pages >= maxPages && last >= 10;
     if (more) st.full = (st.full || 0) + 1;
     W.send('searches', { query, tag, pages, tweets: seen.size, stalled, more, at: Date.now() }, true);
     return { query, pages, tweets: seen.size, stalled, more };
   };
 
-  /** Run plan.json (served by the receiver): { typeahead: [{id,q}], searches: [[query, maxPages, tag]] }.
+  /** Run plan.json (served by the receiver): { budget?, gapMs?, typeahead: [{id,q}], searches: [[query, maxPages, tag, until?]] }.
    *  status.json is saved after every search, so after a page reload (or Chrome putting the tab to sleep)
    *  runPlan() resumes an unfinished run where it stopped; runPlan(n) starts at search n, runPlan(0) from the top. */
   W.runPlan = async (from) => {
@@ -315,24 +347,27 @@
     if (W.account() !== ALLOWED) { W.status = { done: true, stopped: 'account is not @' + ALLOWED + ': ' + W.account() }; return W.status.stopped; }
     const plan = await W.get('plan.json');
     if (!plan) { W.status = { done: true, error: 'no plan.json from receiver' }; return W.status.error; }
+    let read = 0; // pages this visit had read before a page reload
     if (from === undefined) {
       const prev = await W.get('status.json');
       from = prev && !prev.done && prev.searchDone > 0 ? prev.searchDone : 0;
+      if (from) read = prev.pages || 0;
     }
     const typeahead = from > 0 ? [] : plan.typeahead || [];
     const searches = plan.searches || [];
-    const st = (W.status = { running: true, done: false, startedAt: Date.now(), account: W.account(), taTotal: typeahead.length, taDone: 0, searchTotal: searches.length, searchDone: from, pages: 0, tweets: 0 });
+    const st = (W.status = { running: true, done: false, startedAt: Date.now(), account: W.account(), taTotal: typeahead.length, taDone: 0, searchTotal: searches.length, searchDone: from, pages: read, tweets: 0, budget: plan.budget, gapMs: plan.gapMs });
     (async () => {
       try {
         if (!W.guard()) return;
         await W.runTypeahead(typeahead, st);
-        for (const [q, max, tag] of searches.slice(from)) {
+        for (const [q, max, tag, until] of searches.slice(from)) {
+          if (st.budget && st.pages >= st.budget) { W.end('page budget used'); break; }
           if (!st.running || !W.guard()) break;
           st.current = q.slice(0, 80);
-          try { await W.harvest(q, max, tag, st); } catch (e) { st.lastError = String(e); }
+          try { await W.harvest(q, max, tag, st, until); } catch (e) { st.lastError = String(e); }
+          if (st.ended || st.stopped) break;
           st.searchDone++;
           W.send('status', st);
-          await W.sleep(2500);
         }
       } finally {
         st.running = false; st.done = true; st.doneAt = Date.now();
