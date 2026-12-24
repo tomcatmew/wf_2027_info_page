@@ -2,114 +2,114 @@
   "https://artstorm.co.jp/": {
     "url": "https://artstorm.co.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.amiami.jp/": {
     "url": "https://www.amiami.jp/",
     "error": "Error: HTTP 403 for https://www.amiami.jp/",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://claynel.jp/": {
     "url": "https://claynel.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.arrtx.com/": {
     "url": "https://www.arrtx.com/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://hobby.dengeki.com/": {
     "url": "https://hobby.dengeki.com/",
     "error": "disallowed by robots.txt",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "http://www.granzella.co.jp/": {
     "url": "http://www.granzella.co.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.kaiyodo.co.jp/": {
     "url": "https://www.kaiyodo.co.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://quesq.net/": {
     "url": "https://quesq.net/",
     "feedUrl": "https://www.quesq.net/feed/",
-    "lastItemId": "https://www.quesq.net/?p=4753",
-    "lastItemTitle": "「てぶくろぼっと」予約開始のお知らせ。",
-    "lastItemDate": "2026-12-16T08:07:14.000Z",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastItemId": "https://www.quesq.net/?p=4781",
+    "lastItemTitle": "「ユミアのアトリエ ～追憶の錬金術士と幻創の地～　ユミア・リースフェルト 水着Style」予約開始のお知らせ。",
+    "lastItemDate": "2026-12-24T08:04:55.000Z",
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.cospa.com/cospa/": {
     "url": "https://www.cospa.com/cospa/",
     "feedUrl": "https://www.cospa.com/cospa/eventrss/",
-    "lastItemId": "https://www.cospa.com/cospa/event/id/28470",
-    "lastItemTitle": "[イベント]〈スタジオぬえの50年〉販売情報",
-    "lastItemDate": "2026-12-18T01:00:00.000Z",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastItemId": "https://www.cospa.com/cospa/event/id/28539",
+    "lastItemTitle": "[再生産情報]2026年12月24日（木）COSPAの再生産情報！",
+    "lastItemDate": "2026-12-24T09:37:00.000Z",
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.mr-hobby.com/": {
     "url": "https://www.mr-hobby.com/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.apex-toys.com/": {
     "url": "https://www.apex-toys.com/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://tamashiiweb.com/": {
     "url": "https://tamashiiweb.com/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.taito.co.jp/": {
     "url": "https://www.taito.co.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://coco-store.jp/": {
     "url": "https://coco-store.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.neec.ac.jp/": {
     "url": "https://www.neec.ac.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://dolk.jp/": {
     "url": "https://dolk.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.mile-stone.jp/": {
     "url": "https://www.mile-stone.jp/",
     "feedUrl": "https://www.mile-stone.jp/ja/feed/",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://blokees.com/": {
     "url": "https://blokees.com/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://ccp.jp/": {
     "url": "https://ccp.jp/",
@@ -117,26 +117,26 @@
     "lastItemId": "https://ccp.jp/cmc-no-89-%e3%82%ad%e3%83%b3%e8%82%89%e3%83%9e%e3%83%b3-%e6%88%a6%e9%97%98%e6%9c%8d-%e3%83%95%e3%82%a1%e3%82%a4%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e3%83%9d%e3%83%bc%e3%82%ba-ver-%e5%8e%9f%e4%bd%9c/",
     "lastItemTitle": "幻の究極造形 CCPJAPAN×大鷹工房 ガメラ(1996) ヘッドモデル",
     "lastItemDate": "2026-07-29T16:26:45.000Z",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.furyu.jp/": {
     "url": "https://www.furyu.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "http://www.medicos-e.net/": {
     "url": "http://www.medicos-e.net/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://yolopark.com/": {
     "url": "https://yolopark.com/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.tokyo-seihan.co.jp/": {
     "url": "https://www.tokyo-seihan.co.jp/",
@@ -144,38 +144,38 @@
     "lastItemId": "6b29ecedb7b2fa3b4c876948",
     "lastItemTitle": "年末年始休業のお知らせ",
     "lastItemDate": "2026-12-22T03:22:21.000Z",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.rittor-music.co.jp/": {
     "url": "https://www.rittor-music.co.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.goodsmile.com/ja": {
     "url": "https://www.goodsmile.com/ja",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://www.city.sukagawa.fukushima.jp/": {
     "url": "https://www.city.sukagawa.fukushima.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://store.m-78.jp": {
     "url": "https://store.m-78.jp",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://hakabanogarou.jp/": {
     "url": "https://hakabanogarou.jp/",
     "feedUrl": "",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   },
   "https://inumistudio.com/": {
     "url": "https://inumistudio.com/",
@@ -183,7 +183,7 @@
     "lastItemId": "https://inumistudio.com/?p=870",
     "lastItemTitle": "ユーチューブ始めました",
     "lastItemDate": "2026-10-22T13:50:16.000Z",
-    "lastOk": "2026-12-23T22:29:15.870Z",
-    "lastScan": "2026-12-23T22:29:15.870Z"
+    "lastOk": "2026-12-24T22:25:32.058Z",
+    "lastScan": "2026-12-24T22:25:32.058Z"
   }
 }
