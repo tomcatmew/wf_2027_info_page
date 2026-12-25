@@ -1619,6 +1619,16 @@
     "evidence": "https://x.com/anime3dcg/status/2129169788220080142",
     "backfilled": true
   },
+  "17503c4b22": {
+    "handle": "PlagueLabsRH",
+    "name": "PlagueLabs",
+    "avatar": "https://pbs.twimg.com/profile_images/2107155702904942592/Er0KG0-7_200x200.jpg",
+    "userId": "2106870392216264705",
+    "confidence": "medium",
+    "source": "typeahead",
+    "score": 0.8200000000000001,
+    "matchedAt": "2026-12-25T18:58:49.709Z"
+  },
   "1814e1c049": {
     "handle": "sanukikb",
     "name": "讃岐工房@12月は四ホビ参加",
@@ -1830,7 +1840,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/bootaleboo/status/2135239592672633277",
+    "evidence": "https://x.com/bootaleboo/status/2136341260734754876",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -2753,7 +2763,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/otanyanko/status/2135305751476478236",
+    "evidence": "https://x.com/otanyanko/status/2135662949079421320",
     "matchedAt": "2026-12-21T18:10:58.922Z",
     "backfilled": true,
     "context": true
@@ -4055,7 +4065,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/tsukishigure_nk/status/2135202786455519670",
+    "evidence": "https://x.com/tsukishigure_nk/status/2135550118610997295",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true
   },
@@ -4447,7 +4457,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/baty1_0/status/2135334511458365584",
+    "evidence": "https://x.com/baty1_0/status/2135723101614899624",
     "matchedAt": "2026-12-22T13:29:43.061Z",
     "backfilled": true,
     "context": true
@@ -5214,7 +5224,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/noorigineventup/status/2135219374504198292",
+    "evidence": "https://x.com/noorigineventup/status/2135660983263871370",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -5393,7 +5403,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/usa_p_house/status/2135448662100873471",
+    "evidence": "https://x.com/usa_p_house/status/2135646270396182743",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -7091,7 +7101,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/akakttt31/status/2135315341526102184",
+    "evidence": "https://x.com/akakttt31/status/2135682040783900977",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -8886,7 +8896,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/StudioMH5/status/2135311077382746566",
+    "evidence": "https://x.com/StudioMH5/status/2135722749113102698",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -10389,7 +10399,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/boolean_taku/status/2135312489596522946",
+    "evidence": "https://x.com/boolean_taku/status/2136299506643931288",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -11182,7 +11192,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/nimbus_gtr/status/2135339288154025995",
+    "evidence": "https://x.com/nimbus_gtr/status/2135660936065368410",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -16908,7 +16918,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/atelierdropd2/status/2135256179156918356",
+    "evidence": "https://x.com/atelierdropd2/status/2135725502518395192",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
