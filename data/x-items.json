@@ -29843,5 +29843,433 @@
       "ja": "WFが終わったらシリコン型の版作りにClaudeを試そうかという雑談。",
       "en": "Small talk about trying Claude for silicone mold making after WF."
     }
+  },
+  "2136341260734754876": {
+    "wf": true,
+    "items": [
+      {
+        "name": "エヴァンゲリオン初号機",
+        "note": "再販、許諾取得"
+      }
+    ],
+    "summary": {
+      "ja": "エヴァンゲリオン初号機の再販許諾を取得。申請した全6アイテムを展示販売、お品書きは年明けに公開。",
+      "en": "Evangelion Unit-01 reissue licensed; all 6 items will be shown and sold, with the full lineup to be posted in the new year."
+    }
+  },
+  "2136418492559806532": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "当日版権商品のコピーライト刻印について。刻印をスカート部分に入れたことを購入予定者に説明。",
+      "en": "On the copyright mark for its one-day-licence kit: it was engraved on the skirt rather than under the base."
+    }
+  },
+  "2135869384807919903": {
+    "wf": true,
+    "items": [
+      {
+        "name": "オリジナル新作",
+        "note": "原型制作中"
+      }
+    ],
+    "summary": {
+      "ja": "オリジナル新作の原型が一通り成形を終え、表面処理と仕上げへ。",
+      "en": "The prototype of its new original piece is shaped and moving on to surface finishing."
+    }
+  },
+  "2136387221611536422": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョニィ・ジョースター・サード 超像可動（ジョジョ第7部 SBR）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョニィ・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、限定特典2種付き。",
+      "en": "WF advance lottery for the Johnny Joestar Third action figure: 1,600 online, with two exclusive bonuses."
+    }
+  },
+  "2136386969991016452": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジョナサン・ジョースター・サード 超像可動（ジョジョ第1部）",
+        "qty": "EC1,600個限定",
+        "note": "WF限定特典セリフプレート付属"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「ジョナサン・ジョースター・サード」のWF先行抽選販売。EC1,600個限定、WF限定特典付き。",
+      "en": "WF advance lottery for the Jonathan Joestar Third action figure: 1,600 online, with a WF-exclusive bonus."
+    }
+  },
+  "2136386718697697501": {
+    "wf": true,
+    "items": [
+      {
+        "name": "キラークイーン Ver. CLEAR & GOLD 超像可動",
+        "qty": "EC1,600個限定",
+        "note": "ジョジョ第4部。先行抽選販売"
+      }
+    ],
+    "summary": {
+      "ja": "超像可動「キラークイーン Ver. CLEAR & GOLD」のWF先行抽選販売。EC1,600個限定。",
+      "en": "WF advance lottery for the Killer Queen Ver. CLEAR & GOLD action figure: 1,600 online."
+    }
+  },
+  "2136396899674652986": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ヱヴァ零号機 SDATで音楽を聴く",
+        "note": "新作ガレージキット"
+      },
+      {
+        "name": "ヱヴァ初号機 SDATで音楽を聴く",
+        "note": "再販ガレージキット"
+      }
+    ],
+    "summary": {
+      "ja": "SDATで音楽を聴くヱヴァ零号機（新作）と初号機（再販）の許諾を取得。ガレージキットを展示販売予定。",
+      "en": "Licensed garage kits of Evangelion Unit-00 (new) and Unit-01 (reissue) listening to music on an SDAT player."
+    }
+  },
+  "2136329453743866218": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ハク（メイドインアビス）レジンキット",
+        "qty": "22セット",
+        "note": "業者複製、許諾取得"
+      }
+    ],
+    "summary": {
+      "ja": "ハクの版権許諾を取得。業者複製のレジンキットを22セット販売。",
+      "en": "Licence granted for ハク (Made in Abyss); 22 professionally cast resin kits will be sold."
+    }
+  },
+  "2136332264053309728": {
+    "wf": true,
+    "items": [
+      {
+        "name": "初音ミク ディフォルメガレージキット",
+        "note": "当日版権許諾取得"
+      }
+    ],
+    "summary": {
+      "ja": "当日版権許諾の第二弾として、初音ミクのディフォルメガレージキットを発表。",
+      "en": "Second licence granted: a chibi-style Hatsune Miku garage kit."
+    }
+  },
+  "2136369858870907342": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ようかろいどぷち 初音ミク",
+        "note": "完成品"
+      }
+    ],
+    "summary": {
+      "ja": "「ようかろいどぷち 初音ミク」の当日版権許諾を取得。完成品で販売。",
+      "en": "\"ようかろいどぷち Hatsune Miku\" is licensed and will be sold as a finished figure."
+    }
+  },
+  "2136417530302591385": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ワールドトリガー エスクード"
+      }
+    ],
+    "summary": {
+      "ja": "ワールドトリガー「エスクード」を量産中。",
+      "en": "World Trigger Escudo kits are in production."
+    }
+  },
+  "2136119897021358111": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの準備が間に合うかどうかのつぶやき。",
+      "en": "A musing about whether preparations will be finished in time."
+    }
+  },
+  "2136115678965027152": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス準備期の忙しさについてのつぶやき。",
+      "en": "A musing about how busy the WF preparation period gets."
+    }
+  },
+  "2136356044578381912": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "中野ZEROで開催中の他者の展示を訪れた感想。",
+      "en": "A visit to someone else's exhibition at Nakano ZERO."
+    }
+  },
+  "2136296625111019733": {
+    "wf": true,
+    "items": [
+      {
+        "name": "怨み屋（怨み屋本舗）"
+      },
+      {
+        "name": "十二月田（怨み屋本舗）"
+      },
+      {
+        "name": "赤羽沙矢（ゴクジョッ。）"
+      },
+      {
+        "name": "ブラックメイル（メダロット）"
+      },
+      {
+        "name": "セレクト島の決戦セット（メダロット）"
+      },
+      {
+        "name": "ベリアル（ウルトラマンシリーズ）"
+      },
+      {
+        "name": "SDダダABC（ウルトラマンシリーズ）"
+      }
+    ],
+    "summary": {
+      "ja": "怨み屋本舗、ゴクジョッ。、メダロット、ウルトラマンの計7アイテムの当日版権許諾を取得。再販1点を申請中。",
+      "en": "Seven items licensed from 怨み屋本舗, ゴクジョッ。, Medabots and Ultraman; one reissue still pending."
+    }
+  },
+  "2136418902490140848": {
+    "wf": true,
+    "items": [
+      {
+        "name": "初号機（エヴァンゲリオン）",
+        "note": "許諾取得"
+      }
+    ],
+    "summary": {
+      "ja": "エヴァンゲリオン初号機の版権許諾を取得。",
+      "en": "Licence granted for Evangelion Unit-01."
+    }
+  },
+  "2136410130728321351": {
+    "wf": true,
+    "items": [
+      {
+        "name": "式波アスカ",
+        "note": "新作、許諾取得"
+      }
+    ],
+    "summary": {
+      "ja": "新作「式波アスカ」の許諾を取得し、冬のワンフェスで展示・販売。複製サンプルも到着。",
+      "en": "New Asuka Shikinami kit licensed for the winter show; the casting sample has arrived."
+    }
+  },
+  "2136235518732226838": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "METAL BUILD GNアームズ TYPE-Kの魂ウェブ商店での予約情報。",
+      "en": "Online pre-order details for METAL BUILD GN Arms TYPE-K."
+    }
+  },
+  "2136069424566464785": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "METAL BUILD GNアームズ TYPE-Kの詳細公開予告。",
+      "en": "Teaser for the METAL BUILD GN Arms TYPE-K details."
+    }
+  },
+  "2136385769224941908": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "合同卓の梅まてりあるの新作サンプルを紹介。塗装なしですぐ遊べる仕様。",
+      "en": "Shows a sample of table partner Ume Material's new item, usable without painting."
+    }
+  },
+  "2136284815171408205": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ねんどろいど用 流竜馬ヘアパーツ"
+      },
+      {
+        "name": "ねんどろいど用 鷹梁ミナトヘアパーツ"
+      }
+    ],
+    "summary": {
+      "ja": "流竜馬と鷹梁ミナトのねんどろいど用ヘアパーツのサンプルが到着。無加工・無塗装の仕上がりを公開。",
+      "en": "Samples of the Ryoma Nagare and Minato Takahashi Nendoroid hair parts have arrived, shown unpainted and unprocessed."
+    }
+  },
+  "2135937371548045321": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "制作の進みとワンフェスへの意気込み。具体的な出品情報はなし。",
+      "en": "Thoughts on slow progress and motivation for WF, with no concrete item information."
+    }
+  },
+  "2136299506643931288": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "今年制作したガレージキット原型4作品の振り返り。",
+      "en": "A look back at four garage kit prototypes made this year."
+    }
+  },
+  "2136407669275771124": {
+    "wf": true,
+    "items": [
+      {
+        "name": "€V@NG3L!ØN（エヴァンゲリオン）ソフビ",
+        "note": "許諾取得"
+      }
+    ],
+    "summary": {
+      "ja": "エヴァンゲリオンのソフビ作品の許諾を取得し、2日間参加。",
+      "en": "Taking part on both days with a licensed Evangelion sofubi piece."
+    }
+  },
+  "2136028161418854479": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "CLANNAD光坂高校制服の予約案内。",
+      "en": "Pre-orders for CLANNAD school uniforms."
+    }
+  },
+  "2136027565559292401": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "「グロウアップショウ」缶バッジの先行予約案内。",
+      "en": "Pre-orders for Grow Up Show can badges."
+    }
+  },
+  "2136027098900758755": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "Fate/strange Fakeグッズの予約案内。",
+      "en": "Pre-orders for Fate/strange Fake goods."
+    }
+  },
+  "2136026850627559913": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "「黄泉のツガイ」アパレルの予約案内。",
+      "en": "Pre-orders for Daemons of the Shadow Realm apparel."
+    }
+  },
+  "2136026581948895472": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コスパの今週の新商品案内。",
+      "en": "COSPA's weekly new product notice."
+    }
+  },
+  "2136024331037925626": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "NARUTO疾風伝グッズの販売案内。",
+      "en": "Sales notice for Naruto Shippuden goods."
+    }
+  },
+  "2136298116911657271": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ナッちゃん（FGO）ガレージキット",
+        "note": "土日両日販売予定"
+      }
+    ],
+    "summary": {
+      "ja": "FGO「ナッちゃん」のガレージキットを土日に分けて販売予定。",
+      "en": "Plans to sell an FGO \"ナッちゃん\" garage kit, with stock split across both days."
+    }
+  },
+  "2136383658676416819": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス2027夏と記した「アルねこ」とホロライブ作品の許諾報告。",
+      "en": "Licence news for アルねこ and hololive items, stated to be for WF2027 Summer."
+    }
+  },
+  "2136377212983271562": {
+    "wf": true,
+    "items": [
+      {
+        "name": "沖田十三艦長 デフォルメフィギュア（宇宙戦艦ヤマト2199）",
+        "note": "新作、全高75mm、未塗装・未組立レジンキット"
+      }
+    ],
+    "summary": {
+      "ja": "新作「沖田十三艦長」デフォルメフィギュアの許諾を取得。新作・再販の全6作品が揃う。",
+      "en": "New chibi Captain Juzo Okita (Yamato 2199) resin kit licensed, completing a lineup of six new and reissued items."
+    }
+  },
+  "2136371625297846479": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "新作は不許諾。次回ワンフェスの出し物は全て確定し、詳細は後日。",
+      "en": "Its new work was refused a licence; the lineup for the next WF is now final, with details to follow."
+    }
+  },
+  "2136241100482548045": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "本申請の許諾がまだ届いていないアイテムがあると報告。",
+      "en": "Some of its items are still waiting for final licence approval."
+    }
+  },
+  "2136355007822025113": {
+    "wf": true,
+    "items": [
+      {
+        "name": "エヴァンゲリオン初号機（ハリウッド版アレンジ）",
+        "note": "許諾取得"
+      }
+    ],
+    "summary": {
+      "ja": "幻の「ハリウッド版」デザインを元にしたエヴァンゲリオン初号機の許諾を取得。",
+      "en": "Licence granted for an Evangelion Unit-01 arranged from the unmade Hollywood version's design."
+    }
+  },
+  "2136371860845793324": {
+    "wf": true,
+    "items": [
+      {
+        "name": "初音ミク マジカルミライ2026"
+      },
+      {
+        "name": "雪ミク YukiiroPop ver."
+      },
+      {
+        "name": "しぐれうい サーカス衣装"
+      },
+      {
+        "name": "ブルーアーカイブ ケイ"
+      },
+      {
+        "name": "レーシングミク2023"
+      }
+    ],
+    "summary": {
+      "ja": "初音ミク、しぐれうい、ブルーアーカイブのケイなどの当日版権許諾を追加取得。残り1タイトルは結果待ち。",
+      "en": "More licences granted: Hatsune Miku outfits, Shigure Ui circus outfit and Blue Archive Kei; one title is pending."
+    }
   }
 }

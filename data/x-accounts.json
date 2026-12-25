@@ -1255,6 +1255,16 @@
     "context": true,
     "backfilled": true
   },
+  "11dc754107": {
+    "handle": "Knightofthe7",
+    "name": "Heptok the Dice Knight",
+    "avatar": "https://pbs.twimg.com/profile_images/1542215500196741120/HeUBQxzX_200x200.jpg",
+    "userId": "1542215217303629824",
+    "confidence": "medium",
+    "source": "typeahead",
+    "score": 0.85,
+    "matchedAt": "2026-12-25T11:24:12.957Z"
+  },
   "11e623a37e": {
     "handle": "Hn_77",
     "name": "NaN (WF2026W 卓番:2-04-11)",
@@ -1873,7 +1883,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/fujisanjyuro/status/2135061565628190894",
+    "evidence": "https://x.com/fujisanjyuro/status/2136418492559806532",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -3628,6 +3638,18 @@
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
+    "context": true
+  },
+  "34e208e8fe": {
+    "handle": "ohkid23",
+    "name": "オーキッド / Guiro",
+    "avatar": "https://pbs.twimg.com/profile_images/1758386337135378432/ouvgl2wK_200x200.jpg",
+    "userId": "1138563732886310914",
+    "confidence": "high",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/ohkid23/status/2136396899674652986",
+    "matchedAt": "2026-12-25T11:24:12.957Z",
     "context": true
   },
   "34ed6408bc": {
@@ -5387,7 +5409,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/kisozoukei/status/2134860309412434332",
+    "evidence": "https://x.com/kisozoukei/status/2136417530302591385",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -7613,10 +7635,12 @@
     "avatar": "https://pbs.twimg.com/profile_images/1845363551432736768/vLsbM965_200x200.jpg",
     "userId": "741800740868345856",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/yn_sfx_kk/status/2136296625111019733",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "6e9c3393e2": {
     "handle": "TheCrossover",
@@ -11742,14 +11766,16 @@
   },
   "a54b585009": {
     "handle": "wearedeadyouth",
-    "name": "D€@D YØÜTH",
-    "avatar": "https://pbs.twimg.com/profile_images/2085816331312803840/3tx93cGf_200x200.jpg",
+    "name": "D€@D YØÜTH / WF2027W",
+    "avatar": "https://pbs.twimg.com/profile_images/2136408461672140800/NhrYtCA2_200x200.jpg",
     "userId": "1886193802018500608",
     "confidence": "high",
-    "source": "typeahead",
+    "source": "post",
     "score": 0.95,
+    "evidence": "https://x.com/wearedeadyouth/status/2136407669275771124",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "a571574171": {
     "handle": "AmToys23",
@@ -12062,7 +12088,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/GRIZZRYPANDA/status/2134242607626879125",
+    "evidence": "https://x.com/GRIZZRYPANDA/status/2136298116911657271",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -15712,7 +15738,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/StudioGazero/status/2134983340361126167",
+    "evidence": "https://x.com/StudioGazero/status/2136377212983271562",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -16725,16 +16751,16 @@
     "context": true
   },
   "f09fc71f60": {
-    "handle": "w_z_mmtr4578",
-    "name": "こげまぐろ",
-    "avatar": "https://pbs.twimg.com/profile_images/940934108372275200/ZfEEsFeB_200x200.jpg",
-    "userId": "904980135861825537",
+    "handle": "kogemaguro",
+    "name": "みるわお@こげまぐろ。",
+    "avatar": "https://pbs.twimg.com/profile_images/1437060487259197441/i66maTEB_200x200.jpg",
+    "userId": "1144173840",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/kogemaguro/status/2136371625297846479",
+    "matchedAt": "2026-12-25T11:24:12.957Z",
+    "context": true
   },
   "f0e982b2c0": {
     "handle": "nuts_toys",
@@ -17055,7 +17081,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/hanmobaki_Z/status/2134939490066325631",
+    "evidence": "https://x.com/hanmobaki_Z/status/2136241100482548045",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
