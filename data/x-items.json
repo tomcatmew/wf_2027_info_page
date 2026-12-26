@@ -30430,5 +30430,76 @@
       "ja": "ワンフェス新作2点の3Dモデルが完成し、これから旋盤とフライスで削り出す。",
       "en": "3D models of two new WF works are finished; machining by lathe and mill comes next."
     }
+  },
+  "2136716191020523796": {
+    "wf": true,
+    "items": [
+      {
+        "name": "進撃の巨人 九つの巨人レリーフ",
+        "note": "3Dプリント品、一部修正"
+      }
+    ],
+    "summary": {
+      "ja": "「進撃の巨人」九つの巨人レリーフの許諾を得て、3Dプリント品として展示販売予定。",
+      "en": "Licence granted for the Attack on Titan Nine Titans relief, to be shown and sold as a 3D-printed version."
+    }
+  },
+  "2136623107435900954": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ウルトラゾーン ザラブ星人 ガレージキット（当日版権）"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェスで販売する「ウルトラゾーン」ザラブ星人の当日版権キットのサンプルショットが到着。",
+      "en": "Sample shot has arrived of the licensed Ultra Zone Zarab alien kit to be sold at WF."
+    }
+  },
+  "2136431736934498349": {
+    "wf": true,
+    "items": [
+      {
+        "name": "初号機『半壊』（当日版権）"
+      }
+    ],
+    "summary": {
+      "ja": "初号機『半壊』がワンフェス2027冬の当日版権許諾を取得。",
+      "en": "Licence granted for the half-destroyed Evangelion Unit-01 at WF2027 Winter."
+    }
+  },
+  "2136422170037506348": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "版権結果が出るまで販売の告知を待ってほしいという質問への返答。",
+      "en": "Reply to a question, asking people to wait for sale news until licence results are out."
+    }
+  },
+  "2136443783382540717": {
+    "wf": true,
+    "items": [
+      {
+        "name": "スレイ＆ミクリオ 表情デカール vol.2"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェスで販売予定のスレイ＆ミクリオ表情デカールvol.2のサンプルを確認中。",
+      "en": "Checking samples of the Sorey & Mikleo face decals vol. 2 planned for sale at WF."
+    }
+  },
+  "2136700403438043464": {
+    "wf": true,
+    "items": [
+      {
+        "name": "GHOST IN THE SHELL 攻殻機動隊 草薙素子",
+        "price": "¥27,000",
+        "note": "全高260mm、3Dプリンター中空出力、無塗装組み立てキット"
+      }
+    ],
+    "summary": {
+      "ja": "草薙素子の許諾を得てお品書きを公開。ナズナとオリジナル作品は展示。",
+      "en": "Lineup posted after the Motoko Kusanagi licence was granted; Nazuna and original works are display items."
+    }
   }
 }

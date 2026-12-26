@@ -1829,8 +1829,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "1c290cde50": {
     "handle": "bootaleboo",
@@ -1953,6 +1953,16 @@
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
+  },
+  "1e22558cc1": {
+    "handle": "aquaplant109",
+    "name": "ｱｸｱﾌﾟﾗﾝﾄ",
+    "avatar": "https://pbs.twimg.com/profile_images/1355227231/F1020083_200x200.jpg",
+    "userId": "298057695",
+    "confidence": "high",
+    "source": "typeahead",
+    "score": 1,
+    "matchedAt": "2026-12-26T07:15:23.844Z"
   },
   "1e2c7d5f8d": {
     "handle": "noi5e_xxx",
@@ -7458,9 +7468,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1460456954573496322/bGcFYY9R_200x200.jpg",
     "userId": "1460456722636898306",
     "confidence": "high",
-    "source": "both",
-    "score": 1.1,
-    "evidence": "https://x.com/hikaritoys/status/2131942592204140714",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/hikaritoys/status/2136623107435900954",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14885,7 +14895,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/stanRefrainFlat/status/2134226850302087372",
+    "evidence": "https://x.com/stanRefrainFlat/status/2136443783382540717",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -16158,15 +16168,15 @@
     "backfilled": true
   },
   "e84261ada2": {
-    "handle": "lol_shoji",
-    "name": "しょーじ。@LOLくりえいたーず。",
-    "avatar": "https://pbs.twimg.com/profile_images/2008847755494719488/gBXIdUHu_200x200.jpg",
-    "userId": "1346788538537312256",
+    "handle": "sho_g_0079",
+    "name": "しょーじ",
+    "avatar": "https://pbs.twimg.com/profile_images/1011259606624923648/7Z71wvvx_200x200.jpg",
+    "userId": "84413625",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/sho_g_0079/status/2136700403438043464",
+    "matchedAt": "2026-12-26T07:15:23.844Z",
     "context": true
   },
   "e84bf0b11c": {
