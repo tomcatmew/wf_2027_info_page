@@ -30936,5 +30936,106 @@
       "ja": "WF実行委員会の年末休業と、年内の回答の見込みについてのつぶやき。",
       "en": "Small talk about the WF committee's year-end break and whether a reply will come this year."
     }
+  },
+  "2136797096028393723": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ニラガチャが欲しいがワンフェスでも入手は難しそうという個人的なつぶやき。",
+      "en": "A personal remark about wanting the Nira gacha, which may be hard to get even at WF."
+    }
+  },
+  "2136685867670675961": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "神戸三宮の手作市場mimiマルシェへの出店とお品書き。",
+      "en": "Lineup for the mimi Marche handmade market in Kobe Sannomiya."
+    }
+  },
+  "2136083446963524033": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "東京での公演と新作のお話「不思議の青い海」について。",
+      "en": "About performances in Tokyo and a new sea turtle story."
+    }
+  },
+  "2136860416735428628": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "アニメイトで買った特装版の特典についての質問。",
+      "en": "A question about the bonuses of a special edition bought at Animate."
+    }
+  },
+  "2136659298600271925": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "12月27日の広島プラモフェス2026Wのお品書き。",
+      "en": "Lineup for Hiroshima Plamo Fes 2026W on December 27."
+    }
+  },
+  "2136766620215492980": {
+    "wf": true,
+    "items": [
+      {
+        "name": "梅雨ミク（初音ミク）ガレージキット",
+        "note": "数少なめ、日曜のみ販売を検討中"
+      }
+    ],
+    "summary": {
+      "ja": "「梅雨ミク」のガレージキットを販売。数が少なめのため日曜のみの販売を検討中。",
+      "en": "Will sell a \"梅雨ミク\" (rainy-season Hatsune Miku) garage kit; stock is smaller, so Sunday-only sale is being considered."
+    }
+  },
+  "2135948993083687311": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ONE PIECE×NBAコラボアパレルのプレミアムバンダイ予約受付。",
+      "en": "Premium Bandai pre-orders for One Piece x NBA apparel."
+    }
+  },
+  "2135948901811355802": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ONE PIECE×NBAコラボのNEW ERAキャップの予約受付。",
+      "en": "Pre-orders for One Piece x NBA New Era caps."
+    }
+  },
+  "2136383609154212084": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミックマーケット109のお品書き。",
+      "en": "Lineup for Comic Market 109."
+    }
+  },
+  "2136290031006588961": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "1月9日の撮影企画の予約案内。",
+      "en": "Booking notice for a photo session on January 9."
+    }
+  },
+  "2135942681520144833": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "1月11日の撮影会の予約案内。",
+      "en": "Booking notice for a photo session on January 11."
+    }
+  },
+  "2136396878090772887": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミックマーケット109へのエナメルジュエリーの出店案内。",
+      "en": "Notice of an enamel jewellery booth at Comic Market 109."
+    }
   }
 }
