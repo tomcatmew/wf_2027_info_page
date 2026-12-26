@@ -30819,5 +30819,122 @@
       "ja": "個展で売り切れが続くニラガチャの冬WFでの再販を検討中。",
       "en": "Considering a restock at WF Winter of the NIRA gacha that keeps selling out at its exhibition."
     }
+  },
+  "2136775010983264512": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "翌日（12月27日）の別イベントのお品書き・価格・在庫の案内。",
+      "en": "Item list, prices and stock for a different event the next day (December 27)."
+    }
+  },
+  "2136795237943296330": {
+    "wf": true,
+    "items": [
+      {
+        "name": "新作オリジナルキャラクター（OC）",
+        "note": "複製の見積もりにより当初予定の¥25,000から少し値上げ"
+      }
+    ],
+    "summary": {
+      "ja": "新作キットは複製費のため当初予定の25,000円から少し値上げし、2月のワンフェスに合わせて販売。",
+      "en": "The new kit will cost a little more than the planned ¥25,000 because of casting costs, and goes on sale to coincide with WF in February."
+    }
+  },
+  "2135868545569562772": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス向けに申請した「青春」の作品の許諾が下りたと報告（作品名は非公開）。仕上げ作業中。",
+      "en": "Reports that a work from their youth was licensed for WF (title not named) and is now being finished."
+    }
+  },
+  "2136319302295015906": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WFの後にも会期があるのが嬉しいという一言。",
+      "en": "A short remark about being glad that something also runs after WF."
+    }
+  },
+  "2136108370318983651": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "複製材料費とWFの宿泊費を稼がないといけないというつぶやき。",
+      "en": "Small talk about needing to earn money for casting materials and the WF hotel."
+    }
+  },
+  "2136065799152668819": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス準備の出費でお金がないというつぶやき。",
+      "en": "Small talk about being short of money because of WF preparations."
+    }
+  },
+  "2136029209403478315": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新作フィギュアの顔が完成したという進捗。ワンフェス向けかは記載なし。",
+      "en": "Progress on a new figure whose face is finished; it does not say whether it is for WF."
+    }
+  },
+  "2136747931818770454": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス2027冬に2月13・14日の2日間参加。",
+      "en": "Taking part in WF2027 Winter on both days, February 13 and 14."
+    }
+  },
+  "2136369993889792326": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "オンラインストアでの蔵出し販売の案内（WFはドールのサイズ名）。",
+      "en": "Online store sale of doll items (WF here is a doll body size)."
+    }
+  },
+  "2136348107218866291": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "店舗イベント「きのこまつり」の作家アイテム紹介（WFはドールのサイズ名）。",
+      "en": "Creator items at the shop's Kinoko Matsuri event (WF here is a doll body size)."
+    }
+  },
+  "2136347632536879120": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "店舗イベント「きのこまつり」のドール服紹介（WFはドールのサイズ名）。",
+      "en": "Doll clothes at the shop's Kinoko Matsuri event (WF here is a doll body size)."
+    }
+  },
+  "2135929361702453339": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "すき家の福袋を予約したという日常の投稿。",
+      "en": "Everyday post about reserving a restaurant's lucky bag."
+    }
+  },
+  "2136411863596544172": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "他者のチャームの感想と、GXPの当日版権の現状についての疑問。",
+      "en": "A comment on someone else's charm and a question about the state of GXP's one-day licences."
+    }
+  },
+  "2136087747723153857": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WF実行委員会の年末休業と、年内の回答の見込みについてのつぶやき。",
+      "en": "Small talk about the WF committee's year-end break and whether a reply will come this year."
+    }
   }
 }

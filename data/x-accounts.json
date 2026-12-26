@@ -696,7 +696,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/nyoruniru/status/2135695062873039059",
+    "evidence": "https://x.com/nyoruniru/status/2135981400046342608",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -1021,7 +1021,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/paychine/status/2135554569707135222",
+    "evidence": "https://x.com/paychine/status/2135927555773637102",
     "matchedAt": "2026-12-23T16:58:27.860Z",
     "backfilled": true,
     "context": true
@@ -2523,10 +2523,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/www1aaa1kkk1aaa/status/2134219693808300381",
+    "evidence": "https://x.com/www1aaa1kkk1aaa/status/2136447837840060859",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "24ebf25a1b": {
     "handle": "kamiroman22szk",
@@ -2870,8 +2870,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "29418b1fbf": {
     "handle": "puramojyuku",
@@ -3795,7 +3795,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/AZE_Studio/status/2135691732503474447",
+    "evidence": "https://x.com/AZE_Studio/status/2136719325407101407",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -4293,7 +4293,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/morecats4/status/2135734110325035174",
+    "evidence": "https://x.com/morecats4/status/2136030246873006543",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -4466,7 +4466,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/baty1_0/status/2135723101614899624",
+    "evidence": "https://x.com/baty1_0/status/2136062596977762483",
     "matchedAt": "2026-12-22T13:29:43.061Z",
     "backfilled": true,
     "context": true
@@ -4491,7 +4491,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/t_kashi2/status/2135693423487373601",
+    "evidence": "https://x.com/t_kashi2/status/2136332264053309728",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -5233,7 +5233,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/noorigineventup/status/2135660983263871370",
+    "evidence": "https://x.com/noorigineventup/status/2136138153606234456",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -5412,7 +5412,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/usa_p_house/status/2135646270396182743",
+    "evidence": "https://x.com/usa_p_house/status/2136648194675408937",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -5511,7 +5511,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/hanteenau/status/2135615091479613783",
+    "evidence": "https://x.com/hanteenau/status/2136119897021358111",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -8906,7 +8906,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/StudioMH5/status/2135722749113102698",
+    "evidence": "https://x.com/StudioMH5/status/2136045400549417005",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -9941,7 +9941,8 @@
     "source": "typeahead",
     "score": 0.9,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "8b9b7b656c": {
     "handle": "344_Sculpt",
@@ -10011,7 +10012,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/chokonto_0911/status/2135673707821748237",
+    "evidence": "https://x.com/chokonto_0911/status/2136044594567807030",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -11203,7 +11204,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/nimbus_gtr/status/2135660936065368410",
+    "evidence": "https://x.com/nimbus_gtr/status/2136883436015309038",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -11339,7 +11340,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/iCraft_base/status/2135543637144649881",
+    "evidence": "https://x.com/iCraft_base/status/2136253817364890043",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -13254,10 +13255,12 @@
     "avatar": "https://pbs.twimg.com/profile_images/2074939850202255360/zvgb0k0u_200x200.jpg",
     "userId": "1970519508290019330",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/PlaytoysGallery/status/2136747931818770454",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "bc51906638": {
     "handle": "edo_lhc",
@@ -16869,7 +16872,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/yamuretsu/status/2134841243863814242",
+    "evidence": "https://x.com/yamuretsu/status/2135929361702453339",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -16929,7 +16932,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/atelierdropd2/status/2135725502518395192",
+    "evidence": "https://x.com/atelierdropd2/status/2136096231244141029",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
