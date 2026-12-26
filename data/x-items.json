@@ -30601,5 +30601,223 @@
       "ja": "来年のワンフェスに写真の3点で出展すると告知。",
       "en": "Announces taking part in next year's Wonder Festival with the three works in the photos."
     }
+  },
+  "2136717628345622665": {
+    "wf": true,
+    "items": [
+      {
+        "name": "1/350 大型戦略重爆撃機 An-71MD w/GBU-120/B（再販）",
+        "note": "再販は今回限りで終了"
+      },
+      {
+        "name": "第10の使徒（零号機と融合）",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "カラーの版権許諾を得て、An-71MDの最後の再販と新作「第10の使徒」を2日間出店で販売。",
+      "en": "Licensed by khara: a final reissue of the 1/350 An-71MD bomber and a new 10th Angel fused with Unit-00; at the show both days."
+    }
+  },
+  "2136347279653261534": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ASAGI ARTSで販売中の猫の完成品の紹介。",
+      "en": "A finished cat figure on sale at ASAGI ARTS."
+    }
+  },
+  "2136780929393967141": {
+    "wf": true,
+    "items": [
+      {
+        "name": "Fate/Grand Order ヘシアン・ロボ（あみぐるみ）"
+      }
+    ],
+    "summary": {
+      "ja": "FGOのヘシアン・ロボのあみぐるみが許諾取得。",
+      "en": "Hessian Lobo amigurumi from Fate/Grand Order has been licensed."
+    }
+  },
+  "2136771502867411015": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ブルーアーカイブ 空崎ヒナ",
+        "note": "展示"
+      },
+      {
+        "name": "ロボヘッド「ヴェルクス」",
+        "note": "FDM製"
+      },
+      {
+        "name": "ロボヘッド「モノボーン」",
+        "note": "FDM製"
+      }
+    ],
+    "summary": {
+      "ja": "ヒナの版権が許諾。当日はヒナの展示とFDM製ロボヘッド2種の販売を予定。",
+      "en": "Hina is licensed and will be displayed; two FDM-printed robot heads are planned for sale."
+    }
+  },
+  "2136803657383649402": {
+    "wf": true,
+    "items": [
+      {
+        "name": "エヴァンゲリオン劇場版 アスカ（ディフォルメ）",
+        "qty": "極少数",
+        "note": "未組立ガレージキット"
+      },
+      {
+        "name": "エヴァンゲリオン劇場版 レイ（ディフォルメ）",
+        "qty": "極少数",
+        "note": "未組立ガレージキット"
+      }
+    ],
+    "summary": {
+      "ja": "当日版権許諾第三弾はエヴァ劇場版のディフォルメ版アスカとレイ。極少数を展示販売。",
+      "en": "Third licence granted: chibi-style Asuka and Rei from the Evangelion films, as unassembled kits in very small numbers."
+    }
+  },
+  "2136655190447272196": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ビーストウォーズ コンボイ ビーストモード（再販）"
+      }
+    ],
+    "summary": {
+      "ja": "再販するコンボイの複製品を公開。パーツ分割はできるだけ減らしている。",
+      "en": "Shows the cast parts of the Beast Wars Convoy kit, with as few part splits as possible."
+    }
+  },
+  "2136015694898856091": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ローソンのサンドイッチ予約と映画の話。",
+      "en": "About ordering a Lawson sandwich set and watching a film."
+    }
+  },
+  "2136430251546923519": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "たこにゃんの受注制作とコミケC109出展の話。",
+      "en": "About made-to-order Takonyan figures and a Comiket C109 booth."
+    }
+  },
+  "2136048524932665689": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ向けに検討中のたこにゃんバッグチャーム試作。",
+      "en": "Prototype Takonyan bag charm being considered for Comiket."
+    }
+  },
+  "2136798491079065900": {
+    "wf": true,
+    "items": [
+      {
+        "name": "並列化 タチコマ×ロジコマ LINK-SOUND-ACT（再販）"
+      },
+      {
+        "name": "ロジコマ Pocket",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "攻殻機動隊の2作品（再販のタチコマ×ロジコマ、新作ロジコマ Pocket）の当日版権が許諾。",
+      "en": "Two Ghost in the Shell items licensed: the reissued Tachikoma x Logicoma LINK-SOUND-ACT and the new Logicoma Pocket."
+    }
+  },
+  "2136810239328727412": {
+    "wf": true,
+    "items": [
+      {
+        "name": "€V@NG3L!ØN（エヴァンゲリオン）ソフビ"
+      }
+    ],
+    "summary": {
+      "ja": "エヴァのソフビ「€V@NG3L!ØN」の制作途中の写真。",
+      "en": "Work-in-progress photos of the Evangelion sofubi \"€V@NG3L!ØN\"."
+    }
+  },
+  "2136737119452479631": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "申請した全作品の当日版権が許諾。詳細は年明けに告知予定。",
+      "en": "All works it applied for have been licensed; details to follow in the new year."
+    }
+  },
+  "2136744229132959767": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "磨きと粘土埋めの作業についてのつぶやき。",
+      "en": "Small talk about sanding and clay-bedding work."
+    }
+  },
+  "2136671438073647475": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "アオシマのプラモデルを予約した話。",
+      "en": "About pre-ordering an Aoshima plastic kit."
+    }
+  },
+  "2136664394776056292": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "当日版権の誓約書を郵送した報告。",
+      "en": "Reports mailing the one-day licence pledge form."
+    }
+  },
+  "2136658766854852909": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "誓約書の郵送方法についての話。",
+      "en": "About how to mail the pledge form."
+    }
+  },
+  "2136648125192544717": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "カフェで提出書類を書いている話。",
+      "en": "About filling in the paperwork at a cafe."
+    }
+  },
+  "2136078135628308484": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "当日版権の誓約書などを受け取った備忘メモ。",
+      "en": "A note on receiving the licence paperwork."
+    }
+  },
+  "2136682944400126383": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "本申請した全ての当日版権が許諾。",
+      "en": "All one-day licences in its final application were granted."
+    }
+  },
+  "2136741548201279887": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ニラガチャ",
+        "note": "再販を検討中"
+      }
+    ],
+    "summary": {
+      "ja": "個展で売り切れが続くニラガチャの冬WFでの再販を検討中。",
+      "en": "Considering a restock at WF Winter of the NIRA gacha that keeps selling out at its exhibition."
+    }
   }
 }

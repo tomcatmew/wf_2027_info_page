@@ -803,8 +803,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/2074008375944466433/CMn1oO5x_200x200.jpg",
     "userId": "1863066747219374080",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1.12,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/sp_models2024/status/2136717628345622665",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -2528,15 +2529,15 @@
     "backfilled": true
   },
   "24ebf25a1b": {
-    "handle": "Papa_Roman",
-    "name": "roman",
-    "avatar": "https://pbs.twimg.com/profile_images/1505229382520086535/T15vGGhb_200x200.jpg",
-    "userId": "809256036",
-    "confidence": "medium",
+    "handle": "kamiroman22szk",
+    "name": "紙浪漫-Paper Roman- タツコンNo.124",
+    "avatar": "https://pbs.twimg.com/profile_images/2115212216253513728/KNqh0Dvp_200x200.jpg",
+    "userId": "2115211357884956672",
+    "confidence": "high",
     "source": "typeahead",
-    "score": 0.85,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "score": 0.95,
+    "matchedAt": "2026-12-26T14:19:35.251Z",
+    "context": true
   },
   "24f5063505": {
     "handle": "beta_nagi2004",
@@ -2703,6 +2704,16 @@
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true
+  },
+  "271c986388": {
+    "handle": "east_plus",
+    "name": "East Metal Plus Co Limited",
+    "avatar": "https://pbs.twimg.com/profile_images/1084664877489238016/fAep_kAV_200x200.jpg",
+    "userId": "1079724074941775873",
+    "confidence": "medium",
+    "source": "typeahead",
+    "score": 0.85,
+    "matchedAt": "2026-12-26T14:19:35.251Z"
   },
   "272b253e56": {
     "handle": "ticbon",
@@ -3491,10 +3502,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/sbovHWRQ0J20201/status/2118282517556170955",
+    "evidence": "https://x.com/sbovHWRQ0J20201/status/2136771502867411015",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "3255fb1504": {
     "handle": "SisioCraft",
@@ -4780,7 +4791,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/takasehatuenki/status/2135420948551795060",
+    "evidence": "https://x.com/takasehatuenki/status/2136658891886977237",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -7015,7 +7026,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/takonaction_/status/2123390402829148274",
+    "evidence": "https://x.com/takonaction_/status/2136430251546923519",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -10201,11 +10212,12 @@
     "avatar": "https://pbs.twimg.com/profile_images/1959821561336385536/OevMa7Qx_200x200.jpg",
     "userId": "1959423007073746944",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/tachikomanokai/status/2136798491079065900",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "8f08866f1f": {
     "handle": "mikumikud",
@@ -10915,10 +10927,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/toshihikoito/status/2129840031762366966",
+    "evidence": "https://x.com/toshihikoito/status/2136364114129916079",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "9aecb590f5": {
     "handle": "tdgFMdept",
@@ -13812,7 +13824,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/tanigawa152/status/2134460457234862529",
+    "evidence": "https://x.com/tanigawa152/status/2136744229132959767",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14325,7 +14337,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/studiotemo/status/2125272672217301027",
+    "evidence": "https://x.com/studiotemo/status/2136682944400126383",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -15543,9 +15555,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1219257086988546048/c8nJnrnI_200x200.jpg",
     "userId": "139594963",
     "confidence": "high",
-    "source": "both",
-    "score": 1.1,
-    "evidence": "https://x.com/getem5420/status/2127374978979090495",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/getem5420/status/2136741548201279887",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
