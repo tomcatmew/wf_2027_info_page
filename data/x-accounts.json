@@ -34,18 +34,6 @@
     "backfilled": true,
     "context": true
   },
-  "2021843270": {
-    "handle": "garagetaka",
-    "name": "ガレタカ@ 雪狂部屋",
-    "avatar": "https://pbs.twimg.com/profile_images/1459318994541101059/o71pRlcE_200x200.jpg",
-    "userId": "255002009",
-    "confidence": "medium",
-    "source": "typeahead",
-    "score": 0.88,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
-  },
   "2660968941": {
     "handle": "modmagic2024",
     "name": "modmagic",
@@ -2112,9 +2100,9 @@
     "name": "Zero Two Studio",
     "avatar": "https://pbs.twimg.com/profile_images/1375686148752871424/oHjDNdJk_200x200.jpg",
     "userId": "1375685994138251271",
-    "confidence": "medium",
+    "confidence": "high",
     "source": "typeahead",
-    "score": 0.9,
+    "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true
   },
@@ -6037,8 +6025,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1659457753738547200/URVncLBZ_200x200.jpg",
     "userId": "1659423007457280000",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/mekappal/status/2135988722739171355",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -17810,11 +17799,12 @@
     "avatar": "https://pbs.twimg.com/profile_images/915884917946335232/Pj17ySnz_200x200.jpg",
     "userId": "840921704532652032",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/the_minmashi/status/2136734023062102351",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "ff3d8960bd": {
     "handle": "LDP730",

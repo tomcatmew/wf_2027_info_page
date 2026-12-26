@@ -314,9 +314,10 @@
     ]
   },
   "36267c2d13": {
-    "ja": "申請6作品すべて許諾、新作と再販あり。新作「瑠璃」（瑠璃の宝石、石を叩くギミック付き）は15個販売予定。",
-    "en": "All six applications licensed, new and rerun; the new Ruri kit with a hammering gimmick is planned at 15 units.",
+    "ja": "新作は『ヤニねこ』佐藤静江（14,000円・15個）と『瑠璃の宝石』瑠璃（石を叩くギミック付き・15個予定）。申請6作品すべて許諾、再販もあり。",
+    "en": "New kits: Shizue Sato from Yani Neko (¥14,000, 15 units) and Ruri with a hammering gimmick (15 planned). All six applications licensed; reruns too.",
     "posts": [
+      "2136719325407101407",
       "2135691732503474447",
       "2134990721887396119",
       "2133975520023085448",
@@ -2643,7 +2644,15 @@
     "ja": "「攻殻機動隊」草薙素子の組み立てキット（全高260mm、¥27,000）。ナズナとオリジナル作品は展示。",
     "en": "Ghost in the Shell Motoko Kusanagi kit (260 mm, ¥27,000); Nazuna and original works on display.",
     "posts": [
-      "2136700403438043464"
+      "2136700403438043464",
+      "2136058419618673078"
+    ]
+  },
+  "fee709cc21": {
+    "ja": "再販はバルタン星人（セミアレンジ）、掃除屋 心、指人形2種。新作は指人形セットと未公表の1点を予定。",
+    "en": "Reissues of Alien Baltan, Shin the cleaner and two finger puppet pairs; a new finger puppet set and one undisclosed new work planned.",
+    "posts": [
+      "2136734023062102351"
     ]
   }
 }

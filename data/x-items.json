@@ -30501,5 +30501,73 @@
       "ja": "草薙素子の許諾を得てお品書きを公開。ナズナとオリジナル作品は展示。",
       "en": "Lineup posted after the Motoko Kusanagi licence was granted; Nazuna and original works are display items."
     }
+  },
+  "2136719325407101407": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ヤニねこ 佐藤静江",
+        "price": "¥14,000",
+        "qty": "15個",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の新作『ヤニねこ』佐藤静江の原型を公開。14,000円、15個販売。",
+      "en": "Reveals the prototype of its new WF2027 Winter kit, Shizue Sato from Yani Neko: ¥14,000, 15 units."
+    }
+  },
+  "2136030246873006543": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "冬コミ（C109）のお品書きの告知。",
+      "en": "Item list for Comiket 109, not Wonder Festival."
+    }
+  },
+  "2136320026714284481": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ストライクドッグが各販売店で予約受付を開始したという告知。",
+      "en": "Announces that shop pre-orders for Strike Dog have opened."
+    }
+  },
+  "2136058419618673078": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "少佐（草薙素子）の版権の判定がまだ出ず、ワンフェスに間に合うか心配している。",
+      "en": "The licence decision for the Major (Motoko Kusanagi) was still pending, and it might not come in time for WF."
+    }
+  },
+  "2136734023062102351": {
+    "wf": true,
+    "items": [
+      {
+        "name": "バルタン星人（セミアレンジ）",
+        "note": "再販"
+      },
+      {
+        "name": "掃除屋 心",
+        "note": "再販"
+      },
+      {
+        "name": "指人形 煙＆キクラゲ",
+        "note": "再販"
+      },
+      {
+        "name": "指人形 会川＆栗鼠",
+        "note": "再販"
+      },
+      {
+        "name": "指人形セット",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の版権がすべて許諾。バルタン星人や掃除屋 心、指人形の再販と、新作の指人形セットほか1点を予定。",
+      "en": "All WF2027 Winter licences granted: reissues of Alien Baltan, Shin the cleaner and finger puppets, plus a new finger puppet set and one undisclosed new work."
+    }
   }
 }
