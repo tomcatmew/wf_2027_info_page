@@ -8509,7 +8509,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/SsssTh_S4/status/2134290093519327441",
+    "evidence": "https://x.com/SsssTh_S4/status/2136646900384448527",
     "matchedAt": "2026-12-21T18:10:58.922Z",
     "backfilled": true,
     "context": true
@@ -10120,7 +10120,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/KowMatsu/status/2134493734352142505",
+    "evidence": "https://x.com/KowMatsu/status/2136441719650746680",
     "matchedAt": "2026-12-21T18:10:58.922Z",
     "backfilled": true,
     "context": true
@@ -17134,10 +17134,12 @@
     "avatar": "https://pbs.twimg.com/profile_images/1949995079663570944/J2mUkDpY_200x200.jpg",
     "userId": "1949994752797265921",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/studio_ohka/status/2136507490561040573",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "f577f419e8": {
     "handle": "oktruetho",

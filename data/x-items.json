@@ -30351,5 +30351,84 @@
       "ja": "ARTPLA ゆるキャン△キャンプセット再販の予約開始の告知。",
       "en": "Pre-orders open for the ARTPLA Laid-Back Camp camping set reissue."
     }
+  },
+  "2136646900384448527": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゴライアン（ウルトラマンSTORY 0）",
+        "note": "当日版権許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "『ウルトラマンSTORY 0』のゴライアンも当日版権の許諾を取得。",
+      "en": "Same-day licence also granted for Golian from Ultraman STORY 0."
+    }
+  },
+  "2136441719650746680": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027W向けキットを組んだ状態の写真を公開。",
+      "en": "Photos of the WF2027W kit assembled."
+    }
+  },
+  "2136440891736994185": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027W向けキットは全6パーツで、黒い部分以外は色ごとに分割。",
+      "en": "The WF2027W kit has 6 parts, split by colour except for the black areas."
+    }
+  },
+  "2136604174225932288": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027Wのタグを付けて写真2枚を公開。",
+      "en": "Two photos posted with the WF2027W tag."
+    }
+  },
+  "2136429795164799335": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ヴィータ（魔法少女リリカルなのは EXCEEDS）",
+        "note": "出力品キット、アイゼンに点灯ギミック"
+      }
+    ],
+    "summary": {
+      "ja": "新作ヴィータの仮組を公開。出力品キットで販売し、詳細は年明け以降。",
+      "en": "Test assembly of the new Vita, to be sold as a 3D-printed kit; details after New Year."
+    }
+  },
+  "2136448725111500996": {
+    "wf": true,
+    "items": [
+      {
+        "name": "クレンホウ・トウカ（麻雀ファイトガール）",
+        "note": "新作、許諾済み"
+      },
+      {
+        "name": "トイトイ（バニー）（麻雀ファイトガール）",
+        "note": "再販、許諾済み"
+      },
+      {
+        "name": "タテナオリ・セン（青春チアリーダー）（麻雀ファイトガール）",
+        "note": "再販、許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "麻雀ファイトガールの新作クレンホウ・トウカと、トイトイ、タテナオリ・センの再販の許諾を取得。",
+      "en": "Licences granted for a new Mahjong Fight Girl kit, クレンホウ・トウカ, and reissues of トイトイ and タテナオリ・セン."
+    }
+  },
+  "2136507490561040573": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス新作2点の3Dモデルが完成し、これから旋盤とフライスで削り出す。",
+      "en": "3D models of two new WF works are finished; machining by lathe and mill comes next."
+    }
   }
 }

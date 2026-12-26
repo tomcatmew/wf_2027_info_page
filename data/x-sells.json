@@ -1806,9 +1806,10 @@
     ]
   },
   "79b766348a": {
-    "ja": "ウルトラマンコスモス エクリプスモード、カオスウルトラマンカラミティ、ウルトラマンテオ、ファウストなどウルトラマン関連を最大5商品。両日出展。",
-    "en": "Up to five Ultraman items, including Cosmos Eclipse Mode, Chaos Ultraman Calamity, Ultraman Theo and Faust; both days.",
+    "ja": "ウルトラマンコスモス エクリプスモード、カオスウルトラマンカラミティ、ウルトラマンテオ、ファウスト、ゴライアンなどウルトラマン関連を最大5商品。両日出展。",
+    "en": "Up to five Ultraman items: Cosmos Eclipse Mode, Chaos Ultraman Calamity, Ultraman Theo, Faust and Golian; both days.",
     "posts": [
+      "2136646900384448527",
       "2134290093519327441",
       "2132114396726067402",
       "2132109356271555059",
@@ -1819,6 +1820,8 @@
     "ja": "1/20 アルバトロ・ナル・エイジ・アスカ(第2部)（許諾済み）と、サイバーフォーミュラのミニヘッドシリーズ追加作。詳細は後日。",
     "en": "1/20 Albatro Null Age Asuka (Part 2), licence granted, and a new Cyber Formula mini head; details to follow.",
     "posts": [
+      "2136441719650746680",
+      "2136440891736994185",
       "2134493734352142505",
       "2131358553944601006"
     ]
@@ -1897,6 +1900,7 @@
     "ja": "新作のFGO「蒼崎青子」（許諾取得済み、制作中）。「レミエール」も制作中。",
     "en": "New licensed Aoko Aozaki from Fate/Grand Order, in production; レミエール is also in progress.",
     "posts": [
+      "2136604174225932288",
       "2135279090844512531",
       "2125889042831339740"
     ]
@@ -1929,15 +1933,17 @@
     "ja": "新作『魔法少女リリカルなのは EXCEEDS』ヴィータ（許諾取得済み）。",
     "en": "New licensed Vita from Magical Girl Lyrical Nanoha EXCEEDS.",
     "posts": [
+      "2136429795164799335",
       "2135344258337194268",
       "2128650001509392623",
       "2122934412501545454"
     ]
   },
   "edfd4073cd": {
-    "ja": "新作「1/100 ゲムズ・ボック」（電脳戦機バーチャロン オラトリオ・タングラム、許諾取得済み）。",
-    "en": "New licensed 1/100 Gemuz-Bok from Virtual On: Oratorio Tangram.",
+    "ja": "新作の1/100 ゲムズ・ボック（バーチャロン）とクレンホウ・トウカ（麻雀ファイトガール）、再販のトイトイ、タテナオリ・セン。すべて許諾済み。",
+    "en": "New 1/100 Gemuz-Bok (Virtual On) and クレンホウ・トウカ (Mahjong Fight Girl), plus reissues of トイトイ and タテナオリ・セン; all licensed.",
     "posts": [
+      "2136448725111500996",
       "2135304660462579785",
       "2135304417163591771",
       "2135304078913855769"
@@ -2620,6 +2626,13 @@
     "en": "Licensed Evangelion sofubi piece. Both days.",
     "posts": [
       "2136407669275771124"
+    ]
+  },
+  "f550a5635c": {
+    "ja": "新作2点（3Dモデル完成、旋盤とフライスで削り出し予定）。",
+    "en": "Two new works; 3D models finished, to be machined by lathe and mill.",
+    "posts": [
+      "2136507490561040573"
     ]
   }
 }
