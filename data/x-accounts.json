@@ -2338,13 +2338,13 @@
   },
   "22e7d67932": {
     "handle": "harusan_1217",
-    "name": "はるさん はる☆どり コミティア 158 R34",
+    "name": "はるさん はる☆どり ワンフェス2027W両日",
     "avatar": "https://pbs.twimg.com/profile_images/3679817755/0557deaaef159684a0f0ea0b03a0ac7c_200x200.jpeg",
     "userId": "151771298",
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/harusan_1217/status/2132699732179104013",
+    "evidence": "https://x.com/harusan_1217/status/2137053873357684894",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -2772,7 +2772,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/otanyanko/status/2135662949079421320",
+    "evidence": "https://x.com/otanyanko/status/2137126487405060286",
     "matchedAt": "2026-12-21T18:10:58.922Z",
     "backfilled": true,
     "context": true
@@ -10261,11 +10261,12 @@
     "avatar": "https://pbs.twimg.com/profile_images/648489948891353088/9y2gTAQi_200x200.jpg",
     "userId": "3714439213",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/top_fuchi/status/2137168433959800932",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "8f78739afb": {
     "handle": "MSRC05347939",
@@ -16657,7 +16658,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/sisioumaru/status/2135369763631337502",
+    "evidence": "https://x.com/sisioumaru/status/2136071173167517983",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true
   },
