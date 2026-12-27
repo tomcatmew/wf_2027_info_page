@@ -31760,5 +31760,292 @@
       "ja": "ワンフェスの準備中。許諾待ちは残り1アイテムで、現在の許諾リストを画像で公開。",
       "en": "Preparing for WF; one licence answer is still pending, and the current list of licensed items is shown in the image."
     }
+  },
+  "2136430024328884454": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "当日版権の審査結果が年内に届かず不安だというつぶやき（作品名なし）。",
+      "en": "Worries that the one-day licence result did not arrive this year; names no item."
+    }
+  },
+  "2136360582697890033": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新作のワックス原型を金型工場に預けたという報告（WFへの言及なし）。",
+      "en": "Reports handing a new work's wax master to the mould factory; no mention of WF."
+    }
+  },
+  "2136386479622586398": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "おにまい 1/4フィギュア2種の通常予約受付の案内。",
+      "en": "Regular pre-orders for two 1/4 Onimai figures."
+    }
+  },
+  "2136386472815075367": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "バニーガーデン 1/4フィギュア2種の通常予約受付の案内。",
+      "en": "Regular pre-orders for two 1/4 Bunny Garden figures."
+    }
+  },
+  "2136295893544354163": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "プリズマ☆イリヤ クロエ・美遊 1/4フィギュアの通常予約受付の案内。",
+      "en": "Regular pre-orders for 1/4 Chloe and Miyu figures (Prisma Illya)."
+    }
+  },
+  "2136295884564357324": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "「逆転裁判」コラボカフェ大阪会場の限定メニューと座席予約の案内。",
+      "en": "Ace Attorney collaboration cafe in Osaka: limited menu and seat reservations."
+    }
+  },
+  "2136295874523468101": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デート・ア・ライブV 時崎狂三 1/4フィギュアの通常予約受付の案内。",
+      "en": "Regular pre-orders for a 1/4 Kurumi Tokisaki figure (Date A Live V)."
+    }
+  },
+  "2137183895615668527": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ステゴ（ウマ娘）",
+        "note": "新作キット"
+      },
+      {
+        "name": "ちっちゃいナカヤマ（ウマ娘）",
+        "note": "新作キット"
+      }
+    ],
+    "summary": {
+      "ja": "版権申請が全て許諾され、WF2027冬に両日参加してウマ娘のキットを販売。新作はステゴとちっちゃいナカヤマ。",
+      "en": "All licence applications were granted; selling Uma Musume kits on both days, with new works Stego and a small Nakayama."
+    }
+  },
+  "2137025378162225260": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "3600円かかったという個人的なつぶやき。",
+      "en": "A personal remark about having spent 3,600 yen."
+    }
+  },
+  "2136662584053072044": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスから振込用紙が届いたというつぶやき。",
+      "en": "Remark that the payment slip from Wonder Festival arrived."
+    }
+  },
+  "2136507307026719123": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WFでは許諾を得たアイテムがほかにも控えているとの予告。",
+      "en": "Teases that more licensed items are coming for WF."
+    }
+  },
+  "2137027965557084555": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "大阪日本橋の店舗での年末カラー【みそか】販売開始の案内。",
+      "en": "Year-end colour 'Misoka' now on sale at a shop in Osaka Nipponbashi."
+    }
+  },
+  "2137033703125868739": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミックマーケット109のお品書きとスペースの案内。",
+      "en": "Lineup and booth for Comic Market 109."
+    }
+  },
+  "2137161682472583626": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF冬のブースで商品サンプルに加え、帯広チーム3名によるコンバットドールの塗装作例を展示予定。",
+      "en": "At the WF Winter booth, painted Combat Doll examples by three Obihiro team members will be shown alongside product samples."
+    }
+  },
+  "2136700560174887300": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "大雪被害がWFの日程に起きないようにとのつぶやき。",
+      "en": "Hopes heavy snow will not hit the WF dates."
+    }
+  },
+  "2136697083839311936": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "塗装作例の進捗を見た感想と、WFへの意気込み。",
+      "en": "Thoughts on the painted examples' progress and his aims for WF."
+    }
+  },
+  "2136327063963587064": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "検査結果と年末の予定についての近況。年越しはワンフェス準備とのこと。",
+      "en": "Personal update on a medical result and year-end plans; will spend New Year preparing for WF."
+    }
+  },
+  "2137014514738774498": {
+    "wf": true,
+    "items": [
+      {
+        "name": "オリキャラ SDラビ",
+        "note": "WF用粗品・18禁"
+      }
+    ],
+    "summary": {
+      "ja": "WF用の粗品、オリジナルキャラ「SDラビ」のデカールが完成。アヤナミのサンプルと一緒に塗装予定。18禁。",
+      "en": "Decals arrived for the original character SD Rabi, a small extra for WF (18+); to be painted together with the Ayanami sample."
+    }
+  },
+  "2136283788577812891": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "配合違いで透明化したNG品をアウトレットで出したいという話（WFとの関連は不明）。",
+      "en": "Talks about offering clear miscast parts as outlet items; no clear link to WF."
+    }
+  },
+  "2137198662988238925": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "まずはワンフェスに集中するという近況のつぶやき。",
+      "en": "Remark about focusing on Wonder Festival first."
+    }
+  },
+  "2137104696439701868": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ソフビブランド Blue pill toy がWF2027Wでディーラーデビューするとの挨拶。",
+      "en": "Introduces Blue pill toy, a sofubi brand making its dealer debut at WF2027W."
+    }
+  },
+  "2136792097290354819": {
+    "wf": true,
+    "items": [
+      {
+        "name": "黒いドラゴンさん",
+        "note": "黒いオーラのエフェクト付き"
+      },
+      {
+        "name": "ミントネコタケ"
+      }
+    ],
+    "summary": {
+      "ja": "コミケ・クリマ・ワンフェスに持っていくフィギュアの紹介：黒いドラゴンさんとミントネコタケ。",
+      "en": "Introduces figures to be brought to Comiket, Creema and WF: a black dragon with aura effect and Mint Nekotake."
+    }
+  },
+  "2137125309950664971": {
+    "wf": true,
+    "items": [
+      {
+        "name": "NEYさんのバディ胸像 ガレージキット"
+      },
+      {
+        "name": "NEYさんのバディ胸像 完成品",
+        "note": "組み立て済みですぐ飾れる"
+      }
+    ],
+    "summary": {
+      "ja": "版権お品書きの「完成品」の説明：NEYさんのバディ胸像はガレキのほか、組み立て済みの完成品もある。",
+      "en": "Explains the 'finished' entry on the licensed lineup: NEY's buddy bust comes as a garage kit and as an assembled finished piece."
+    }
+  },
+  "2136389607885353398": {
+    "wf": true,
+    "items": [
+      {
+        "name": "雄英高校体操服セット（僕のヒーローアカデミア）"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス準備中。ヒロアカ雄英高校の体操服の袖口を縫製している様子。",
+      "en": "Preparing for WF: sewing the cuffs of the My Hero Academia U.A. gym uniform."
+    }
+  },
+  "2136354649674551727": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "初音ミク 17周年Ver. 1/7フィギュアの店舗発売の案内。",
+      "en": "Shop release of the Hatsune Miku 17th Anniversary 1/7 figure."
+    }
+  },
+  "2136354580707639680": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "リボルテック エステル・ブライトの店舗発売の案内。",
+      "en": "Shop release of Revoltech Estelle Bright."
+    }
+  },
+  "2136354511585456333": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "リボルテック 城之内克也の店舗発売の案内。",
+      "en": "Shop release of Revoltech Katsuya Jonouchi."
+    }
+  },
+  "2136354303967412349": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "リボルテック アメイジング・ヤマグチ リュウ・ハヤブサの店舗発売の案内。",
+      "en": "Shop release of Revoltech Amazing Yamaguchi Ryu Hayabusa."
+    }
+  },
+  "2136994372495560805": {
+    "wf": true,
+    "items": [
+      {
+        "name": "KOC 茨木彰 キングギドラ1964 ガレージキット（M-ARTS製）",
+        "note": "さるタジラさん彩色サンプルを展示予定"
+      }
+    ],
+    "summary": {
+      "ja": "開発中のKOC 茨木彰「キングギドラ1964」ガレージキットの、さるタジラさん彩色サンプルをワンフェスのブースで展示予定。",
+      "en": "A sample of the KOC Akira Ibaraki King Ghidorah 1964 garage kit, painted by Sarutajira, will be shown at the WF booth."
+    }
+  },
+  "2136787815350616222": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミックマーケット109のお品書き（メイキング本など）。",
+      "en": "Lineup for Comic Market 109 (making-of books)."
+    }
+  },
+  "2136723620668018949": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "お品書きを作って差し入れの塗装をするというつぶやき。",
+      "en": "Remark about making a lineup sheet and painting a gift."
+    }
   }
 }
