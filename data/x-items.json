@@ -31199,5 +31199,317 @@
       "ja": "コミケC109（12/29）のお品書きと会場割引の案内。",
       "en": "Item list and venue discounts for Comiket C109 on Dec 29."
     }
+  },
+  "2136422227981770761": {
+    "wf": true,
+    "items": [
+      {
+        "name": "オルクセンユニット（オルクセン王国史）"
+      }
+    ],
+    "summary": {
+      "ja": "WFで販売するオルクセンユニットについてのnote記事を紹介。",
+      "en": "Links a note article about the Orcsen Unit kits to be sold at WF."
+    }
+  },
+  "2137075252694052879": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "Monster Drive 1周年・ペイント10周年の節目として、ワンフェス2027冬から企画を始める予定で、コラボも決定済み（内容は未発表）。",
+      "en": "Plans a special project starting at WF2027 Winter for Monster Drive's 1st and his 10th painting anniversary; a collaboration is set but not yet revealed."
+    }
+  },
+  "2136693547264819698": {
+    "wf": true,
+    "items": [
+      {
+        "name": "零崎人識",
+        "note": "許諾済み"
+      },
+      {
+        "name": "ヴィネット風コウ",
+        "note": "許諾済み"
+      },
+      {
+        "name": "ヴィネット風りりむ",
+        "note": "許諾済み"
+      },
+      {
+        "name": "木之本桜",
+        "note": "許諾済み"
+      },
+      {
+        "name": "ファプタとファプタ",
+        "note": "許諾済み"
+      },
+      {
+        "name": "シグウィン メリュジーヌver",
+        "note": "回答待ち"
+      },
+      {
+        "name": "照",
+        "note": "回答待ち"
+      },
+      {
+        "name": "照 キービジュver",
+        "note": "回答待ち"
+      },
+      {
+        "name": "イアス 充電中ver",
+        "note": "回答待ち"
+      },
+      {
+        "name": "イアス お昼寝ver",
+        "note": "回答待ち"
+      }
+    ],
+    "summary": {
+      "ja": "冬ワンフェスの版権状況：零崎人識、ヴィネット風コウ・りりむ、木之本桜、ファプタとファプタが許諾済み、5作品は回答待ち。",
+      "en": "Licence status for Winter WF: five items granted (Hitoshiki Zerozaki, Vinette-style Kou and Ririmu, Sakura Kinomoto, Faputa and Faputa), five awaiting a reply."
+    }
+  },
+  "2137082404401754296": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "3Dプリンターの出力が順調だという近況。",
+      "en": "A note that the 3D printer has had no failed prints so far."
+    }
+  },
+  "2137033182059123065": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "個人的に作ったライブステージ模型の話で、ワンフェス頒布品の告知ではない。",
+      "en": "About a live stage model built for personal use, not a WF item announcement."
+    }
+  },
+  "2137012557219279100": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ディフォルメMa.Kスーパージェリー",
+        "note": "新発売・当日版権許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "当日版権許諾を得た新発売「ディフォルメMa.Kスーパージェリー」を製造中。全て仮組みしてから梱包する。",
+      "en": "The newly licensed Deformed Ma.K Super Jerry is in production; every kit is test-fitted before packing."
+    }
+  },
+  "2137052376297304407": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス用のパッケージを作っているという作業報告。",
+      "en": "A work note about making packaging for WF."
+    }
+  },
+  "2136811529572085871": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ガメラG3",
+        "qty": "少数",
+        "note": "約30cm"
+      }
+    ],
+    "summary": {
+      "ja": "WFで販売予定のガメラG3（約30cm、ポーズ1種）を塗装中。少数販売。",
+      "en": "Gamera G3 (about 30 cm, one pose) planned for sale at WF is being painted; small quantity."
+    }
+  },
+  "2136998036794753530": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "魂ウェブ商店の受注締切の案内。",
+      "en": "A Tamashii Web Shop order deadline reminder."
+    }
+  },
+  "2136990717910421818": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "魂ウェブ商店の受注締切の案内。",
+      "en": "A Tamashii Web Shop order deadline reminder."
+    }
+  },
+  "2136982662753730848": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "魂ウェブ商店の受注締切の案内。",
+      "en": "A Tamashii Web Shop order deadline reminder."
+    }
+  },
+  "2136597903376527514": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "CHANGEARTS ドラゴンボール2商品の一般店頭発売の案内。",
+      "en": "Retail release notice for two CHANGEARTS Dragon Ball items."
+    }
+  },
+  "2136406598411264020": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "CHANGEARTS カプセルハウスの一般店頭発売の紹介動画。",
+      "en": "A promo video for the retail release of CHANGEARTS Capsule House."
+    }
+  },
+  "2136405340854096097": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "CHANGEARTS ブルマのバイクの一般店頭発売の紹介動画。",
+      "en": "A promo video for the retail release of CHANGEARTS Bulma's Bike."
+    }
+  },
+  "2137118062109491367": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "合同卓のDaedalus Factoryから申請した版権アイテムは全て許諾済み。ヒロアカとハイキュー!!のアイテムを製作中で、オリジナルアイテムは後日告知。",
+      "en": "All licensed items applied for through the shared Daedalus Factory table are approved; MHA and Haikyu!! items are in production, originals to be announced later."
+    }
+  },
+  "2136998823566426200": {
+    "wf": true,
+    "items": [
+      {
+        "name": "僕のヒーローアカデミア 体操服"
+      },
+      {
+        "name": "ハイキュー!! 音駒ジャージ"
+      },
+      {
+        "name": "ドール用インナー（オリジナル）"
+      }
+    ],
+    "summary": {
+      "ja": "卓の版権アイテムのお品書き一覧。ヒロアカ体操服、ハイキュー!!音駒ジャージに加え、オリジナルのドール用インナーなども販売予定。",
+      "en": "The table's list of licensed items; besides the MHA gym uniform and Haikyu!! Nekoma jersey, original doll innerwear is also planned."
+    }
+  },
+  "2137083666044219567": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "今回のワンフェスでの新作販売は断念し、原型展示を目標にする。",
+      "en": "Gives up selling the new work at this WF and aims to display the prototype instead."
+    }
+  },
+  "2137075546144264576": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "進捗が悪く、今回のワンフェスでは新作を販売まで持っていけないかもしれない。",
+      "en": "Progress is poor and the new work may not be ready for sale at this WF."
+    }
+  },
+  "2137056976484061666": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "予約していたS.H.Figuartsのキラ・ヤマトが届いたという購入報告。",
+      "en": "A report on receiving a pre-ordered S.H.Figuarts Kira Yamato."
+    }
+  },
+  "2136783980040950137": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "仕事とワンフェス作業のスケジュールについての近況。",
+      "en": "Small talk about juggling work and WF preparation."
+    }
+  },
+  "2137096067560939863": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027冬に向けた制作の進捗。初めてのパーツ分割に挑戦中。",
+      "en": "Progress toward WF2027 Winter: trying part splitting for the first time."
+    }
+  },
+  "2137068578113458623": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "先の投稿の訂正：出展はワンフェス2027冬。",
+      "en": "A correction to an earlier post: the show is WF2027 Winter."
+    }
+  },
+  "2137066497474527636": {
+    "wf": true,
+    "items": [
+      {
+        "name": "1/8 ラプラス・ダークネス 束の間の休憩ver（hololive）",
+        "note": "再販"
+      },
+      {
+        "name": "1/6 ラプラス・ダークネス ～星に願いを～（hololive）",
+        "note": "展示のみ"
+      }
+    ],
+    "summary": {
+      "ja": "カバー株式会社からラプラス・ダークネスの当日版権許諾。1/8 束の間の休憩verを再販、1/6 ～星に願いを～は展示のみ。",
+      "en": "Cover Corp. granted the event licence for Laplus Darkness: the 1/8 \"short break\" version is reissued, the 1/6 \"Wish upon a Star\" version is display only."
+    }
+  },
+  "2136453154304852044": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ109のお品書き。",
+      "en": "The lineup for Comiket 109."
+    }
+  },
+  "2137014215928127630": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "NHN PlayArtから当日版権の許諾を得て、2月13・14日のワンフェスで#コンパスのアイテム（画像掲載）を販売・展示する。",
+      "en": "With the event licence from NHN PlayArt, the #Compass items shown in the images will be sold and displayed at WF on Feb 13–14."
+    }
+  },
+  "2137078564772364783": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "許諾作品の版権料を支払ったという近況。",
+      "en": "A note that the licence fees have been paid."
+    }
+  },
+  "2136742272905707608": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "くじの話と、過去のWFでの企画の思い出。",
+      "en": "About a lottery draw, with a memory of a past WF."
+    }
+  },
+  "2136476668802011575": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "忘年会と休みの予定の近況。",
+      "en": "Small talk about a year-end party and holiday plans."
+    }
+  },
+  "2137068811190931672": {
+    "wf": true,
+    "items": [
+      {
+        "name": "アルティナ（シャイニング・ブレイド）",
+        "note": "1/5スケール、アイボリーレジンの可能性"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス2027冬に出すシャイニング・ブレイドのアルティナ（1/5スケール）を仮組中。冬はアイボリーレジンになるかもしれない。",
+      "en": "Test-fitting the 1/5 Altina (Shining Blade) for WF2027 Winter; it may be cast in ivory resin this time."
+    }
   }
 }

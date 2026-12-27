@@ -1034,7 +1034,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/jyasinnmokkosu/status/2135711140508479866",
+    "evidence": "https://x.com/jyasinnmokkosu/status/2135712026907557931",
     "matchedAt": "2026-12-23T16:58:27.860Z",
     "backfilled": true,
     "context": true
@@ -1047,7 +1047,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/SKULL_CUBE/status/2135706611037659629",
+    "evidence": "https://x.com/SKULL_CUBE/status/2137075252694052879",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -3392,8 +3392,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "30dbfa221c": {
     "handle": "akainokiki",
@@ -4084,7 +4084,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/tsukishigure_nk/status/2135550118610997295",
+    "evidence": "https://x.com/tsukishigure_nk/status/2136693547264819698",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true
   },
@@ -7097,7 +7097,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/mitarashilab/status/2135702170184171603",
+    "evidence": "https://x.com/mitarashilab/status/2137012557219279100",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -7121,7 +7121,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/akakttt31/status/2135682040783900977",
+    "evidence": "https://x.com/akakttt31/status/2137052376297304407",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -10506,7 +10506,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/takurou19930322/status/2134161522641518600",
+    "evidence": "https://x.com/takurou19930322/status/2136783980040950137",
     "matchedAt": "2026-12-18T13:14:15.576Z",
     "backfilled": true,
     "context": true
@@ -13397,10 +13397,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/keycapfk/status/2131744735685734504",
+    "evidence": "https://x.com/keycapfk/status/2136453154304852044",
     "matchedAt": "2026-12-22T20:22:26.503Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "bdd811da67": {
     "handle": "pppppndsaaaaan",
@@ -14533,7 +14533,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/taro_Hanuma/status/2135317936172826969",
+    "evidence": "https://x.com/taro_Hanuma/status/2137014215928127630",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14896,7 +14896,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/t_tomora/status/2127723574954021135",
+    "evidence": "https://x.com/t_tomora/status/2136972011146723459",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -15183,7 +15183,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/MusicBOX5555555/status/2135306854368727393",
+    "evidence": "https://x.com/MusicBOX5555555/status/2136283368476282885",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -16332,7 +16332,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/rizaadou/status/2130797145607516357",
+    "evidence": "https://x.com/rizaadou/status/2136742272905707608",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true
   },
@@ -16514,7 +16514,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/pucooon1/status/2135328394577580205",
+    "evidence": "https://x.com/pucooon1/status/2136476668802011575",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true
   },
@@ -17901,7 +17901,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/votorakichi/status/2135676243840467342",
+    "evidence": "https://x.com/votorakichi/status/2136774583785263572",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true
   },
