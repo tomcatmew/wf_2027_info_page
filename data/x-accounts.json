@@ -3186,6 +3186,16 @@
     "context": true,
     "backfilled": true
   },
+  "2e24f4e5c2": {
+    "handle": "Mindinfection",
+    "name": "Mind Infection",
+    "avatar": "https://pbs.twimg.com/profile_images/2182943864/tumblr_lr2s1dmP1N1qjvujxo1_500_200x200.jpg",
+    "userId": "568696980",
+    "confidence": "medium",
+    "source": "typeahead",
+    "score": 0.85,
+    "matchedAt": "2026-12-27T02:17:20.480Z"
+  },
   "2e27326c8c": {
     "handle": "orirobo_KIBOU",
     "name": "オリロボ工房_希望@wf2026s 4-29-11",
@@ -4343,7 +4353,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/AIsugee/status/2134584214867546135",
+    "evidence": "https://x.com/AIsugee/status/2136645753447854260",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -6573,7 +6583,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/masa_art1129/status/2135703937697321376",
+    "evidence": "https://x.com/masa_art1129/status/2136851625734238456",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -9055,7 +9065,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/KominoBu94167/status/2134619114337644809",
+    "evidence": "https://x.com/KominoBu94167/status/2136989524102349256",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -12155,7 +12165,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/Futureman_3/status/2132124581288968495",
+    "evidence": "https://x.com/Futureman_3/status/2136864135677899181",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14377,7 +14387,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/kurokurohune/status/2134972653400371308",
+    "evidence": "https://x.com/kurokurohune/status/2136387138996596775",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -16387,18 +16397,6 @@
     "backfilled": true,
     "context": true
   },
-  "ea585e6319": {
-    "handle": "nnn_ttt44",
-    "name": "ゆまる🐱ゆまる展【AMBIVALENT】ありがとうございました✨",
-    "avatar": "https://pbs.twimg.com/profile_images/2083065020481785856/aT81ANWC_200x200.jpg",
-    "userId": "1071114436633550848",
-    "confidence": "high",
-    "source": "typeahead",
-    "score": 0.95,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true,
-    "context": true
-  },
   "eb3c057148": {
     "handle": "neko08pantsu",
     "name": "ねこぱんつ",
@@ -17016,7 +17014,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/MarieSato0904/status/2135683478289350861",
+    "evidence": "https://x.com/MarieSato0904/status/2136826670346805417",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -17661,7 +17659,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/Cthulhu_Art/status/2129897743930073362",
+    "evidence": "https://x.com/Cthulhu_Art/status/2136663320384163879",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
