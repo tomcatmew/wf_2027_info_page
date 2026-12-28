@@ -3499,7 +3499,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/tanymk/status/2136059151281467534",
+    "evidence": "https://x.com/tanymk/status/2136834181271613842",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -5072,8 +5072,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "48a14d4538": {
     "handle": "TOKYOGUNS",
@@ -5084,8 +5084,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "48e50e1b5a": {
     "handle": "NsXs29kwBS95878",
@@ -5108,8 +5108,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "48f293ee16": {
     "handle": "kitora_zoukei9",
@@ -5172,6 +5172,17 @@
     "backfilled": true,
     "context": true
   },
+  "49f461d248": {
+    "handle": "myogatani_",
+    "name": "茗荷谷兵州",
+    "avatar": "https://pbs.twimg.com/profile_images/1858363566031839232/YrPPmWvE_200x200.jpg",
+    "userId": "1858361272481546240",
+    "confidence": "medium",
+    "source": "typeahead",
+    "score": 0.88,
+    "matchedAt": "2026-12-28T06:28:51.966Z",
+    "context": true
+  },
   "4a0b4b1b22": {
     "handle": "kabby19927993",
     "name": "kaxtuta-",
@@ -5226,8 +5237,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "4bf5565d93": {
     "handle": "easterntokyo",
@@ -5284,7 +5295,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/noorigineventup/status/2136138153606234456",
+    "evidence": "https://x.com/noorigineventup/status/2137380174627049979",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -5994,10 +6005,12 @@
     "avatar": "https://pbs.twimg.com/profile_images/671491478191915008/kz0ebhO1_200x200.jpg",
     "userId": "103449939",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/skymanskyman/status/2136856557455552967",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "578e02abea": {
     "handle": "farbe",
@@ -7467,13 +7480,13 @@
   },
   "6a95cab8c2": {
     "handle": "yumemi_aceport",
-    "name": "夢見の森エースポート@12/12_TFO25",
+    "name": "夢見の森エースポート / C109 1日目(東7) U-45ab",
     "avatar": "https://pbs.twimg.com/profile_images/1551641804533297152/s87sUt8d_200x200.jpg",
     "userId": "1536411976292716544",
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/yumemi_aceport/status/2132409368692007392",
+    "evidence": "https://x.com/yumemi_aceport/status/2137425674768154751",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -12355,7 +12368,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/sind_583/status/2136123961859883359",
+    "evidence": "https://x.com/sind_583/status/2136122067846328804",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14230,7 +14243,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/nomisoakira/status/2135283842860880167",
+    "evidence": "https://x.com/nomisoakira/status/2137169635523076236",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -15454,15 +15467,15 @@
   "ddc5a2df45": {
     "handle": "puriyapuriwo",
     "name": "ぷり屋(WF2027W参加決定)",
-    "avatar": "https://pbs.twimg.com/profile_images/2135325164678344704/VPsc6ktd_200x200.jpg",
+    "avatar": "https://pbs.twimg.com/profile_images/2135809709819187200/ZjUyHqT1_200x200.jpg",
     "userId": "1268758228399054848",
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/puriyapuriwo/status/2134059423048008160",
+    "evidence": "https://x.com/puriyapuriwo/status/2137203656432971874",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "dde0c8dc72": {
     "handle": "nutsyottsu",
@@ -16916,7 +16929,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/yamuretsu/status/2135929361702453339",
+    "evidence": "https://x.com/yamuretsu/status/2137079642456789371",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true

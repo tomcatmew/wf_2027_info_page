@@ -32164,5 +32164,143 @@
       "ja": "『天外魔境 第四の黙示録』のゲイシャロボに許諾が下りた（変形合体はしない）。",
       "en": "Licence granted for Geisha Robo from Tengai Makyo: The Apocalypse IV (it does not transform or combine)."
     }
+  },
+  "2137371421303324958": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスは想像を超える、という一言（出展内容の情報なし）。",
+      "en": "A remark that Wonder Festival exceeds what you imagine; no information about the booth."
+    }
+  },
+  "2136974348225524143": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "フォロワーの版権許諾報告が続いて嬉しいという感想。",
+      "en": "Happy to see followers reporting their licence approvals; nothing about its own items."
+    }
+  },
+  "2136834181271613842": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "諸般の事情で没になった青空ひまり・熱海ナナの造形の紹介（販売なし）。",
+      "en": "Shows a scrapped Aozora Himari / Atami Nana sculpt that will not be sold."
+    }
+  },
+  "2136856557455552967": {
+    "wf": true,
+    "items": [
+      {
+        "name": "小悪魔チアガール",
+        "note": "冬WF用に制作中、販売は夏になる可能性あり"
+      }
+    ],
+    "summary": {
+      "ja": "冬WF用に小悪魔チアガールを制作中だが、販売は夏になるかもしれない。",
+      "en": "A teasing cheerleader figure is in progress for winter WF, but its sale may slip to summer."
+    }
+  },
+  "2137028685911990274": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ109（12/30）初出展の告知。",
+      "en": "Announcement of its first Comiket booth (C109, Dec 30)."
+    }
+  },
+  "2137425674768154751": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ109で頒布するレッドフードのドット絵缶バッジ（300円）の告知。",
+      "en": "Red Hood pixel-art badge (¥300) to be sold at Comiket 109."
+    }
+  },
+  "2137372734841909556": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ109 1日目（12/29）参加の告知。",
+      "en": "Announcement of its Comiket 109 day-one booth (Dec 29)."
+    }
+  },
+  "2137090209913221591": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ビー・バップ・ハイスクール特大ソフビ2体セットのオンライン再予約販売の告知。",
+      "en": "Online re-opening of pre-orders for the Be-Bop High School oversized sofubi set."
+    }
+  },
+  "2136970815308783884": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ビー・バップ・ハイスクール トオル＆ヒロシ特大ソフビの追加50セット再予約（オンライン）の告知。",
+      "en": "Online pre-orders for 50 more Toru & Hiroshi oversized sofubi sets."
+    }
+  },
+  "2137399477443170760": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "仕事納めと、WF準備を終わらせたいという近況。",
+      "en": "Year-end small talk that mentions wanting to finish WF preparations."
+    }
+  },
+  "2137020010833052050": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "夏WFに向けた新作の制作開始。",
+      "en": "Starting a new sculpt for summer WF."
+    }
+  },
+  "2137190290159231412": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "年明けにワンフェス用の塗装を始められるかという独り言。",
+      "en": "Wondering whether painting for Wonder Festival can start after New Year."
+    }
+  },
+  "2137382378721128551": {
+    "wf": true,
+    "items": [
+      {
+        "name": "メガフトアゴン（ソフビ）",
+        "note": "テストショット到着、量産がワンフェスに間に合うかは未定"
+      }
+    ],
+    "summary": {
+      "ja": "メガフトアゴンのテストショットが到着。量産がワンフェスにどれだけ間に合うかが課題。",
+      "en": "The Mega Futoagon test shot has arrived; how much of the production run will be ready for Wonder Festival is still open."
+    }
+  },
+  "2136945976980222197": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンダーフェスティバル2027冬に2月13・14日の両日出展（ブース番号は未定）。来年からの新作も仕上げ中。",
+      "en": "Exhibiting at WF2027 Winter on both Feb 13 and 14 (booth number not yet known); a new work for next year is being finished."
+    }
+  },
+  "2137169635523076236": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの準備を始めたという近況。",
+      "en": "Says preparations for Wonder Festival have started; no item details."
+    }
+  },
+  "2137393875333656844": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの卓番号は1月上旬頃に発表予定。質問はリプ欄やDMで受付。",
+      "en": "The Wonder Festival booth number will be announced in early January; questions are welcome by reply or DM."
+    }
   }
 }
