@@ -32302,5 +32302,93 @@
       "ja": "ワンフェスの卓番号は1月上旬頃に発表予定。質問はリプ欄やDMで受付。",
       "en": "The Wonder Festival booth number will be announced in early January; questions are welcome by reply or DM."
     }
+  },
+  "2137208855436353813": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF用の作品を制作中。翼パーツはできているが本体の進みが遅いとのこと。",
+      "en": "Work in progress for WF: the wings are made, but the body is coming along slowly."
+    }
+  },
+  "2137205198053609823": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス後に黄変しにくい透明の水洗いレジンを買いたいという話。",
+      "en": "Plans to buy clear, low-yellowing water-washable print resin after Wonder Festival."
+    }
+  },
+  "2137176563989004545": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WF用の複製でレジン量の計算が必要だったというつぶやき。",
+      "en": "A remark about needing to calculate resin amounts for WF casting."
+    }
+  },
+  "2137484653095456769": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "仕事納めの報告とワンフェス準備を進めたいというつぶやき。",
+      "en": "Finished one job for the year and needs to get on with Wonder Festival preparations."
+    }
+  },
+  "2137408281064996940": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "中山さんがWF2027Wに向けて型どりの準備中。粘土タイプのシリコンを試用している。",
+      "en": "Nakayama is preparing molds for WF2027W, testing a clay-type silicone."
+    }
+  },
+  "2137150713151267291": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "2027年の出展予定（12/27版）。2/13・14のワンダーフェスティバル冬（幕張メッセ）に出展。",
+      "en": "2027 event schedule (as of Dec 27): exhibiting at Wonder Festival Winter on Feb 13–14 at Makuhari Messe."
+    }
+  },
+  "2137206512506536034": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "韮沢スパイダーを買えなかったという話で、WFで買えないかと期待している。",
+      "en": "Could not buy the Nirasawa Spider and hopes to find it at WF."
+    }
+  },
+  "2137101525524914345": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "手のひらGK スペシャル COFFINの完成写真と、WFでの再版への期待。",
+      "en": "Photos of a finished Tenohira GK Special COFFIN and hopes for a reissue at WF."
+    }
+  },
+  "2137156546761199795": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ラムダデルタ（うみねこのなく頃に）の出力テスト。ワンフェスには間に合わず、3月のトレフェスオンラインに申請。",
+      "en": "Test print of Lambdadelta (Umineko): not ready for Wonder Festival, applied for Treasure Festa Online in March instead."
+    }
+  },
+  "2137179139522388344": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ネットストアで販売した《翅と風》のレビュー紹介と、コミックマーケット109での販売告知。",
+      "en": "A customer review of \"Wings and Wind\" and notice that it will be at Comic Market 109."
+    }
+  },
+  "2137027704281350162": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "12/30のコミックマーケット109出店と、桂の葉のプチネックレス「いろは」の紹介。",
+      "en": "Comic Market 109 on Dec 30 and an introduction of the katsura-leaf necklace \"Iroha\"."
+    }
   }
 }

@@ -309,7 +309,7 @@
   },
   "022e61dde6": {
     "handle": "ABCDOGS_tensh",
-    "name": "ABCDOGS🐾26&27日三宮センタープラザ/23～1月5日そごう千葉『鼻ぺちゃ展』",
+    "name": "ABCDOGS🐾12月23～1月5日そごう千葉『鼻ぺちゃ展』",
     "avatar": "https://pbs.twimg.com/profile_images/850979505002790912/eFbvnJg2_200x200.jpg",
     "userId": "850966704414793731",
     "confidence": "high",
@@ -3134,7 +3134,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/_MIDORO_/status/2130992470003683506",
+    "evidence": "https://x.com/_MIDORO_/status/2137205198053609823",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -5381,8 +5381,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "4e5bb2c27d": {
     "handle": "PROTOTYPE_info",
@@ -5615,6 +5615,17 @@
     "backfilled": true,
     "context": true
   },
+  "50b5964e3b": {
+    "handle": "ActionMade",
+    "name": "アクション製造 Action Made",
+    "avatar": "https://pbs.twimg.com/profile_images/2018346451395649536/9fsyw_UK_200x200.jpg",
+    "userId": "1572071398062936064",
+    "confidence": "high",
+    "source": "typeahead",
+    "score": 1,
+    "matchedAt": "2026-12-28T10:26:10.971Z",
+    "context": true
+  },
   "50d56c07be": {
     "handle": "qt26Dq8aEW45149",
     "name": "株式会社トアミル",
@@ -5841,8 +5852,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "5494fe1b45": {
     "handle": "fg_nano",
@@ -9206,8 +9217,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1871687489427329024/D8UJS4AS_200x200.png",
     "userId": "1009640428381954048",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1.0699999999999998,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/forest_cat___/status/2137484653095456769",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -10380,7 +10392,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/akabanecircle/status/2132493671308353811",
+    "evidence": "https://x.com/akabanecircle/status/2137408281064996940",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -13673,13 +13685,13 @@
   },
   "c162a3ca03": {
     "handle": "kingyoMuseum",
-    "name": "金魚Museum✴︎ 12/19(土)20(日)アニクリエキスポ【F-13】(秋葉原)",
+    "name": "金魚Museum✴︎ 2/13(土)14(日)ワンフェス(幕張メッセ)",
     "avatar": "https://pbs.twimg.com/profile_images/1656977861516079104/2FKNHlOg_200x200.jpg",
     "userId": "1016695013370048513",
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/kingyoMuseum/status/2134607652424712614",
+    "evidence": "https://x.com/kingyoMuseum/status/2137150713151267291",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
