@@ -32734,5 +32734,112 @@
       "ja": "結月ゆかりMμのレジンキャストキットを展示・販売。両日参加予定。",
       "en": "Will show and sell a resin cast kit of Yuzuki Yukari Mμ; taking part on both days."
     }
+  },
+  "2137522020179136515": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの写真提出シートがシール用紙に印刷されていたという感想。",
+      "en": "A remark that Wonder Festival's photo submission sheet came printed on sticker paper."
+    }
+  },
+  "2137438773067837950": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "イマーシブシアターを予約できなかったのでお酒だけ飲むという雑談。",
+      "en": "Small talk about missing an immersive theatre reservation and just having a drink."
+    }
+  },
+  "2137463800316207168": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "仕事納め後に新作の制作を始めたという報告（イベント名の記載なし）。",
+      "en": "Says work on a new piece with a different gimmick has started; no event is named."
+    }
+  },
+  "2137534532714922174": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの対談についての感想。",
+      "en": "A comment on a Wonder Festival talk feature."
+    }
+  },
+  "2137017086060937383": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ひなちゃん"
+      }
+    ],
+    "summary": {
+      "ja": "冬ワンフェス向けの「ひなちゃん」が完成。",
+      "en": "The \"Hina-chan\" figure for Winter Wonder Festival is finished."
+    }
+  },
+  "2137455722074120624": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027Wでディーラーデビューするソフビブランド「Blue pill toy」の自己紹介。",
+      "en": "Introduction of Blue pill toy, a sofubi brand making its dealer debut at WF2027W."
+    }
+  },
+  "2137511136614629640": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケC109（12/30 南2 i-40ab）のお品書き告知。",
+      "en": "Lineup announcement for Comiket C109 (Dec 30, South 2 i-40ab)."
+    }
+  },
+  "2137534682917122123": {
+    "wf": true,
+    "items": [
+      {
+        "name": "Serpent_RT4_EVO キット（架空車両）",
+        "price": "¥3,000",
+        "qty": "6台",
+        "note": "ウイング無しとウイング2タイプを選べる"
+      }
+    ],
+    "summary": {
+      "ja": "架空車両 Serpent_RT4_EVO のキットを6台、3,000円で販売。ウイング無しとウイング2タイプを選べる。",
+      "en": "Six Serpent_RT4_EVO original car kits for sale at ¥3,000, buildable without a wing or with one of two wing types."
+    }
+  },
+  "2137544096529158280": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "フィギュアのデザイン・製作スタジオ Oleander Workshop がワンフェス2027冬に向けて自己紹介。",
+      "en": "Figure design and production studio Oleander Workshop introduces itself ahead of Wonder Festival 2027 Winter."
+    }
+  },
+  "2137383053484007922": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "トリッカルのコラボカフェ先行予約商品と通販予約（1/28まで）の案内。",
+      "en": "Notice of pre-orders for Trickcal collaboration cafe goods and mail order, open until Jan 28."
+    }
+  },
+  "2136781608145584427": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの版権許諾が下りたとの報告。",
+      "en": "Reports that its Wonder Festival licence was granted."
+    }
+  },
+  "2136677664509628533": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "冬ワンフェスは飛行機が飛ぶかが心配という雑談。",
+      "en": "Small talk worrying whether flights will run for Winter Wonder Festival."
+    }
   }
 }
