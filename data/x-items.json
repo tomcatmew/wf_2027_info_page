@@ -5683,17 +5683,19 @@
     }
   },
   "2133852268113924163": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "一般販売・予約商品の告知。WF出展情報ではない。",
-      "en": "Retail pre-order announcement; not WF exhibit info."
+      "ja": "「死亡遊戯で飯を食う。」キャンバスアートの一般販売予約の告知。",
+      "en": "General-sale pre-orders for a canvas art of the anime \"Shiboyugi\"; not about WF."
     }
   },
   "2133852267757416839": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "一般販売・予約商品の告知。WF出展情報ではない。",
-      "en": "Retail pre-order announcement; not WF exhibit info."
+      "ja": "ミリオンライブ！Cyber Planet POP UP SHOP商品の一般販売予約の告知。",
+      "en": "General-sale pre-orders for Million Live! Cyber Planet pop-up shop goods; not about WF."
     }
   },
   "2133851512535175404": {
@@ -5749,24 +5751,27 @@
     }
   },
   "2133849777444159863": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "一般販売・予約商品の告知。WF出展情報ではない。",
-      "en": "Retail pre-order announcement; not WF exhibit info."
+      "ja": "「美遊」スイートデビルVer.フィギュアの予約開始日の告知。",
+      "en": "Pre-order start date for the Miyu Sweet Devil Ver. figure; not about WF."
     }
   },
   "2133849777188024661": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "一般販売・予約商品の告知。WF出展情報ではない。",
-      "en": "Retail pre-order announcement; not WF exhibit info."
+      "ja": "「バニーガーデン」花奈1/4逆バニーVer.の予約受付の告知。",
+      "en": "Pre-orders for the Bunny Garden Kana 1/4 figure; not about WF."
     }
   },
   "2133849771865424092": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "一般販売・予約商品の告知。WF出展情報ではない。",
-      "en": "Retail pre-order announcement; not WF exhibit info."
+      "ja": "「デート・ア・ライブV」時崎狂三1/4 YシャツVer.フィギュア化の告知。",
+      "en": "Announcement of a 1/4 Kurumi Tokisaki figure from Date A Live V; not about WF."
     }
   },
   "2132315705404244115": {
@@ -13274,10 +13279,11 @@
     }
   },
   "2134128568896815492": {
+    "wf": false,
     "items": [],
     "summary": {
-      "ja": "バニーガーデンの花奈・美羽香1/4フィギュアの展示・予約告知。WF情報なし。",
-      "en": "Display and pre-order notice for the Bunny Garden 1/4 figures; no WF2027W info."
+      "ja": "あみあみ秋葉原での「バニーガーデン」花奈・美羽香1/4フィギュア展示と予約受付の告知。",
+      "en": "Display at AmiAmi Akihabara and pre-orders for Bunny Garden Kana and Miuka 1/4 figures; not about WF."
     }
   },
   "2134085051289940109": {
@@ -32840,6 +32846,98 @@
     "summary": {
       "ja": "冬ワンフェスは飛行機が飛ぶかが心配という雑談。",
       "en": "Small talk worrying whether flights will run for Winter Wonder Festival."
+    }
+  },
+  "2111335211854336081": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "関西怪獣模型展示会のお品書き（別イベント）。",
+      "en": "Lineup for the Kansai kaiju model exhibition, a different event."
+    }
+  },
+  "2126223157589835822": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "東京コミコン2026のBLOKEES物販情報。",
+      "en": "BLOKEES merchandise lineup for Tokyo Comic Con 2026, a different event."
+    }
+  },
+  "2125816240149258435": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "東京コミコン2026の52TOYS物販情報。",
+      "en": "52TOYS merchandise lineup for Tokyo Comic Con 2026, a different event."
+    }
+  },
+  "2125424249112596610": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "東京コミコン2026のZD TOYS物販情報。",
+      "en": "ZD TOYS merchandise lineup for Tokyo Comic Con 2026, a different event."
+    }
+  },
+  "2125061856343851481": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "東京コミコン2026のBeast Kingdom物販情報。",
+      "en": "Beast Kingdom merchandise lineup for Tokyo Comic Con 2026, a different event."
+    }
+  },
+  "2123612316117647790": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "東京コミコン2026への出展決定の告知。",
+      "en": "Announcement of taking part in Tokyo Comic Con 2026, a different event."
+    }
+  },
+  "2137565734968721451": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "冬コミ（C109）2日目の出展情報。",
+      "en": "Booth information for Winter Comiket (C109), a different event."
+    }
+  },
+  "2125587889614630956": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "2026年の11ヶ月を振り返る投稿。",
+      "en": "A look back at the first eleven months of 2026."
+    }
+  },
+  "2115656700128907453": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ジオラマ完成品"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェスのエリアマップ公開を受け、2日間オープンエリアでジオラマ完成品を展開すると告知。",
+      "en": "After the WF area map came out: both days in the open area with finished dioramas."
+    }
+  },
+  "2133470172707246309": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "当日版権と二次創作の表現についての意見。",
+      "en": "An opinion on how same-day licences and fan works are described."
+    }
+  },
+  "2118972007534780836": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの本申請をしなければという一言。",
+      "en": "A short remark about still having to file the WF application."
     }
   }
 }
