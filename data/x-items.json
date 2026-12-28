@@ -32047,5 +32047,122 @@
       "ja": "お品書きを作って差し入れの塗装をするというつぶやき。",
       "en": "Remark about making a lineup sheet and painting a gift."
     }
+  },
+  "2136712104866644472": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "冬の卓番はまだ出ていなかったかという独り言。",
+      "en": "A passing question about whether winter booth numbers are out yet."
+    }
+  },
+  "2136765456103186599": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "近日中にワンフェスのお知らせをするという予告のみ。",
+      "en": "Only a teaser that a Wonder Festival announcement is coming soon."
+    }
+  },
+  "2137207586734870836": {
+    "wf": true,
+    "items": [
+      {
+        "name": "天国大魔境 キルコ",
+        "qty": "少量",
+        "note": "版権許諾済み・出力品"
+      }
+    ],
+    "summary": {
+      "ja": "『天国大魔境』キルコの版権許諾が下り、出力品で少量販売予定。",
+      "en": "Licence granted for Kiruko from Heavenly Delusion; a small number of 3D-printed kits will be sold."
+    }
+  },
+  "2137082181378068884": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "有馬記念の馬券が当たった話。",
+      "en": "About winning a bet on the Arima Kinen horse race."
+    }
+  },
+  "2137344809446850720": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "12/30 コミックマーケット109のお品書き。",
+      "en": "Item list for Comic Market 109 on Dec 30."
+    }
+  },
+  "2137012957607559653": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "市販の新発売ニセ・ウルトラセブンを塗り足した感想。",
+      "en": "Impressions of a newly released retail Imitation Ultraseven toy with added paint."
+    }
+  },
+  "2137189984927133928": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ドラゴニュートシリーズ「ニア」ガレージキット",
+        "note": "オリジナル作品・複製品サンプル到着"
+      }
+    ],
+    "summary": {
+      "ja": "オリジナル作品「ニア」の複製品サンプルが到着、冬ワンフェスでガレージキット販売予定。",
+      "en": "Cast samples of the original \"Nia\" (Dragonute series) arrived; the garage kit will be sold at winter WF."
+    }
+  },
+  "2137119450847740168": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "夏ワンフェスに向けた制作の話。",
+      "en": "About works being made for the summer Wonder Festival."
+    }
+  },
+  "2137118250920235253": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス用原型は許諾待ちのものも含め複製業者に送付済みで、サンプル待ち。",
+      "en": "Prototypes for WF, including ones still awaiting licences, have been sent to the casting company; waiting for samples."
+    }
+  },
+  "2136789818550202679": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ガンチャン年末特番の配信と新作ガンダムフィギュア店頭予約の告知。",
+      "en": "Promotion of a year-end Gundam stream and shop pre-orders for new Gundam figures."
+    }
+  },
+  "2137360382901788851": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ヴィータ（魔法少女リリカルなのは EXCEEDS）",
+        "note": "足元の魔法陣はクリアレジン出力、ベース傾き用ブロック付属"
+      }
+    ],
+    "summary": {
+      "ja": "ヴィータのキットは足元の魔法陣がクリアレジン出力で、ベースの傾き用ブロックも付属。",
+      "en": "The Vita kit has a clear-resin magic circle base and includes a block to tilt the base."
+    }
+  },
+  "2137363305354412125": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゲイシャロボ（天外魔境 第四の黙示録）",
+        "note": "許諾取得・変形合体はしない"
+      }
+    ],
+    "summary": {
+      "ja": "『天外魔境 第四の黙示録』のゲイシャロボに許諾が下りた（変形合体はしない）。",
+      "en": "Licence granted for Geisha Robo from Tengai Makyo: The Apocalypse IV (it does not transform or combine)."
+    }
   }
 }

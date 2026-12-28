@@ -267,9 +267,10 @@
     ]
   },
   "f9ba8143d8": {
-    "ja": "エヴァンゲリオン初号機（ハリウッド版アレンジ）、DNA²の葵かりん、聖刻1092の「ワース」（いずれも許諾取得）。",
-    "en": "Evangelion Unit-01 (Hollywood-version arrangement), Karin Aoi from DNA² and \"ワース\" from 聖刻1092 (all licensed).",
+    "ja": "エヴァンゲリオン初号機（ハリウッド版アレンジ）、DNA²の葵かりん、聖刻1092の「ワース」、天外魔境 第四の黙示録のゲイシャロボ（いずれも許諾取得）。",
+    "en": "Evangelion Unit-01 (Hollywood-version arrangement), Karin Aoi from DNA², \"ワース\" from 聖刻1092 and Geisha Robo from Tengai Makyo IV (all licensed).",
     "posts": [
+      "2137363305354412125",
       "2137138931770728571",
       "2136355007822025113",
       "2136087027036864995",
@@ -1122,6 +1123,7 @@
     "ja": "ドラゴニュート「ニア」や天邪鬼ちゃん、ヨフカシノ途中などのガレージキットを2日間販売予定。",
     "en": "Sells garage kits like Dragonute \"Nia\" and Amanojaku-chan over both days.",
     "posts": [
+      "2137189984927133928",
       "2130650646873530722",
       "2129580260031345083",
       "2129031047757414660",
@@ -1963,6 +1965,7 @@
     "ja": "新作『魔法少女リリカルなのは EXCEEDS』ヴィータ（許諾取得済み）。",
     "en": "New licensed Vita from Magical Girl Lyrical Nanoha EXCEEDS.",
     "posts": [
+      "2137360382901788851",
       "2136429795164799335",
       "2135344258337194268",
       "2128650001509392623",
@@ -2043,6 +2046,7 @@
     "ja": "新作3体を準備中で、再販を含む6点を申請済み。作品の写真は許諾後に公開予定。",
     "en": "Preparing three new works; six items including reissues were submitted for licensing. Photos to follow once licensed.",
     "posts": [
+      "2137118250920235253",
       "2132753218530934919",
       "2120456738017280093",
       "2120045297586086270",
@@ -2739,6 +2743,13 @@
     "en": "Will display a painted sample of the KOC Akira Ibaraki King Ghidorah 1964 garage kit (M-ARTS), now in development.",
     "posts": [
       "2136994372495560805"
+    ]
+  },
+  "57a1d4e17a": {
+    "ja": "『天国大魔境』キルコ（版権許諾済み）を出力品で少量販売予定。",
+    "en": "A small number of licensed, 3D-printed Kiruko kits from Heavenly Delusion.",
+    "posts": [
+      "2137207586734870836"
     ]
   }
 }

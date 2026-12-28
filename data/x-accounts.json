@@ -4656,8 +4656,8 @@
     "source": "typeahead",
     "score": 0.85,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "423267e7d1": {
     "handle": "COOL90604977",
@@ -4707,6 +4707,17 @@
     "evidence": "https://x.com/beastie_O/status/2119376627675386232",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
+    "context": true
+  },
+  "425cf0d1dd": {
+    "handle": "JiM8uqrt9cHguhf",
+    "name": "ウインダリァ・小椋アキラ",
+    "avatar": "https://pbs.twimg.com/profile_images/1288305862868533248/gs6FAiN0_200x200.jpg",
+    "userId": "1287190887244500992",
+    "confidence": "high",
+    "source": "typeahead",
+    "score": 0.95,
+    "matchedAt": "2026-12-28T02:28:32.839Z",
     "context": true
   },
   "426028afcf": {
@@ -4785,8 +4796,19 @@
     "source": "typeahead",
     "score": 0.8333333333333334,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
+  },
+  "43f7c47ddd": {
+    "handle": "futuretoys1985",
+    "name": "futuretoys@WF 4-22-14",
+    "avatar": "https://pbs.twimg.com/profile_images/1080488805126164480/899yQQb-_200x200.jpg",
+    "userId": "1080469557116956673",
+    "confidence": "high",
+    "source": "typeahead",
+    "score": 1.12,
+    "matchedAt": "2026-12-28T02:28:32.839Z",
+    "context": true
   },
   "4424965681": {
     "handle": "omakeraimutan",
@@ -6000,16 +6022,16 @@
     "backfilled": true
   },
   "57a1d4e17a": {
-    "handle": "tadamono17",
-    "name": "ただもん🦔",
-    "avatar": "https://pbs.twimg.com/profile_images/2108547333457838080/xViMYNxJ_200x200.jpg",
-    "userId": "1518047353080795136",
+    "handle": "Tadamon_5687_",
+    "name": "ただもん",
+    "avatar": "https://pbs.twimg.com/profile_images/1888268328235565056/99qcmFlb_200x200.jpg",
+    "userId": "1533828209556738050",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/Tadamon_5687_/status/2137207586734870836",
+    "matchedAt": "2026-12-28T02:28:32.839Z",
+    "context": true
   },
   "57d3beee79": {
     "handle": "UIL_model",
@@ -8987,7 +9009,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/gravureansuki/status/2132753218530934919",
+    "evidence": "https://x.com/gravureansuki/status/2137119450847740168",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -13898,7 +13920,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/UchinoBeBe_/status/2136043157045575875",
+    "evidence": "https://x.com/UchinoBeBe_/status/2136122996180013217",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
