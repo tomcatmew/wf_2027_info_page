@@ -33029,5 +33029,87 @@
       "ja": "コミケC109二日目のおしながき（ゾックのラミカカード200円）。",
       "en": "Comiket C109 day-2 menu (Zock laminated cards, ¥200)."
     }
+  },
+  "2137756030654464433": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスで購入者に自作ガレキとの撮影を頼まれると嬉しい、という感想。",
+      "en": "A remark that he is glad when buyers bring his kits to Wonder Festival and ask for a photo together."
+    }
+  },
+  "2137510990409539815": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "仕事納め後、ワンフェス用の完成品作りを始めるという近況。",
+      "en": "A status update: after the last workday of the year, he will start building a finished sample for Wonder Festival."
+    }
+  },
+  "2137774475697590425": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケの来場者数のニュースと、WFの来場者数との比較。",
+      "en": "A comment on Comiket attendance news, comparing it with Wonder Festival's visitor numbers."
+    }
+  },
+  "2137521904089227267": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "3DプリンタA1 miniとBlenderで作った身長30cm・売価20,000円の作品についての話。",
+      "en": "About a 30 cm piece made with an A1 mini 3D printer and Blender, priced at ¥20,000; no event is named."
+    }
+  },
+  "2137517587131191797": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "3Dプリンタで利益を出す方法についての意見。",
+      "en": "An opinion on how to make money with a 3D printer."
+    }
+  },
+  "2137319790436114543": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ロボダー",
+        "note": "2月前半にワンフェスに向けて生産"
+      }
+    ],
+    "summary": {
+      "ja": "今後の予定として、2月前半はワンフェスに向けてロボダーを生産すると告知。",
+      "en": "In his schedule for the coming months, he says the first half of February goes to producing Robodar for Wonder Festival."
+    }
+  },
+  "2137317319487733925": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "3Dプリント品の手間と売価のバランス、1,000円の「夜光宇宙人」についての考え。",
+      "en": "Thoughts on the effort and pricing of 3D-printed goods, with the ¥1,000 glow-in-the-dark alien as an example; no event is named."
+    }
+  },
+  "2137793631679639693": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ（C109）向けのたこにゃんバッグチャーム完成の報告。",
+      "en": "The Takonyan bag charm is finished in time for Comiket (C109)."
+    }
+  },
+  "2137592312746385416": {
+    "wf": true,
+    "items": [
+      {
+        "name": "フル可動ガンヴァレル",
+        "note": "約18cm、汎用関節を使ったフル可動仕様"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬で販売するのは「フル可動ガンヴァレル」（約18cm、汎用関節でフル可動）と発表。",
+      "en": "Announces that it will sell a fully poseable Gunvarrel (about 18 cm, using generic joints) at WF2027 Winter."
+    }
   }
 }
