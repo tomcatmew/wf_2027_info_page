@@ -33333,5 +33333,244 @@
       "ja": "今回のWFに向けて制作途中だった、ひぐらしのジオラマ（レナのごみ捨て場）を何とか展示したいとのこと。",
       "en": "They hope to display the Higurashi diorama (Rena's dump site) that was in progress for this WF."
     }
+  },
+  "2137865038425944454": {
+    "wf": true,
+    "items": [
+      {
+        "name": "サジットヴルムノヴァ（バトルスピリッツ）",
+        "qty": "10個"
+      },
+      {
+        "name": "サジットアポロドラゴン（バトルスピリッツ）",
+        "qty": "10個",
+        "note": "今回で終売の可能性大"
+      },
+      {
+        "name": "ジークヴルムノヴァ（バトルスピリッツ）",
+        "qty": "3個",
+        "note": "今回で終売"
+      }
+    ],
+    "summary": {
+      "ja": "本申請の許諾を得て、日曜のみ参加でバトスピの3種を計23個販売予定。",
+      "en": "Licence granted; Sunday only, selling three Battle Spirits kits (10, 10 and 3 units)."
+    }
+  },
+  "2137913140285427846": {
+    "wf": true,
+    "items": [
+      {
+        "name": "犬田さん",
+        "note": "新作・当日版権"
+      },
+      {
+        "name": "アズマジロ",
+        "note": "新作・当日版権"
+      },
+      {
+        "name": "ケロニア",
+        "note": "新作・当日版権"
+      },
+      {
+        "name": "エヴァmk-07",
+        "note": "再販・当日版権"
+      },
+      {
+        "name": "mk-09A",
+        "note": "再販・当日版権"
+      },
+      {
+        "name": "セミ人間",
+        "note": "再販・当日版権"
+      },
+      {
+        "name": "ゼットン星人",
+        "note": "再販・当日版権"
+      },
+      {
+        "name": "ロボット長官",
+        "note": "再販・当日版権"
+      }
+    ],
+    "summary": {
+      "ja": "版権料を振り込み、当日版権の新作3点と再販5点を告知。",
+      "en": "Licence fees paid: three new licensed items and five reissues announced for WF."
+    }
+  },
+  "2137851134844752378": {
+    "wf": true,
+    "items": [
+      {
+        "name": "瑠璃（瑠璃の宝石）ガレージキット",
+        "price": "¥9,000",
+        "qty": "15個予定",
+        "note": "WF2027冬 新作"
+      }
+    ],
+    "summary": {
+      "ja": "新作「瑠璃」のキットが届き、価格9,000円・15個予定と告知。これから塗装。",
+      "en": "The new Ruri kit has arrived: ¥9,000, 15 units planned; painting comes next."
+    }
+  },
+  "2137722813821878357": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "聖闘士聖衣神話EX シードラゴンカノンの魂ウェブ商店受注締切の告知。",
+      "en": "Order deadline notice for a Saint Cloth Myth EX figure on Tamashii Web Shop."
+    }
+  },
+  "2137700168422330672": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "Figuarts mini「追跡者」「レディ」の店頭予約受付の告知。",
+      "en": "Retail pre-order notice for two ELDEN RING NIGHTREIGN Figuarts mini figures."
+    }
+  },
+  "2137820653671809280": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027冬向けのねんどろカスタム流竜馬の瞳デザインを調整中。",
+      "en": "Reworking the eye design of the Nendoroid custom Ryoma Nagare for WF2027 Winter."
+    }
+  },
+  "2137840171110543579": {
+    "wf": true,
+    "items": [
+      {
+        "name": "界シリーズ",
+        "note": "出力テスト中、詳細は少しずつ公開"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬に向けた「界シリーズ」の出力テストを少しずつ公開。",
+      "en": "Test print of the \"界 series\" for WF2027 Winter, to be revealed bit by bit."
+    }
+  },
+  "2137851183070851545": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ109のお品書き更新の告知。",
+      "en": "Updated lineup for Comiket 109, not WF."
+    }
+  },
+  "2137587448607899686": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "誕生日の完成報告についての雑談と、夏ワンフェスに出られるか微妙という話。",
+      "en": "Chat about finishing figures on birthdays and doubts about joining the summer WF."
+    }
+  },
+  "2137853922006229428": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "今夜からワンフェスの準備に専念するという一言。",
+      "en": "A remark about doing nothing but WF preparation from tonight."
+    }
+  },
+  "2137842729870938360": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ポリプテルスの幼魚形態のモケーレムベンベ",
+        "note": "制作中（出力品を修正・繋ぎチェック中）"
+      }
+    ],
+    "summary": {
+      "ja": "ポリプテルスの幼魚の形態をモケーレムベンベに落とし込んだ新作を制作中。",
+      "en": "Working on a Mokele-mbembe shaped like a juvenile Polypterus; fixing the print and checking the joints."
+    }
+  },
+  "2137819297116508383": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "写真の背景のポスターの貼り位置についての一言。",
+      "en": "A remark about where the poster in the background of a photo was hung."
+    }
+  },
+  "2137712143437062619": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "当日版権誓約書を簡易書留で提出したという手続きの報告。",
+      "en": "Procedural note: the same-day licence pledge was sent by registered mail."
+    }
+  },
+  "2137851796207161376": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゴジラ ソフビ"
+      },
+      {
+        "name": "ビオランテ ソフビ"
+      }
+    ],
+    "summary": {
+      "ja": "WFで販売するゴジラ＆ビオランテのソフビをムービーモンスターシリーズと並べて紹介。",
+      "en": "Her Godzilla and Biollante soft vinyl figures shown next to the Movie Monster Series ones."
+    }
+  },
+  "2137777948832981231": {
+    "wf": true,
+    "items": [
+      {
+        "name": "天外魔境II フィギュアセット（新作）",
+        "note": "販売許諾済み"
+      },
+      {
+        "name": "天外魔境II フィギュアセット（再販）",
+        "note": "販売許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "準備中の天外魔境2のフィギュア2セット（新作と再販）に販売許諾が下りた。",
+      "en": "Two Tengai Makyo II figure sets (one new, one reissue) were approved for sale."
+    }
+  },
+  "2137876579393192095": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "年内の別件仕事を納め、休み中にWF準備を進めるという近況。",
+      "en": "Status update: other work delivered, WF preparation to continue over the holidays."
+    }
+  },
+  "2137861562614579307": {
+    "wf": true,
+    "items": [
+      {
+        "name": "フェン ミニフィギュア（聖刻1092）",
+        "note": "4センチほど・許諾済み"
+      },
+      {
+        "name": "デフォルメ パイダーフ（聖刻1092）",
+        "note": "許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "聖刻1092より、許諾済みのフェンのミニフィギュアとデフォルメのパイダーフを紹介。",
+      "en": "Licensed 聖刻1092 items: a roughly 4 cm Fen mini figure and a chibi-style パイダーフ."
+    }
+  },
+  "2137859458256732515": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゲイシャロボ（天外魔境 第四の黙示録）",
+        "note": "許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "許諾済みの『天外魔境 第四の黙示録』ゲイシャロボの造形を紹介。",
+      "en": "Shows the licensed Geisha Robo from Tengai Makyo: The Apocalypse IV."
+    }
   }
 }
