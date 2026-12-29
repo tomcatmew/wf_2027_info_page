@@ -1390,9 +1390,10 @@
     ]
   },
   "f2905e2c02": {
-    "ja": "再販「デカ過ぎるキリカ」「デカ過ぎるアルティナ」「ヒュッケバイン30th」を各少数持ち込み予定。アズールレーンのセントーは原型展示。",
-    "en": "Small-run reissues: oversized Kirika and Altina, and Huckebein 30th (SRW OG). Azur Lane Centaur prototype on display.",
+    "ja": "再販「デカ過ぎるキリカ」「デカ過ぎるアルティナ」「ヒュッケバイン30th」（1/100、¥30,000、日曜）を各少数持ち込み予定。アズールレーンのセントーは原型展示。",
+    "en": "Small-run reissues: oversized Kirika and Altina, and Huckebein 30th (1/100, ¥30,000, Sunday). Azur Lane Centaur prototype on display.",
     "posts": [
+      "2137813152738013526",
       "2137068811190931672",
       "2136096231244141029",
       "2134654921790353860",
@@ -1431,9 +1432,11 @@
     ]
   },
   "3db4432317": {
-    "ja": "両日参加。ケモナー、コクピットシート、版権ロボダッチの新作ガレキ（タマゴロー、ロボZ、ロボXほか、各約2cm）、コットン再販を予定。",
-    "en": "Both days: kemono figures, cockpit seats, a new licensed Robodatch kit (Tamagoro, Robo Z, Robo X and more, about 2 cm each) and a reissue of Cotton.",
+    "ja": "両日参加。ケモナー、コクピットシート、版権ロボダッチの新作キット（タマゴロー、ロボZ・X、サスケロボほか各約2cmを1キットに）、1/12 冒険者ギルドのカウンター（予価¥4,000）、コットン再販。",
+    "en": "Both days: kemono figures, cockpit seats, one licensed Robodatch kit (about 2 cm each), a 1/12 Adventurers' Guild counter (est. ¥4,000) and a Cotton reissue.",
     "posts": [
+      "2137797541458780239",
+      "2137786623752593807",
       "2137550584001757255",
       "2136645753447854260",
       "2134584214867546135"
@@ -2513,9 +2516,10 @@
     ]
   },
   "7525a436a7": {
-    "ja": "ホモサピエンスの頭骨リングを制作中（WFに間に合わせる予定）。",
-    "en": "A Homo sapiens skull ring in progress, meant to be ready for WF.",
+    "ja": "新作「ホモ・サピエンスの頭骨」リング（顎の開閉ギミック付き）。WFに間に合わせる予定。",
+    "en": "New Homo Sapiens Skull ring with a jaw that opens and closes, meant to be ready for WF.",
     "posts": [
+      "2137512594143621146",
       "2125116661355442365",
       "2119311251969040742",
       "2118725016967934198"
@@ -2607,6 +2611,7 @@
     "ja": "1/35ウマ娘16人セット。1/7フィギュアも予定。",
     "en": "A 1/35 set of 16 Uma Musume figures; a 1/7 figure is also planned.",
     "posts": [
+      "2137618328629977542",
       "2120425410542678130",
       "2119502044470079835",
       "2119021662431826331"
@@ -2817,7 +2822,22 @@
     "ja": "ロボダーを2月前半にワンフェスに向けて生産予定。",
     "en": "Plans to produce Robodar for Wonder Festival in the first half of February.",
     "posts": [
-      "2137319790436114543"
+      "2137319790436114543",
+      "2131222702241521923"
+    ]
+  },
+  "68b22c8e3a": {
+    "ja": "オリジナルガレージキットを販売予定。再販予定だった怪獣シーラキートは申請不備により販売中止。",
+    "en": "Original garage kits as planned; the reissue of the kaiju Seelakeet is cancelled because of an application error.",
+    "posts": [
+      "2120760486820212894"
+    ]
+  },
+  "fe546147b5": {
+    "ja": "新作1/24 TERRZI WILD BOAR、1/43 ASSOLUTO RONDINE（ボディ含め3Dプリント品）を販売予定。",
+    "en": "New 3D-printed car kits: 1/24 TERRZI WILD BOAR and 1/43 ASSOLUTO RONDINE.",
+    "posts": [
+      "2137838974135927097"
     ]
   }
 }

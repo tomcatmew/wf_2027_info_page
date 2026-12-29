@@ -3229,7 +3229,8 @@
     "score": 0.95,
     "evidence": "https://x.com/macleod1997/status/2137714733491093957",
     "matchedAt": "2026-12-29T02:28:07.062Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "2ec8025979": {
     "handle": "loca_chrome",
@@ -4145,7 +4146,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/YFL019ADA/status/2134228067069685898",
+    "evidence": "https://x.com/YFL019ADA/status/2137686750789316746",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -6553,7 +6554,8 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-28T22:24:16.791Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "5f0a25aa01": {
     "handle": "kaijyu_danchi",
@@ -7420,10 +7422,12 @@
     "avatar": "https://pbs.twimg.com/profile_images/1759209517332738048/3e-iPEBE_200x200.jpg",
     "userId": "1432005134830039043",
     "confidence": "high",
-    "source": "typeahead",
+    "source": "post",
     "score": 0.95,
+    "evidence": "https://x.com/tapioca_zoukei/status/2122116583711768696",
     "matchedAt": "2026-12-29T06:28:55.764Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "68b75766ef": {
     "handle": "BaruGish",
@@ -7555,7 +7559,8 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-29T06:28:55.764Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "6a3f49e95f": {
     "handle": "sssworks0311",
@@ -7971,6 +7976,16 @@
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
+  },
+  "6f9b352fd6": {
+    "handle": "KinsHouse91083",
+    "name": "KINS HOUSE",
+    "avatar": "https://pbs.twimg.com/profile_images/2013933850788065280/gTP9MRzD_200x200.jpg",
+    "userId": "1988414076167614466",
+    "confidence": "medium",
+    "source": "typeahead",
+    "score": 0.9,
+    "matchedAt": "2026-12-29T10:29:25.312Z"
   },
   "6f9e7101cf": {
     "handle": "4VVVx4mynkyOPf1",
@@ -11796,8 +11811,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/2127359270916378624/ItT6cPGF_200x200.jpg",
     "userId": "1806700758764847104",
     "confidence": "high",
-    "source": "typeahead",
+    "source": "post",
     "score": 0.95,
+    "evidence": "https://x.com/AnrsProject/status/2137539461072453720",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -13634,7 +13650,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/ahnitol/status/2136383609154212084",
+    "evidence": "https://x.com/ahnitol/status/2137830281386299395",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -15073,7 +15089,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/stanRefrainFlat/status/2136443783382540717",
+    "evidence": "https://x.com/stanRefrainFlat/status/2137588502145761578",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
