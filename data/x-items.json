@@ -33660,5 +33660,114 @@
       "ja": "翌日のコミケのお品書き（新刊メイキング本とチラシ配布）。",
       "en": "Lineup for the next day at Comiket (a new making-of book and flyers)."
     }
+  },
+  "2137858672332013578": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "「地雷系ヘビー級ラバー」POP UP SHOP大阪会場の終了と事後通販のお知らせ。",
+      "en": "End of the Osaka pop-up shop for Jirai-kei Heavy-kyu Lover and a notice of follow-up online orders."
+    }
+  },
+  "2132909012123586934": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "2019年冬のライセンス品（速水螺旋人）の振り返りで、WFの版権申請は更新切れとのこと。",
+      "en": "A look back at a 2019 Winter licensed kit (Hayami Rasenjin); its WF licence has lapsed."
+    }
+  },
+  "2131964297521906008": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "写真整理や見舞いなど近況のつぶやき。",
+      "en": "Personal update about sorting photos and hospital visits."
+    }
+  },
+  "2131514377039917340": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "全モデルをWF会場に持ち込むことはできず、希望のモデルが会場で買えないこともあるという一般的な注意。",
+      "en": "General note that not every model can be brought to the WF venue, so a wanted model may not be on sale there."
+    }
+  },
+  "2130991853575258186": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "パットン、コールターのハーレーモデルの部品不足についてのつぶやきで、発売の告知ではない。",
+      "en": "Musing about parts shortages for the Patton and Coulter Harley models, not a sale announcement."
+    }
+  },
+  "2106416269251711059": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "過去のWFでロンメルちゃんが完売していたという在庫の振り返り。",
+      "en": "Looking back at stock: Rommel-chan had sold out at a past WF."
+    }
+  },
+  "2106349803668214097": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WF会場への搬入用収納を二段式にしたという装備の話。",
+      "en": "About making the storage boxes used to carry goods to WF two-tiered."
+    }
+  },
+  "2106347086845497641": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "オレフェスの売上へのお礼と、新しい装備を導入する話。",
+      "en": "Thanks for Orefes sales and a mention of buying new equipment."
+    }
+  },
+  "2106162349514383667": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "夏WF直後の相続手続きについての私的なつぶやき。",
+      "en": "Personal post about inheritance paperwork after Summer WF."
+    }
+  },
+  "2122662050904392068": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "出展者向けに、帰ってきた怪獣ワンフェスの中間意向確認の締め切りを知らせる呼びかけ。",
+      "en": "Reminder to fellow dealers about the deadline for the Kaiju WonFes interim confirmation."
+    }
+  },
+  "2121559501840998406": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "これまでワンフェスで販売してきた怪獣たちの画像まとめ。",
+      "en": "Photo round-up of the kaiju sold at past WonFes events."
+    }
+  },
+  "2119792847562080664": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス冬の本申請を完了。",
+      "en": "Finished the final licence application for Winter WonFes."
+    }
+  },
+  "2116787402564104436": {
+    "wf": true,
+    "items": [
+      {
+        "name": "トト",
+        "note": "再販予定"
+      }
+    ],
+    "summary": {
+      "ja": "WF冬に申請した作品はすべて予備申請の許諾を得ており、トトをまた持っていく予定。",
+      "en": "All preliminary licence applications for Winter WF were granted; Toto is planned to return."
+    }
   }
 }
