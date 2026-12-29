@@ -32939,5 +32939,95 @@
       "ja": "ワンフェスの本申請をしなければという一言。",
       "en": "A short remark about still having to file the WF application."
     }
+  },
+  "2137679693021356132": {
+    "wf": true,
+    "items": [
+      {
+        "name": "エヴァンゲリオン初号機",
+        "note": "仕上がり済み"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬向けの「エヴァンゲリオン初号機」が仕上がり、残り2アイテムも年内に完成見込み。",
+      "en": "The Evangelion Unit-01 for WF2027 Winter is finished; the remaining two items should be done within the year."
+    }
+  },
+  "2137701979602440526": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "イベントの照明用電源についての雑談で、2月のワンフェスからの照明対策を考えたいという話。",
+      "en": "Small talk about the power source used for booth lighting and needing a new lighting plan from the February WF."
+    }
+  },
+  "2137714733491093957": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "過去の2月ワンフェスで販売した廉価版「ケンタロージュニア」など3Dプリントシリーズの振り返り。",
+      "en": "A look back at the 3D-printed series, including the Kentaro Junior sold at a past February WF."
+    }
+  },
+  "2137455450597834969": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケC109のおしながき改訂版と無料配布のA4ミニポスターの告知。",
+      "en": "Revised Comiket C109 menu and a free A4 mini poster giveaway."
+    }
+  },
+  "2137734652639248398": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス出展の告知を画像4枚付きで再掲。",
+      "en": "Reposts the Wonder Festival announcement with four images."
+    }
+  },
+  "2137466148241514772": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "今回が終わったら当分ワンフェスには出ないつもりというつぶやき。",
+      "en": "A remark about not planning to exhibit at Wonder Festival for a while after this one."
+    }
+  },
+  "2137454708629610988": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "仕事が忙しくWF作業も大掃除もできていないという近況。",
+      "en": "A status note: too busy with work to do WF preparation or year-end cleaning."
+    }
+  },
+  "2137597212179976688": {
+    "wf": true,
+    "items": [
+      {
+        "name": "魔法騎士レイアース 龍咲海",
+        "note": "許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "『魔法騎士レイアース』龍咲海の立体化許諾を取得し、WF2027冬で販売予定。",
+      "en": "Licence granted for Umi Ryuuzaki from Magic Knight Rayearth; the kit will be sold at WF2027 Winter."
+    }
+  },
+  "2137503668236595544": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "株式会社6senseの設立を祝うお祝いメッセージ（プレゼント応募）。",
+      "en": "A congratulation message on the founding of 6sense Inc. (a giveaway entry)."
+    }
+  },
+  "2137537258488295556": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケC109二日目のおしながき（ゾックのラミカカード200円）。",
+      "en": "Comiket C109 day-2 menu (Zock laminated cards, ¥200)."
+    }
   }
 }
