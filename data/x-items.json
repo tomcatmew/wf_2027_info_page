@@ -34708,5 +34708,135 @@
       "ja": "冬のワンフェス出展から始まった今年一年の振り返りと感謝。",
       "en": "A look back on the year, which began with exhibiting at winter WF, with thanks."
     }
+  },
+  "2138284372260499765": {
+    "wf": true,
+    "items": [
+      {
+        "name": "交響詩篇エウレカセブン アネモネ ライダー・スーツVer.",
+        "price": "¥12,000",
+        "note": "再販・当日版権"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬でエウレカセブンのアネモネ ライダー・スーツVer.を¥12,000で再販、当日版権の許諾済み。",
+      "en": "Will reissue Anemone Rider Suit Ver. (Eureka Seven) at WF2027 Winter for ¥12,000; one-day licence granted."
+    }
+  },
+  "2138078868003033284": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新作ソフビの顔を元のシリコン型から造形したという製作過程の話で、ワンフェスには触れていない。",
+      "en": "Work-in-progress note on sculpting a new sofubi's face from an existing silicone mould; no mention of WF."
+    }
+  },
+  "2135028993317552318": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスが終わったら自分用にゴジラの指輪を作りたいという雑談。",
+      "en": "Small talk about making a Godzilla ring for himself after WF."
+    }
+  },
+  "2130094986293284942": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスへのモチベーションが落ちたという心境の投稿。",
+      "en": "A post about losing motivation for WF, with nothing concrete announced."
+    }
+  },
+  "2119830996531159164": {
+    "wf": true,
+    "items": [
+      {
+        "name": "スペゴジ",
+        "note": "展示予定・申請中"
+      },
+      {
+        "name": "ゴモラ",
+        "note": "展示予定・申請中"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェスでスペゴジとゴモラを展示予定で、版権申請中。",
+      "en": "Plans to display SpaceGodzilla and Gomora at WF; licence applications pending."
+    }
+  },
+  "2119830984875241772": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゴジラ 全身キット",
+        "note": "申請中"
+      },
+      {
+        "name": "スペゴジリング",
+        "note": "申請中"
+      },
+      {
+        "name": "ゴジラリング",
+        "note": "再販・申請中"
+      },
+      {
+        "name": "ガメラリング",
+        "note": "再販・申請中"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェスの本申請を完了。販売予定はゴジラ全身キット、スペゴジリング、ゴジラリングとガメラリングの再販（許諾待ち）。",
+      "en": "Final WF application filed: Godzilla full-body kit, SpaceGodzilla ring, and reissues of the Godzilla and Gamera rings, pending approval."
+    }
+  },
+  "2111651737417474243": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ガメラリング",
+        "note": "再販・予備申請許諾"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェスの予備申請でガメラリング再販のみ許諾、ほかは回答待ち。",
+      "en": "In the WF preliminary application only the Gamera ring reissue has been approved so far; the rest are pending."
+    }
+  },
+  "2138176740619128945": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新作のちょい見せと年末の挨拶で、ワンフェスには触れていない。",
+      "en": "A teaser of a new work with year-end greetings; no mention of WF."
+    }
+  },
+  "2138214995737416046": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "年末にワンフェスの作業をしているという雑談。",
+      "en": "Small talk about working on WF preparations at year's end."
+    }
+  },
+  "2138036074094199149": {
+    "wf": true,
+    "items": [
+      {
+        "name": "高橋名人の冒険島 (Takahashi Meijin's Adventure Island)",
+        "note": "当日版権・制作中"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の当日版権として「高橋名人の冒険島」のキャラクターの申請が通り、現在制作中。",
+      "en": "One-day licence application for a Takahashi Meijin's Adventure Island character at WF2027 Winter succeeded; the piece is in production."
+    }
+  },
+  "2138220655976042651": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ヨドバシ福袋のゲーミングモニターについての投稿。",
+      "en": "A post about the gaming monitor in a Yodobashi lucky bag."
+    }
   }
 }
