@@ -7836,15 +7836,16 @@
   },
   "6dbec5eb60": {
     "handle": "noratelier",
-    "name": "ロボット工房 のらとりえ🤖てづバ＠大阪【MS-80】両日⚙️坂上徳翁⚙️",
+    "name": "ロボット工房 のらとりえ🤖C109 30日【 南c19ab】31日【東メ34ab】⚙️坂上徳翁⚙️",
     "avatar": "https://pbs.twimg.com/profile_images/481013951107309568/GGS2O9q5_200x200.jpeg",
     "userId": "222051119",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1.0699999999999998,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/noratelier/status/2137897928522150154",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "6e48fd0ad5": {
     "handle": "yn_sfx_kk",
@@ -9800,8 +9801,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "86d0f5a2f6": {
     "handle": "nizigen4514",
@@ -9868,9 +9869,9 @@
     "name": "Mogu's HOUSE",
     "avatar": "https://abs.twimg.com/sticky/default_profile_images/default_profile_200x200.png",
     "userId": "4440017654",
-    "confidence": "medium",
+    "confidence": "high",
     "source": "typeahead",
-    "score": 0.9,
+    "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true
   },
@@ -9938,15 +9939,15 @@
     "context": true
   },
   "886f79d68f": {
-    "handle": "DuskFoundation",
-    "name": "Dusk",
-    "avatar": "https://pbs.twimg.com/profile_images/1668266889259241476/c9jKgzbe_200x200.jpg",
-    "userId": "1006131468580552704",
+    "handle": "dusk51026470249",
+    "name": "dusk冥",
+    "avatar": "https://pbs.twimg.com/profile_images/1722104014618206208/SooFbd56_200x200.jpg",
+    "userId": "1640366441110327296",
     "confidence": "medium",
     "source": "typeahead",
-    "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "score": 0.92,
+    "matchedAt": "2026-12-30T06:28:30.945Z",
+    "context": true
   },
   "886fc25495": {
     "handle": "cardbus_i",
@@ -10078,6 +10079,17 @@
     "backfilled": true,
     "context": true
   },
+  "8a6aa67f17": {
+    "handle": "kodamatoyoko090",
+    "name": "児玉豊子",
+    "avatar": "https://abs.twimg.com/sticky/default_profile_images/default_profile_200x200.png",
+    "userId": "1334806045",
+    "confidence": "medium",
+    "source": "typeahead",
+    "score": 0.88,
+    "matchedAt": "2026-12-30T06:28:30.945Z",
+    "context": true
+  },
   "8a8edfdadf": {
     "handle": "Roll_Out_Road",
     "name": "Roll Out Road",
@@ -10165,7 +10177,7 @@
   },
   "8b8b69b584": {
     "handle": "yu_ki_tan",
-    "name": "HoneySnow🎄🎅🌟",
+    "name": "HoneySnow❄",
     "avatar": "https://pbs.twimg.com/profile_images/1560706384466829312/uY2IJ-_b_200x200.png",
     "userId": "129740276",
     "confidence": "medium",
@@ -14951,9 +14963,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1545798726488190978/P2k6zS0F_200x200.jpg",
     "userId": "1486866686838177793",
     "confidence": "high",
-    "source": "both",
-    "score": 1.05,
-    "evidence": "https://x.com/renaloid00/status/2133058179496067294",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/renaloid00/status/2138110949127282796",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -15472,7 +15484,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/ootaka23001/status/2127012141299610022",
+    "evidence": "https://x.com/ootaka23001/status/2137828383979692282",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -15846,7 +15858,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/poke_09gc/status/2118892626300838036",
+    "evidence": "https://x.com/poke_09gc/status/2138132825278947633",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true

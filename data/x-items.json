@@ -33898,5 +33898,110 @@
       "ja": "WF2027Wに向けて「おじさん」を印刷中。",
       "en": "Printing an \"ojisan\" piece for WF2027W."
     }
+  },
+  "2137863569941406013": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "「ぷちます！」最終回を読む前の思い出話で、WF2027冬の告知ではない。",
+      "en": "Reminiscing before reading the final chapter of Puchimas!; not a WF2027W announcement."
+    }
+  },
+  "2138087911447011666": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミックマーケット109への初参加とお品書きの告知。",
+      "en": "Announcement of their first Comiket (C109) booth and lineup."
+    }
+  },
+  "2137824134562521276": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "C109向けのタコ触手アクセサリーの紹介。",
+      "en": "Octopus tentacle accessories shown for Comiket C109."
+    }
+  },
+  "2137897928522150154": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ用のお品書きを直前に作成したという報告。",
+      "en": "Says a lineup sheet for Comiket was made at the last minute."
+    }
+  },
+  "2137897925821034619": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "C109（2日目 南2ホール c-19ab）のお品書き告知。",
+      "en": "Lineup for Comiket C109 day 2 (South Hall 2, c-19ab)."
+    }
+  },
+  "2138158495744872640": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027冬に向けた新作の予告画像をもう1枚公開（2m離れると見える画像）。",
+      "en": "Another teaser image of a new work for WF2027W, one that becomes visible from 2 m away."
+    }
+  },
+  "2138110949127282796": {
+    "wf": true,
+    "items": [
+      {
+        "name": "キリエロイド（ウルトラマンティガ）",
+        "note": "デフォルメ・版権許諾済み・展示"
+      },
+      {
+        "name": "キリエロイドⅡ（ウルトラマンティガ）",
+        "note": "デフォルメ・版権許諾済み・展示"
+      }
+    ],
+    "summary": {
+      "ja": "ウルトラマンティガのキリエロイドとキリエロイドⅡ（デフォルメ）の版権許諾を得て、ワンフェスで展示する。",
+      "en": "Licence granted for deformed Kyrieloid and Kyrieloid II from Ultraman Tiga, to be displayed at Wonder Festival."
+    }
+  },
+  "2137828383979692282": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケを見に行った感想。",
+      "en": "Impressions from a visit to Comiket."
+    }
+  },
+  "2137861200314798088": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WF原型を磨きながら動画を見ているという雑談。",
+      "en": "Small talk about watching videos while sanding a WF prototype."
+    }
+  },
+  "2138132825278947633": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス作業中に銀河英雄伝説を鑑賞したという雑談。",
+      "en": "Small talk about watching Legend of the Galactic Heroes while working for WF."
+    }
+  },
+  "2138146945323667561": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027冬向け「おじさん」フィギュアのテストショット。サイズを調整して量産を開始する。",
+      "en": "Test shot of the \"ojisan\" figure for WF2027W; the size will be adjusted before production starts."
+    }
+  },
+  "2138097768627601754": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027冬向け「おじさん」フィギュアの制作途中の写真。",
+      "en": "Work-in-progress photo of the \"ojisan\" figure for WF2027W."
+    }
   }
 }
