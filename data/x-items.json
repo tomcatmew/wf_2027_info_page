@@ -33769,5 +33769,134 @@
       "ja": "WF冬に申請した作品はすべて予備申請の許諾を得ており、トトをまた持っていく予定。",
       "en": "All preliminary licence applications for Winter WF were granted; Toto is planned to return."
     }
+  },
+  "2138045831936983111": {
+    "wf": true,
+    "items": [
+      {
+        "name": "イングラム2号機（リアクティブアーマー仕様）（パトレイバー）"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027W向けの「イングラム2号機（リアクティブアーマー仕様）」が仕上がった。",
+      "en": "The Ingram Unit 2 (reactive armor version) for WF2027W is finished."
+    }
+  },
+  "2138005593155883497": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ガトリング付き作品の複製準備（粘土埋め）の作業報告で、WF2027冬との関連は明記なし。",
+      "en": "Work report on starting mould-making for a piece with a gatling gun; no stated link to WF2027 Winter."
+    }
+  },
+  "2137884599460200596": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "創彩・アルカナ用カスタムパーツの当日版権販売についての振り返り。",
+      "en": "Reflection on selling licensed custom parts for Sousai and Arcanadea kits at past events."
+    }
+  },
+  "2137883350757249357": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "今年の活動の振り返りと、ワンフェスや当日版権への所感。",
+      "en": "Year-end reflection and thoughts on Wonder Festival and event-day licences."
+    }
+  },
+  "2137930837589209356": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ういんなーの\"んな\" んなかにさん ブラック"
+      }
+    ],
+    "summary": {
+      "ja": "「ういんなーの\"んな\" んなかにさん ブラック」を来年2月のワンフェスで販売予定。",
+      "en": "\"Winner no Nna – Nna Kani-san Black\" is planned for sale at Wonder Festival next February."
+    }
+  },
+  "2137814673936511257": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "基本ボディと足が版権許諾販売数の20個に近づいたが、他パーツや提出サンプルもあり年内の準備完了は厳しい見込み。",
+      "en": "Main bodies and legs are nearing the licensed sales quantity of 20, but with other parts and the sample left, finishing this year looks hard."
+    }
+  },
+  "2137930285610303698": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "キットを組み立て、帰省後に塗装開始。冬ワンフェスでガレージキットとして販売予定。",
+      "en": "Kit assembled and painting starts after the holidays; to be sold as a garage kit at winter Wonder Festival."
+    }
+  },
+  "2138042338983497778": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゴジラ1994 福岡激闘（モゲゴジ）",
+        "note": "手のひらサイズのガレージキット、結晶体ベース付き"
+      }
+    ],
+    "summary": {
+      "ja": "版権許諾済み「ゴジラ1994 福岡激闘」のデコマスを公開。ワンフェス2027冬で結晶体ベース付きガレージキットとして販売予定。",
+      "en": "Painted master of the licensed \"Godzilla 1994 Fukuoka Battle\"; a palm-sized garage kit with crystal base planned for WF2027 Winter."
+    }
+  },
+  "2137926912660185092": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "メガミデバイス向け布服の新年福袋を店舗で販売する告知。",
+      "en": "Notice of a New Year lucky bag of cloth outfits for Megami Device sold through shops."
+    }
+  },
+  "2137136210032410672": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ビショーネ（FGO）"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027 Winterで販売予定のビショーネのモデリングが完了し、テストプリントと修正に入る。",
+      "en": "Modelling of Biscione, planned for sale at WF2027 Winter, is done; test prints and fixes come next."
+    }
+  },
+  "2137754207562395674": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "DOLK東京の2027年福袋販売（1月2日）のお知らせ。",
+      "en": "Notice of DOLK Tokyo's 2027 lucky bag sale on January 2."
+    }
+  },
+  "2138085723907788805": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスに向けて量産中。「21」を多めに持って行く予定。",
+      "en": "Mass-producing for Wonder Festival; plans to bring extra stock of \"21\"."
+    }
+  },
+  "2137853677910249943": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ（C109）2日目のお品書き。",
+      "en": "Item list for day 2 of Comiket (C109)."
+    }
+  },
+  "2137981772453584955": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027Wに向けて「おじさん」を印刷中。",
+      "en": "Printing an \"ojisan\" piece for WF2027W."
+    }
   }
 }

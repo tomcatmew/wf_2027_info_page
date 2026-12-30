@@ -629,7 +629,8 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-21T21:31:13.494Z",
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "081c874ff8": {
     "handle": "marjangr",
@@ -6239,15 +6240,16 @@
     "backfilled": true
   },
   "5ab860616d": {
-    "handle": "Biscuit",
-    "name": "Biscuit",
-    "avatar": "https://pbs.twimg.com/profile_images/28634372/200959040_6338aca60f_200x200.jpg",
-    "userId": "1278301",
-    "confidence": "medium",
-    "source": "typeahead",
-    "score": 0.9,
-    "matchedAt": "2026-12-22T13:29:43.061Z",
-    "backfilled": true
+    "handle": "no_more_uptempo",
+    "name": "Yu.(BISCUIT)",
+    "avatar": "https://pbs.twimg.com/profile_images/1144956593353580545/4536tjHk_200x200.png",
+    "userId": "557729620",
+    "confidence": "high",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/no_more_uptempo/status/2137930837589209356",
+    "matchedAt": "2026-12-30T02:28:45.040Z",
+    "context": true
   },
   "5abb165d56": {
     "handle": "hiro16",
@@ -8848,7 +8850,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/miegure1972/status/2134789656978059389",
+    "evidence": "https://x.com/miegure1972/status/2138042338983497778",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -9188,7 +9190,8 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-29T22:26:02.187Z"
+    "matchedAt": "2026-12-29T22:26:02.187Z",
+    "context": true
   },
   "7e50b4f30c": {
     "handle": "s_peach_doll",
@@ -9431,10 +9434,12 @@
     "name": "polygonia",
     "avatar": "https://pbs.twimg.com/profile_images/1126074780287791104/1qP3NCm5_200x200.png",
     "userId": "128420059",
-    "confidence": "medium",
-    "source": "typeahead",
-    "score": 0.9,
-    "matchedAt": "2026-12-29T22:26:02.187Z"
+    "confidence": "high",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/polygonia0/status/2137136210032410672",
+    "matchedAt": "2026-12-29T22:26:02.187Z",
+    "context": true
   },
   "823bad4bb7": {
     "handle": "alberichnui",
@@ -9558,6 +9563,17 @@
     "backfilled": true,
     "context": true
   },
+  "8315132f91": {
+    "handle": "kisen_guy10",
+    "name": "キセン🐙オクトサイバー",
+    "avatar": "https://pbs.twimg.com/profile_images/1299713360540233728/MWNWbAu9_200x200.jpg",
+    "userId": "100281402",
+    "confidence": "high",
+    "source": "typeahead",
+    "score": 0.95,
+    "matchedAt": "2026-12-30T02:28:45.040Z",
+    "context": true
+  },
   "833a516c2b": {
     "handle": "DeShapeShifter",
     "name": "ShapeShifter",
@@ -9598,9 +9614,9 @@
     "name": "Bokoboko-Farm",
     "avatar": "https://pbs.twimg.com/profile_images/1315870127/tokyodaruma100_200x200.jpg",
     "userId": "100965788",
-    "confidence": "medium",
+    "confidence": "high",
     "source": "typeahead",
-    "score": 0.9,
+    "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -9724,8 +9740,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "8511d7d0ef": {
     "handle": "hermeow_shop",
@@ -11456,12 +11472,13 @@
     "name": "DOLK 東京本店",
     "avatar": "https://pbs.twimg.com/profile_images/1193274632/twitter2_200x200.jpg",
     "userId": "227954236",
-    "confidence": "medium",
-    "source": "typeahead",
+    "confidence": "high",
+    "source": "post",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "evidence": "https://x.com/dolktokyo/status/2137754207562395674"
   },
   "9da354e9f5": {
     "handle": "konboku1225",
@@ -15032,11 +15049,12 @@
     "avatar": "https://pbs.twimg.com/profile_images/1481260122995576832/k75_ho8V_200x200.jpg",
     "userId": "1315223519857307649",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/naoo2290/status/2138085723907788805",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "d44c874bb5": {
     "handle": "enkavinyl",
