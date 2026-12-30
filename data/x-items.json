@@ -34458,5 +34458,255 @@
       "ja": "デザフェス64の出展告知とお品書き。",
       "en": "Design Festa 64 lineup announcement."
     }
+  },
+  "2138123820850676003": {
+    "wf": true,
+    "items": [
+      {
+        "name": "アトラー星人（大怪獣シリーズサイズ、フルスクラッチ）",
+        "note": "ワンフェスに持参予定"
+      }
+    ],
+    "summary": {
+      "ja": "大怪獣シリーズサイズで作った「アトラー星人」の制作過程をnoteにまとめ、ワンフェスにも持って行くと告知。",
+      "en": "Posted a note on making an Alien Atler in Large Monster Series size and says it will be brought to WF."
+    }
+  },
+  "2138097785157324935": {
+    "wf": true,
+    "items": [
+      {
+        "name": "特訓!ゲッターチーム（ゲッターロボ）",
+        "note": "卓上用スタンドを自作、ブースで実演・試遊あり"
+      }
+    ],
+    "summary": {
+      "ja": "「特訓!ゲッターチーム」の卓上用スタンドを自作し、ワンフェスのブースで実演と試遊ができるようにした。",
+      "en": "Built a tabletop stand for \"Tokkun! Getter Team\" so it can be demonstrated and tried at the WF booth."
+    }
+  },
+  "2138142310521352671": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゴジラリング",
+        "note": "再販"
+      },
+      {
+        "name": "ガメラリング",
+        "note": "再販、許諾済み"
+      },
+      {
+        "name": "ゴモラ",
+        "note": "展示（特設会場）"
+      },
+      {
+        "name": "オリジナル東洋龍",
+        "note": "展示、販売検討中"
+      },
+      {
+        "name": "オリジナル虎リング",
+        "note": "展示、販売検討中"
+      }
+    ],
+    "summary": {
+      "ja": "ガメラリングの許諾が下り、WF2027冬はゴジラリングとガメラリングを再販、ゴモラを特設会場で展示、オリジナルの東洋龍と虎リングも展示（販売検討中）。",
+      "en": "Gamera ring licensed: at WF2027 Winter the Godzilla and Gamera rings are reissued, Gomora is shown in the special area, and an original dragon and tiger ring are shown (sale undecided)."
+    }
+  },
+  "2138171808490942846": {
+    "wf": true,
+    "items": [
+      {
+        "name": "3つ首ドラゴン ガレージキット",
+        "note": "制作中"
+      },
+      {
+        "name": "4足ポストメカ",
+        "note": "制作中"
+      },
+      {
+        "name": "電話メカ",
+        "note": "制作中"
+      }
+    ],
+    "summary": {
+      "ja": "冬のワンフェスに新作ガレージキットを持って行く予定で、3つ首ドラゴン、4足ポストメカ、電話メカなどを制作中。",
+      "en": "Will bring new garage kits to winter WF; a three-headed dragon, a four-legged postbox mecha and a telephone mecha are in progress."
+    }
+  },
+  "2138276180168241319": {
+    "wf": true,
+    "items": [
+      {
+        "name": "んごちょん様 ガレージキット",
+        "note": "再販、許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の許諾が下り、以前のイベントで販売した「んごちょん様」のガレージキットを再販する。",
+      "en": "Licence granted for WF2027 Winter: the \"Ngochon-sama\" garage kit sold at an earlier event will be reissued."
+    }
+  },
+  "2138275406650417544": {
+    "wf": true,
+    "items": [
+      {
+        "name": "原神 リオセスリ(Dream Journey) ガレージキット",
+        "note": "おすわりフィギュア、本申請許諾済み、制作中"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の本申請が許諾され、原神のリオセスリ(Dream Journey)のおすわりガレージキットを販売予定で制作中。",
+      "en": "Final licence granted for WF2027 Winter: a sitting garage kit of Wriothesley (Dream Journey) from Genshin Impact is in production for sale."
+    }
+  },
+  "2138220086968394142": {
+    "wf": true,
+    "items": [
+      {
+        "name": "原神 スカラマシュ",
+        "price": "¥25,000",
+        "qty": "1セット",
+        "note": "再販"
+      },
+      {
+        "name": "原神 タルタリヤ",
+        "price": "¥26,000"
+      },
+      {
+        "name": "原神 サンドローネ",
+        "price": "¥24,000"
+      },
+      {
+        "name": "原神 アルレッキーノ",
+        "price": "¥25,000"
+      }
+    ],
+    "summary": {
+      "ja": "原神ファデュイメンバーの展示とガレキ販売の許諾が下りた。スカラマシュ(1セットのみ再販)25000円、タルタリヤ26000円、サンドローネ24000円、アルレッキーノ25000円。",
+      "en": "Licensed to show and sell Genshin Fatui kits: Scaramouche (one set, reissue) ¥25,000, Tartaglia ¥26,000, Sandrone ¥24,000, Arlecchino ¥25,000."
+    }
+  },
+  "2138253103795450131": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ビーストウォーズ コンボイ ビーストモード（再販）"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027Wで販売予定のビーストウォーズ「コンボイ」の準備中。当時のCGらしい筋肉表現がこだわり。",
+      "en": "Preparing the Beast Wars Convoy to be sold at WF2027W; the CG-style muscles of the show are the highlight."
+    }
+  },
+  "2138274041849167897": {
+    "wf": true,
+    "items": [
+      {
+        "name": "夜叉姫の放課後",
+        "note": "「囚われ竜の放課後」と繋ぐ鎖が付属予定"
+      }
+    ],
+    "summary": {
+      "ja": "「夜叉姫」には「囚われ竜」と繋ぐ鎖も付属予定で、組み合わせて楽しめる。",
+      "en": "The Yashahime kit is planned to include a chain linking it to the Toraware Ryu figure so the two can be combined."
+    }
+  },
+  "2138169856537330116": {
+    "wf": true,
+    "items": [
+      {
+        "name": "塗装練習用フィギュア「ひつじ子ちゃん」",
+        "price": "¥550",
+        "note": "全高約7cm、レジン製。1月よりホビーショップピットインで先行発売"
+      },
+      {
+        "name": "塗装練習用フィギュア「めがね子ちゃん」",
+        "price": "¥550",
+        "note": "全高約7cm、レジン製。1月よりホビーショップピットインで先行発売"
+      }
+    ],
+    "summary": {
+      "ja": "塗装練習用フィギュア「ひつじ子ちゃん」「めがね子ちゃん」（全高約7cm、レジン製、1個550円）を1月から店頭先行発売し、ワンフェスでも販売予定。",
+      "en": "Paint-practice figures \"Hitsujiko-chan\" and \"Meganeko-chan\" (about 7 cm, resin, ¥550 each) go on sale in a shop in January and will also be sold at WF."
+    }
+  },
+  "2138219450776330369": {
+    "wf": true,
+    "items": [
+      {
+        "name": "キツネヘッド",
+        "note": "サイズは大きめ"
+      }
+    ],
+    "summary": {
+      "ja": "キツネヘッドのサイズ感を写真で紹介。かなり大きい。",
+      "en": "Shows the size of the fox head in a photo; it is quite large."
+    }
+  },
+  "2138119165756297402": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "魂ウェブ商店の「DX超合金 VF-1J スーパーバルキリー（ミリア機）」の受注締切告知。",
+      "en": "Reminder of the Tamashii Web Shop order deadline for the DX Chogokin VF-1J Super Valkyrie (Milia)."
+    }
+  },
+  "2138250120504422741": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "クレーンゲームでフチコマと少佐を入手した話と、ワンフェスに向けて頑張るという意気込み。",
+      "en": "About winning Fuchikoma and Major prizes at a crane game, with a general note of working toward WF."
+    }
+  },
+  "2138229073302388967": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ダーキニー",
+        "qty": "少数",
+        "note": "再販"
+      },
+      {
+        "name": "ハリティー",
+        "qty": "少数",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬ではダーキニーとハリティーのキットも少数再販予定。",
+      "en": "Dakini and Hariti kits will also be reissued in small numbers at WF2027 Winter."
+    }
+  },
+  "2138223392193142877": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027Wに向けた作品の塗装作業中（シルバー塗装）のWIP写真。",
+      "en": "Work-in-progress photos of painting (silver coat) for WF2027W."
+    }
+  },
+  "2138228620527288695": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ヴィータ（魔法少女リリカルなのは EXCEEDS）",
+        "note": "グラーフアイゼンは磁石式LED内蔵可能、真鍮線付属"
+      }
+    ],
+    "summary": {
+      "ja": "ヴィータのグラーフアイゼンを紹介。磁石式LEDを内蔵できるアタッチメント構造で、柄に真鍮線用の溝があり真鍮線はキットに付属。",
+      "en": "Shows Vita's Graf Eisen: an attachment that can hold a magnetic LED, with a groove for the brass rod included in the kit."
+    }
+  },
+  "2138252982953333105": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "冬のワンフェス出展から始まった今年一年の振り返りと感謝。",
+      "en": "A look back on the year, which began with exhibiting at winter WF, with thanks."
+    }
   }
 }
