@@ -34838,5 +34838,253 @@
       "ja": "ヨドバシ福袋のゲーミングモニターについての投稿。",
       "en": "A post about the gaming monitor in a Yodobashi lucky bag."
     }
+  },
+  "2131714299643179404": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "各イベントの手数料についての感想。",
+      "en": "Opinion on the fees charged by various events."
+    }
+  },
+  "2129891061065830655": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの版権申請でのAI使用調査についての疑問。",
+      "en": "Wondering about the AI-use survey in WF licence applications."
+    }
+  },
+  "2129872351906980021": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ガレージキット界隈の収益事情についての意見。",
+      "en": "Opinion on how few garage kit makers turn a profit."
+    }
+  },
+  "2129712953444507887": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ホビーラウンドの締め切りと今後の方針についての話。",
+      "en": "Thoughts on the Hobby Round deadline and future plans."
+    }
+  },
+  "2129527038759596137": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "2月ワンフェスでも再販を申請中、だめなら6月にも再販申請予定と回答。",
+      "en": "Says a reissue is also applied for at February WF, with another application planned for June if it fails."
+    }
+  },
+  "2129373012990517583": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "次のイベントは2月の冬ワンフェス（2日間参加）と告知。",
+      "en": "Says the next event is Winter WF in February, attending both days."
+    }
+  },
+  "2129201928970383786": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "5月ホビラン・6月となモ・夏ワンフェスでの再販についての冗談。",
+      "en": "Joke about reissuing at Hobby Round, Tonamo and Summer WF."
+    }
+  },
+  "2129131273323225345": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "冬ワンフェスの新作は取り下げたと報告。",
+      "en": "Reports that the new work for Winter WF was withdrawn."
+    }
+  },
+  "2129073527366291644": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ホビーラウンドの感想。",
+      "en": "Impressions of Hobby Round."
+    }
+  },
+  "2128089678058496204": {
+    "wf": true,
+    "items": [
+      {
+        "name": "おりコウ",
+        "note": "再販申請中"
+      }
+    ],
+    "summary": {
+      "ja": "おりコウを2月の冬ワンフェスでも再販申請中。",
+      "en": "A reissue of Ori-Kou is applied for at Winter WF in February."
+    }
+  },
+  "2127706633417671088": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "近況と年末の予定についての雑談。",
+      "en": "Small talk about recent mood and year-end plans."
+    }
+  },
+  "2127692779795235034": {
+    "wf": true,
+    "items": [
+      {
+        "name": "武器持ち照",
+        "note": "申請中"
+      },
+      {
+        "name": "お昼寝イアス",
+        "note": "申請中"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェスで武器持ち照とお昼寝イアスを申請中（6月となモのリクエスト募集の中で言及）。",
+      "en": "Mentions that weapon-holding Zhao and napping Eous are applied for at WF, in a call for June Tonamo requests."
+    }
+  },
+  "2127676702251954617": {
+    "wf": true,
+    "items": [
+      {
+        "name": "お昼寝イアス",
+        "note": "申請中"
+      }
+    ],
+    "summary": {
+      "ja": "冬ワンフェスでお昼寝イアスを申請中。",
+      "en": "Napping Eous is applied for at Winter WF."
+    }
+  },
+  "2126158252232904900": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "冬ワンフェスは混まなそうという感想。",
+      "en": "Remark that Winter WF will probably not be crowded."
+    }
+  },
+  "2126157204151845191": {
+    "wf": true,
+    "items": [
+      {
+        "name": "にじさんじ",
+        "note": "再販2件"
+      },
+      {
+        "name": "CCさくら",
+        "note": "新作"
+      },
+      {
+        "name": "おシグ",
+        "note": "新作"
+      },
+      {
+        "name": "零崎",
+        "note": "再販"
+      },
+      {
+        "name": "照",
+        "note": "再販"
+      },
+      {
+        "name": "充電イアス",
+        "note": "再販"
+      },
+      {
+        "name": "照",
+        "note": "新作"
+      },
+      {
+        "name": "イアス",
+        "note": "新作"
+      },
+      {
+        "name": "ファプタ",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "冬ワンフェスは11時から販売、土日で在庫分けなし。にじさんじ再販2件、CCさくら・おシグ・ファプタ新作、零崎再販など計10点を予定。",
+      "en": "Winter WF sales start at 11:00 with no stock split between days; about 10 pieces planned, including Nijisanji reissues and new CC Sakura, Sigewinne and Faputa."
+    }
+  },
+  "2126150693446938656": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "去年の冬ワンフェスの雪の思い出。",
+      "en": "Memory of last winter WF's snow."
+    }
+  },
+  "2125452240416870909": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスには海外から買いに来る人もいるという話。",
+      "en": "Remark that some buyers come to WF from overseas."
+    }
+  },
+  "2125413920211083393": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "年間のイベント参加サイクルについての話。",
+      "en": "Talk about the yearly cycle of events attended."
+    }
+  },
+  "2125412881089073532": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "各版権イベントの開催月の説明。",
+      "en": "Explains which months each licensed event is held."
+    }
+  },
+  "2125411992953569746": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "イベントごとに許諾が出る版元が違うという説明。",
+      "en": "Explains that licensors differ by event."
+    }
+  },
+  "2125171192248008812": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "mihoyo版権の再販サイクルと購入者へのお礼。",
+      "en": "About the reissue cycle for miHoYo titles and thanks to buyers."
+    }
+  },
+  "2122093345652740553": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "たんプリの申請ルールについての意見。",
+      "en": "Opinion on licence rules for a title."
+    }
+  },
+  "2120799120940224644": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "トリッカルを今後の当日版権イベントで申請してみる予定という話。",
+      "en": "Plans to try applying for Trickcal at future licensed events."
+    }
+  },
+  "2119685492644155875": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "冬ワンフェスで申請予定だった新作2つ（戯言・にじさんじ）を取り下げ。全許諾なら再販5種を含む10点。",
+      "en": "Withdrew two new works (Zaregoto, Nijisanji) planned for Winter WF; 10 pieces including 5 reissues if all are licensed."
+    }
   }
 }

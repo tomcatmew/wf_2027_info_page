@@ -2873,8 +2873,8 @@
     "score": 0.95,
     "evidence": "https://x.com/SoDaisuki925J/status/2138142310521352671",
     "matchedAt": "2026-12-30T14:26:36.175Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "2924673bee": {
     "handle": "tomoshibi310",
@@ -4116,7 +4116,8 @@
     "score": 0.95,
     "evidence": "https://x.com/tsukishigure_nk/status/2137503314690691364",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "3a5f708458": {
     "handle": "ohno_yuya_works",
@@ -12053,18 +12054,6 @@
     "backfilled": true,
     "context": true
   },
-  "a4f74129a1": {
-    "handle": "penguin_forget",
-    "name": "ＮＯＮＯ(きょうだいアカウント)",
-    "avatar": "https://pbs.twimg.com/profile_images/1642180841517506562/VLkh772F_200x200.jpg",
-    "userId": "867461557856292867",
-    "confidence": "medium",
-    "source": "typeahead",
-    "score": 0.88,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
-  },
   "a50f868e74": {
     "handle": "factory_lunatic",
     "name": "LUNATIC FACTORY 広報担当",
@@ -15149,7 +15138,8 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "d49f292f91": {
     "handle": "Destined_Gamut",
@@ -15367,7 +15357,8 @@
     "score": 0.95,
     "evidence": "https://x.com/tuisekimode/status/2135720679094047072",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "d82f42ba73": {
     "handle": "castail_gk",
@@ -16793,10 +16784,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/pucooon1/status/2136476668802011575",
+    "evidence": "https://x.com/pucooon1/status/2138213454200569984",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "ec67ace7e1": {
     "handle": "favanimals",
