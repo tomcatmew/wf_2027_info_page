@@ -5077,7 +5077,7 @@
   },
   "477fece406": {
     "handle": "claymanlabo",
-    "name": "クレイマン31日・東モ18b「東杜田技研」",
+    "name": "クレイマン",
     "avatar": "https://pbs.twimg.com/profile_images/1645420929554747394/k2Y5RDaa_200x200.jpg",
     "userId": "1079138395",
     "confidence": "high",
@@ -10682,7 +10682,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/boolean_taku/status/2136299506643931288",
+    "evidence": "https://x.com/boolean_taku/status/2138471698488005094",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -11476,7 +11476,8 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.8200000000000001,
-    "matchedAt": "2026-12-30T18:26:49.911Z"
+    "matchedAt": "2026-12-30T18:26:49.911Z",
+    "backfilled": true
   },
   "9ced11b172": {
     "handle": "nimbus_gtr",
@@ -11601,7 +11602,8 @@
     "score": 0.95,
     "evidence": "https://x.com/PcV6boT2kyugFnx/status/2138317864067338421",
     "matchedAt": "2026-12-31T02:28:50.676Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "9e626661f7": {
     "handle": "otsuhata",
@@ -12173,7 +12175,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-31T02:28:50.676Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "a74672357e": {
     "handle": "Leo_sofvi_bouya",
@@ -12658,7 +12661,8 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-31T02:28:50.676Z"
+    "matchedAt": "2026-12-31T02:28:50.676Z",
+    "backfilled": true
   },
   "ada773c7c7": {
     "handle": "DORO_KOKURYU",
@@ -13154,8 +13158,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "b5219ed730": {
     "handle": "_nekorat",
@@ -13217,6 +13221,17 @@
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true,
     "backfilled": true
+  },
+  "b6801b2744": {
+    "handle": "Glanzera_mii",
+    "name": "グランゼーラ@夜ふかし気味",
+    "avatar": "https://pbs.twimg.com/profile_images/2020157071573053440/srlOlIna_200x200.jpg",
+    "userId": "705877864588005377",
+    "confidence": "medium",
+    "source": "typeahead",
+    "score": 0.85,
+    "matchedAt": "2026-12-31T10:28:44.031Z",
+    "context": true
   },
   "b69c140465": {
     "handle": "Coyote",
@@ -13484,6 +13499,17 @@
     "backfilled": true,
     "context": true
   },
+  "bb37f7da45": {
+    "handle": "mediu_e",
+    "name": "中元素@テトラーデン",
+    "avatar": "https://pbs.twimg.com/profile_images/832268029144686592/gEqaee5j_200x200.jpg",
+    "userId": "62842532",
+    "confidence": "medium",
+    "source": "typeahead",
+    "score": 0.9,
+    "matchedAt": "2026-12-31T10:28:44.031Z",
+    "context": true
+  },
   "bb66c06c38": {
     "handle": "OKADAzetsaw",
     "name": "ゼットソークロノコ",
@@ -13504,7 +13530,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/KairiOkada/status/2134597598791324087",
+    "evidence": "https://x.com/KairiOkada/status/2138283495432876185",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -13726,7 +13752,7 @@
   },
   "bf823b88e2": {
     "handle": "ahnitol",
-    "name": "アーニトル@コミケ3日目東メ46a",
+    "name": "アーニトル@クリマ土日",
     "avatar": "https://pbs.twimg.com/profile_images/1031143373816524800/OU94pGEF_200x200.jpg",
     "userId": "79138283",
     "confidence": "high",
@@ -14435,7 +14461,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/NodokaKoubou/status/2134428386839887997",
+    "evidence": "https://x.com/NodokaKoubou/status/2138531032999854262",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14649,7 +14675,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/kurokurohune/status/2137206512506536034",
+    "evidence": "https://x.com/kurokurohune/status/2138233882021642291",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -17647,9 +17673,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1493477025209675776/OFGxE6j1_200x200.jpg",
     "userId": "2531476999",
     "confidence": "high",
-    "source": "both",
-    "score": 1.1,
-    "evidence": "https://x.com/boruti_x_x/status/2109292280620441682",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/boruti_x_x/status/2138517278199345545",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true

@@ -35322,5 +35322,83 @@
       "ja": "WF2027W向け造形の3Dプリントからサポートを外した状態の写真。",
       "en": "Photos of a print for WF2027W with its supports removed."
     }
+  },
+  "2138537563761816046": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ撤収の報告と年末の挨拶で、次はWFの原型に取りかかるという一言のみ。",
+      "en": "Year-end greeting after packing up at another event, with only a remark that the WF prototype is next."
+    }
+  },
+  "2138243907012145301": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミックマーケット109のお品書き更新のお知らせ。",
+      "en": "An update to the lineup for Comic Market 109, not Wonder Festival."
+    }
+  },
+  "2138491592164196731": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ロボダッチ ドライブタマゴロー他二名"
+      }
+    ],
+    "summary": {
+      "ja": "ロボダッチ小出し告知第五弾として、ドライブタマゴローほか2体の画像を公開。",
+      "en": "Fifth Robodatch teaser for WF2027W: Drive Tamagoro and two more characters."
+    }
+  },
+  "2128830095179833824": {
+    "wf": true,
+    "items": [
+      {
+        "name": "赤ずきん ガレージキット",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "新作の赤ずきんガレージキットのデザインが完了したと報告。",
+      "en": "The design of a new Little Red Riding Hood garage kit for WF2027W is final."
+    }
+  },
+  "2125136892857569432": {
+    "wf": true,
+    "items": [
+      {
+        "name": "赤ずきん ガレージキット",
+        "note": "デザイン中"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェスに出す赤ずきんのガレージキットをデザイン中。",
+      "en": "Designing a Little Red Riding Hood garage kit to bring to Wonder Festival."
+    }
+  },
+  "2110924118573064429": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "造形の合間のツーリング報告で、ワンフェス作業を頑張るという一言のみ。",
+      "en": "A motorbike ride as a break from sculpting; only says WF work will resume afterwards."
+    }
+  },
+  "2138283495432876185": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス用の出力が終わったことと3Dプリンターのフィルムに穴が開いた話。",
+      "en": "Printing for WF is done and the 3D printer's film got a hole; no items named."
+    }
+  },
+  "2138517278199345545": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "今年の4枚を紹介し、4枚目の作品は冬ワンフェスで完成品を展示予定と告知。",
+      "en": "Looks back at four works of 2026; the fourth will be shown finished at the winter Wonder Festival."
+    }
   }
 }
