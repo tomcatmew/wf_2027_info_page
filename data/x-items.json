@@ -35400,5 +35400,308 @@
       "ja": "今年の4枚を紹介し、4枚目の作品は冬ワンフェスで完成品を展示予定と告知。",
       "en": "Looks back at four works of 2026; the fourth will be shown finished at the winter Wonder Festival."
     }
+  },
+  "2138586678675812788": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゆりね（邪神ちゃんドロップキック）キット",
+        "note": "許諾済み、正式な告知は後日"
+      }
+    ],
+    "summary": {
+      "ja": "邪神ちゃんドロップキックのゆりねも許諾され、ワンフェスでキット販売予定。",
+      "en": "Yurine from Dropkick on My Devil! is licensed too and will be sold as a kit at WonFes."
+    }
+  },
+  "2138545715945038062": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ヤニねこ 佐藤静江",
+        "note": "表情パーツがおまけとして付属"
+      }
+    ],
+    "summary": {
+      "ja": "静江のキットには写真の表情パーツがおまけとして付属する。",
+      "en": "The Shizue kit comes with the pictured extra face part as a bonus."
+    }
+  },
+  "2138601848613548107": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ロボダッチ タマゴロー"
+      },
+      {
+        "name": "ロボダッチ クジラロボ"
+      }
+    ],
+    "summary": {
+      "ja": "ロボダッチ告知第六弾はタマゴローとクジラロボで、ロボはこれで全部。",
+      "en": "Sixth Robodatch teaser: Tamagoro and Kujira Robo, which completes the robots in the kit."
+    }
+  },
+  "2138515151464935878": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "2026年を写真4枚で振り返る投稿。",
+      "en": "A look back at 2026 in four photos."
+    }
+  },
+  "2138469944430092348": {
+    "wf": true,
+    "items": [
+      {
+        "name": "「メカ農園」シリーズ新作",
+        "note": "1月から順次公開"
+      },
+      {
+        "name": "二足歩行ロボ「ゴーストちゃん」新作"
+      },
+      {
+        "name": "これまでの作品の再販"
+      }
+    ],
+    "summary": {
+      "ja": "今回は日曜のみ出展し、メカ農園とゴーストちゃんの新作、過去作の再販を予定。新作は1月から順次公開。",
+      "en": "Exhibiting on Sunday only with new Mecha Farm and Ghost-chan works plus reissues; new works will be revealed from January."
+    }
+  },
+  "2138627805311275479": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ルーシー（#zzzero）",
+        "note": "許諾済み、展示・販売"
+      }
+    ],
+    "summary": {
+      "ja": "ルーシーも許諾され、2/13・14のワンフェスで展示・販売予定。",
+      "en": "Lucy is licensed as well and will be shown and sold at WonFes on Feb 13-14."
+    }
+  },
+  "2138475166581854456": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゴジラ -0.0",
+        "price": "¥100,000",
+        "qty": "少数販売",
+        "note": "全高500mm、当日版権、国内販売限定"
+      }
+    ],
+    "summary": {
+      "ja": "全高500mmのゴジラ -0.0を当日版権で少数販売、価格は¥100,000（国内販売限定）。",
+      "en": "A 500 mm Godzilla -0.0 will be sold in small numbers under a one-day licence for ¥100,000 (Japan sales only)."
+    }
+  },
+  "2138552043673653314": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ゴール・D・ロジャーへの質問を募集中で、WF2027Wのトークステージ内で回答予定。",
+      "en": "Questions about the Gol D. Roger figure are being collected and will be answered in the WF2027W talk stage."
+    }
+  },
+  "2138477777313825279": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "魂ウェブ商店でのヒロアカS.H.Figuarts受注締切の告知。",
+      "en": "Order deadline notice for a My Hero Academia S.H.Figuarts set on the Tamashii web shop."
+    }
+  },
+  "2138614648543006989": {
+    "wf": true,
+    "items": [
+      {
+        "name": "マジンガーＺ（手の平サイズ）",
+        "note": "シンプルな立ち姿、急遽販売"
+      }
+    ],
+    "summary": {
+      "ja": "初めての人にも手に取りやすい品として、手の平サイズでシンプルな立ち姿のマジンガーＺを急遽販売。",
+      "en": "A palm-sized Mazinger Z in a simple standing pose was added as an easy first kit for newcomers."
+    }
+  },
+  "2138613905715028147": {
+    "wf": true,
+    "items": [
+      {
+        "name": "Rev マジンガーＺ ver.2027",
+        "price": "¥3,500",
+        "note": "3Dプリンター出力品レジンキット、全高89mm・全幅64mm、パーツ6点"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス新商品「Rev マジンガーＺ ver.2027」は3Dプリント出力のレジンキットで3,500円。",
+      "en": "New for WonFes: Rev Mazinger Z ver.2027, a 3D-printed resin kit (89 mm tall, 6 parts) for ¥3,500."
+    }
+  },
+  "2138588983240364040": {
+    "wf": true,
+    "items": [
+      {
+        "name": "メガフトアゴン",
+        "note": "新作、デビュー予定"
+      }
+    ],
+    "summary": {
+      "ja": "年末の挨拶。2月のワンフェスで新作メガフトアゴンがデビュー予定。",
+      "en": "Year-end greeting; the new Mega Futoagon is due to debut at WonFes in February."
+    }
+  },
+  "2138607461129240750": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "年末もワンフェスに向けた作業を続けているという制作中の写真。",
+      "en": "A work-in-progress photo: still working for WonFes over the year-end."
+    }
+  },
+  "2138629551068725248": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "夏ワンフェスの差し入れへのお礼を含む年末の挨拶の返信。",
+      "en": "A year-end reply thanking someone for a gift at the summer WonFes."
+    }
+  },
+  "2138500670215029147": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "過去のワンフェスでモノブロスを購入した人への年末のお礼の返信。",
+      "en": "A year-end reply thanking a buyer of its Monoblos kit at a past WonFes."
+    }
+  },
+  "2138622420168958106": {
+    "wf": true,
+    "items": [
+      {
+        "name": "械鬼童子 新型鎧『大百足』",
+        "note": "展示。鎧は着脱可、背中のムカデは取り外せて一節ずつボールジョイントで可動"
+      }
+    ],
+    "summary": {
+      "ja": "械鬼童子の新型鎧『大百足』が完成し、2月のワンフェスで展示する。",
+      "en": "The new Omukade armour for Kaiki Doji is finished and will be on display at WonFes in February."
+    }
+  },
+  "2138615930368467156": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "#WF2027W のタグのみを付けた画像の投稿。",
+      "en": "An image posted with only the #WF2027W tag."
+    }
+  },
+  "2138615810717556877": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "#WF2027W のタグのみを付けた画像の投稿。",
+      "en": "An image posted with only the #WF2027W tag."
+    }
+  },
+  "2126314893469159894": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "大阪のGWCオリオン17への参加と頒布物の告知。",
+      "en": "Announcement of its table and items at GWC Orion 17 in Osaka."
+    }
+  },
+  "2120172406702830027": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの版権申請を取り下げたとの報告。",
+      "en": "Reports having withdrawn its licence application for WonFes."
+    }
+  },
+  "2116666448542359641": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "AK-GARDEN【30】への参加と頒布物の告知。",
+      "en": "Announcement of its table and items at AK-GARDEN 30."
+    }
+  },
+  "2138623608788578508": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゴジラ ソフビキット",
+        "note": "ヘッドパーツは口開・口閉じの2種付属。成型色はブラック、クリアオレンジ、クリアブルー、クリアの4色から選択"
+      }
+    ],
+    "summary": {
+      "ja": "冬ワンフェスで販売するゴジラは口開・口閉じの頭部2種が付き、成型色は4色から選べる。",
+      "en": "The Godzilla for the winter WonFes has open- and closed-mouth heads and comes in a choice of four moulding colours."
+    }
+  },
+  "2138481778524610798": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "今年関わった作品を振り返る年末の挨拶。",
+      "en": "A year-end look back at the works it made or was involved in this year."
+    }
+  },
+  "2138562354245939211": {
+    "wf": true,
+    "items": [
+      {
+        "name": "アミ（#カナチョロ）",
+        "note": "再販、許可取得済み"
+      }
+    ],
+    "summary": {
+      "ja": "今年の完成品の振り返り。画像のアミも再販許可が出て、ワンフェス2027冬で再販する。",
+      "en": "A look back at this year's works; the pictured Ami is approved for a reissue at WonFes 2027 Winter."
+    }
+  },
+  "2138616878281159022": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "Nomad Sculptでのデジタル造形の制作中画像。",
+      "en": "A work-in-progress image of digital sculpting in Nomad Sculpt."
+    }
+  },
+  "2138597911370096661": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "大晦日もモデリング中という制作中の画像。",
+      "en": "A work-in-progress image: modelling on New Year's Eve."
+    }
+  },
+  "2138578952897900654": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケで会計用に使ったミニドラムバッグの話。",
+      "en": "About the mini drum bag used as a cash bag at Comiket."
+    }
+  },
+  "2138517130136223885": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "大掃除で、過去のワンフェスで売れなかった「立体フォント」を処分する話。",
+      "en": "Year-end clear-out of its 3D fonts, which did not sell at past WonFes events."
+    }
+  },
+  "2138560820535775724": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "新作11点・旧作23点の計34点が許諾済み。両日参加で、在庫は2日間に分けて用意する。",
+      "en": "All 34 works (11 new, 23 older) are licensed; it attends both days with separate stock for each day."
+    }
   }
 }
