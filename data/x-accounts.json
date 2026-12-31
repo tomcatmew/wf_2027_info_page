@@ -4114,7 +4114,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/tsukishigure_nk/status/2137503314690691364",
+    "evidence": "https://x.com/tsukishigure_nk/status/2138439498765877645",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -6214,10 +6214,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/zoukei_murasaki/status/2111335211854336081",
+    "evidence": "https://x.com/zoukei_murasaki/status/2138550478803996977",
     "matchedAt": "2026-12-28T18:28:39.950Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "5a6578901f": {
     "handle": "tetsu_cg",
@@ -13762,7 +13762,8 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2026-12-31T18:26:06.795Z"
+    "matchedAt": "2026-12-31T18:26:06.795Z",
+    "backfilled": true
   },
   "bf696de596": {
     "handle": "hanairo2007",
@@ -13773,7 +13774,8 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2026-12-31T18:26:06.795Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "bf823b88e2": {
     "handle": "ahnitol",
@@ -13820,7 +13822,8 @@
     "confidence": "high",
     "source": "typeahead",
     "score": 1,
-    "matchedAt": "2026-12-31T18:26:06.795Z"
+    "matchedAt": "2026-12-31T18:26:06.795Z",
+    "backfilled": true
   },
   "bfd95cbe7c": {
     "handle": "gabriela_mfm",
@@ -14225,8 +14228,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "c767927b56": {
     "handle": "sheep_glasses",
@@ -14324,15 +14327,15 @@
     "backfilled": true
   },
   "c8a9e99e85": {
-    "handle": "StudioSalford",
-    "name": "Studio Salford",
-    "avatar": "https://pbs.twimg.com/profile_images/1158780201/ss-logo-01_200x200.gif",
-    "userId": "211492362",
-    "confidence": "medium",
+    "handle": "studioSAL0822",
+    "name": "studio SAL@次回WF2027W",
+    "avatar": "https://pbs.twimg.com/profile_images/1632029749941014528/5nu2aYLN_200x200.jpg",
+    "userId": "1088203563325480960",
+    "confidence": "high",
     "source": "typeahead",
-    "score": 0.8200000000000001,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "score": 1.12,
+    "matchedAt": "2026-12-31T22:24:32.620Z",
+    "context": true
   },
   "c8af548b41": {
     "handle": "DWorks20143738",
@@ -14378,8 +14381,8 @@
     "source": "typeahead",
     "score": 0.9,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "c9a50399b4": {
     "handle": "RosemaryCrum5",
@@ -18241,7 +18244,8 @@
     "score": 0.95,
     "evidence": "https://x.com/votorakichi/status/2136774583785263572",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "ffdf8c66d3": {
     "handle": "scratch",
