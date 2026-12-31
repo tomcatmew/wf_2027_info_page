@@ -35245,5 +35245,82 @@
       "ja": "「New PANTY & STOCKING with GARTERBELT」のアナーキー・パンティがワンフェスの許諾を得て、改良を進めている。",
       "en": "Anarchy Panty from New PANTY & STOCKING with GARTERBELT has been licensed for Wonder Festival and is being refined."
     }
+  },
+  "2138196360394616974": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "年末に食べた汁なしラーメンの感想で、ワンフェスとは無関係。",
+      "en": "A year-end ramen meal report, unrelated to Wonder Festival."
+    }
+  },
+  "2138183122919587953": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WFのスケジュール管理をAIに任せようとした雑談で、出展内容の情報はなし。",
+      "en": "Small talk about asking an AI to manage the WF schedule; no concrete exhibit information."
+    }
+  },
+  "2138371075855814846": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "次回のワンフェスにも同じものを持っていくと告知(品名はこの投稿では明記なし)。",
+      "en": "Says the same item will also be brought to the next Wonder Festival (the post does not name it)."
+    }
+  },
+  "2138282822720991319": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "フルカラー8ページの冊子「足が生えた戦車たちの概略」(一部500円)が刷り上がった報告で、ワンフェスへの言及はなし。",
+      "en": "Reports a newly printed 8-page full-colour booklet on his legged tanks (¥500 a copy); the post does not mention Wonder Festival."
+    }
+  },
+  "2137790759814533537": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ガレージキット「陸自軽戦車 不知火改 増加装甲型」を撮影中という投稿で、ワンフェスへの言及はなし。",
+      "en": "Photographing the garage kit JGSDF light tank Shiranui Kai (add-on armour type); no mention of Wonder Festival."
+    }
+  },
+  "2138359786710474909": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミックマーケット109(3日目)のお品書きで、ワンフェスの情報ではない。",
+      "en": "Lineup for Comic Market 109 (day 3), not about Wonder Festival."
+    }
+  },
+  "2138280562221842562": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "年末の挨拶と予約品発送遅延のお詫びで、ワンフェスへの言及はなし。",
+      "en": "Year-end greetings and an apology for delayed pre-order shipments; no mention of Wonder Festival."
+    }
+  },
+  "2138505489852080553": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ナーガオイド",
+        "note": "塗装して持っていければとのこと"
+      }
+    ],
+    "summary": {
+      "ja": "2月のワンフェスに向け当日版権の新作を準備中(告知は直前の見込み)。ナーガオイドの塗装品や過去作の展示も検討中。",
+      "en": "Preparing a new same-day-licence work for the February WF (announcement likely close to the event); hopes to bring a painted Nagaoid and display past works."
+    }
+  },
+  "2138498394989678692": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027W向け造形の3Dプリントからサポートを外した状態の写真。",
+      "en": "Photos of a print for WF2027W with its supports removed."
+    }
   }
 }

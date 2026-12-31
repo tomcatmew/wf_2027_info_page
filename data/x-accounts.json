@@ -4861,13 +4861,13 @@
   },
   "4471223a27": {
     "handle": "takasehatuenki",
-    "name": "高瀬発煙機 TAKASE-HATUENKI WF2027冬2DAYS",
+    "name": "高瀬発煙機 TAKASE-HATUENKI 31日 C109東メ43b",
     "avatar": "https://pbs.twimg.com/profile_images/883174308868222978/h4I5OIYm_200x200.jpg",
     "userId": "1599077906",
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/takasehatuenki/status/2137792779665412289",
+    "evidence": "https://x.com/takasehatuenki/status/2138371075855814846",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -7163,7 +7163,7 @@
   },
   "65e42c580b": {
     "handle": "takonaction_",
-    "name": "タコナクション@冬コミ2日目12/30（南1階a-06ab）",
+    "name": "タコナクション@名古屋クリマ 1/16-17【C510】",
     "avatar": "https://pbs.twimg.com/profile_images/1834798046640848898/0tI_kkvF_200x200.jpg",
     "userId": "1259848817723297798",
     "confidence": "high",
@@ -7841,7 +7841,7 @@
   },
   "6dbec5eb60": {
     "handle": "noratelier",
-    "name": "ロボット工房 のらとりえ🤖C109 30日【 南c19ab】31日【東メ34ab】⚙️坂上徳翁⚙️",
+    "name": "ロボット工房 のらとりえ🤖C109 コミケ 3日目【東メ34ab】⚙️坂上徳翁⚙️",
     "avatar": "https://pbs.twimg.com/profile_images/481013951107309568/GGS2O9q5_200x200.jpeg",
     "userId": "222051119",
     "confidence": "high",
@@ -12722,15 +12722,15 @@
   },
   "ae7769b6c2": {
     "handle": "hungrykumako",
-    "name": "くまこ@12/5アイドール,12/6ドールアニマル",
+    "name": "くまこ",
     "avatar": "https://pbs.twimg.com/profile_images/1080804137053282305/Rp1SYJJs_200x200.jpg",
     "userId": "910066029493075968",
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "aea2239600": {
     "handle": "monoeye1010",
@@ -12827,8 +12827,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "af988d72c8": {
     "handle": "Infinitytoys",
@@ -15905,9 +15905,10 @@
     "name": "RYO@ねんど星人-Nendo Seijin",
     "avatar": "https://pbs.twimg.com/profile_images/1205113377514647553/gvihwhw__200x200.jpg",
     "userId": "836552976",
-    "confidence": "medium",
-    "source": "typeahead",
-    "score": 0.9,
+    "confidence": "high",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/nendoseizin1987/status/2138505489852080553",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
