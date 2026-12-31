@@ -35086,5 +35086,164 @@
       "ja": "冬ワンフェスで申請予定だった新作2つ（戯言・にじさんじ）を取り下げ。全許諾なら再販5種を含む10点。",
       "en": "Withdrew two new works (Zaregoto, Nijisanji) planned for Winter WF; 10 pieces including 5 reissues if all are licensed."
     }
+  },
+  "2138432654156734498": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "年末の挨拶と来年の活動方針（2月のWF以外はイベント出展を控え、通販中心にする）。",
+      "en": "Year-end greeting and plans for next year (no events besides the February WF, focus on mail order)."
+    }
+  },
+  "2138307459437723980": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "WF2027冬向け作品の細部を詰めている途中経過（後ろ姿の写真）。",
+      "en": "Work-in-progress shot (rear view) of the piece being finished for WF2027 Winter."
+    }
+  },
+  "2138427785639264332": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "CADでメカトロメイトを製作中。自習と冬WFの仕込みを兼ねて年末は集中作業。",
+      "en": "Building a Mechatro Mate in CAD, spending the year-end on practice and preparation for the winter WF."
+    }
+  },
+  "2137823285153026123": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "F1とル・マンの電子書籍を99円で購入した話。",
+      "en": "About buying F1 and Le Mans e-books for ¥99."
+    }
+  },
+  "2138104617401757952": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "仕事納めの後はワンフェスが待っているというつぶやき。",
+      "en": "A remark that Wonder Festival awaits once work is done for the year."
+    }
+  },
+  "2138145999076065787": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの卓でクランプが使えるかという疑問。",
+      "en": "Wondering whether clamps can be used on a Wonder Festival table."
+    }
+  },
+  "2138221163272941640": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "次のイベント出展は冬ワンフェス2日間。詳細は許諾結果が分かり次第告知。",
+      "en": "Next event is the winter Wonder Festival, both days; details to follow once licence results are in."
+    }
+  },
+  "2138405309362405848": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "年末の挨拶と一年の振り返り（造形を始め、WF参加予定まで進んだ）。",
+      "en": "Year-end greeting looking back on a year of starting sculpting and planning to join WF."
+    }
+  },
+  "2138132340668805421": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミックマーケット109（12/30、南1ホール k-24ab）出店の告知。",
+      "en": "Notice of a booth at Comic Market 109 on Dec 30 (South Hall 1, k-24ab)."
+    }
+  },
+  "2138111607683309804": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "魂ウェブ商店「ROBOT魂 ガブスレイ ver. A.N.I.M.E.」の受注締切（1/3）の告知。",
+      "en": "Order deadline reminder (Jan 3) for the Tamashii Web Shop ROBOT Spirits Gabthley ver. A.N.I.M.E."
+    }
+  },
+  "2138412072727990307": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "12/31開催の無料ZBrushフィギュア講座の予約状況。",
+      "en": "Booking status of the free ZBrush figure class on Dec 31."
+    }
+  },
+  "2138128282881237500": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "オンラインフィギュア講座の年末年始の開催と、ワンフェス準備による1/14～2/15の休講のお知らせ。",
+      "en": "Online figure class schedule over the holidays, and its break from Jan 14 to Feb 15 for Wonder Festival preparation."
+    }
+  },
+  "2137979106574881145": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "12/31の無料ZBrushフィギュア講座（オンライン）の案内。",
+      "en": "Announcement of a free online ZBrush figure class on Dec 31."
+    }
+  },
+  "2138317864067338421": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゴモラ",
+        "note": "許諾済み・原型調整中"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス2027冬に出す予定のゴモラが版権許諾され、原型を調整中。",
+      "en": "Gomora, planned for WF2027 Winter, has been licensed; the prototype is being adjusted."
+    }
+  },
+  "2138318482915926285": {
+    "wf": true,
+    "items": [
+      {
+        "name": "辺境開拓用体力強化スーツ",
+        "note": "全パーツ完成、年明けに原型発送予定"
+      }
+    ],
+    "summary": {
+      "ja": "辺境開拓用体力強化スーツの全パーツが揃い、サフチェック後に年明け早々原型を送る予定。",
+      "en": "All parts of the Frontier Development Strength Enhancement Suit are done; the prototype ships out early in the new year after a primer check."
+    }
+  },
+  "2138276527758524790": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "「ガメラ対ギャオス」公開60周年とガメラ新作映画への期待。",
+      "en": "Thoughts on the 60th anniversary of Gamera vs. Gyaos and hopes for a new Gamera film."
+    }
+  },
+  "2138235621101691195": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "2026年の振り返り（ワンフェス初出展、「羊の子」と「麒麟」を制作）。",
+      "en": "Look back on 2026: first time exhibiting at Wonder Festival and making \"Sheep Child\" and \"Kirin\"."
+    }
+  },
+  "2138303174188695931": {
+    "wf": true,
+    "items": [
+      {
+        "name": "アナーキー・パンティ（New PANTY & STOCKING with GARTERBELT）",
+        "note": "許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "「New PANTY & STOCKING with GARTERBELT」のアナーキー・パンティがワンフェスの許諾を得て、改良を進めている。",
+      "en": "Anarchy Panty from New PANTY & STOCKING with GARTERBELT has been licensed for Wonder Festival and is being refined."
+    }
   }
 }

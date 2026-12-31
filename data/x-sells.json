@@ -228,6 +228,7 @@
     "ja": "マシーネン「辺境開拓用体力強化スーツ」",
     "en": "Machinen Frontier Development Strength Enhancement Suit.",
     "posts": [
+      "2138318482915926285",
       "2130671766054080811",
       "2120166503127691410"
     ]
@@ -2414,9 +2415,10 @@
     ]
   },
   "dde0c8dc72": {
-    "ja": "『葬送のフリーレン』の球体関節人形。",
-    "en": "A ball-jointed doll from Frieren: Beyond Journey's End.",
+    "ja": "『葬送のフリーレン』の球体関節人形、『New PANTY & STOCKING with GARTERBELT』のアナーキー・パンティ（許諾済み）。",
+    "en": "A ball-jointed doll from Frieren: Beyond Journey's End, and Anarchy Panty from New PANTY & STOCKING with GARTERBELT (licensed).",
     "posts": [
+      "2138303174188695931",
       "2135408271607599486"
     ]
   },
@@ -2438,6 +2440,7 @@
     "ja": "両日参加。春麗を再販予定、新規版権作品1点は展示のみ。",
     "en": "Both days: a Chun-Li reissue, plus one new licensed piece for display only.",
     "posts": [
+      "2138221163272941640",
       "2115338721700827279"
     ]
   },
@@ -2947,6 +2950,13 @@
     "en": "A Takahashi Meijin's Adventure Island character as a one-day-licence work, currently in production.",
     "posts": [
       "2138036074094199149"
+    ]
+  },
+  "9e589880b3": {
+    "ja": "ウルトラ怪獣のゴモラ（許諾済み、原型調整中）を出品予定。",
+    "en": "Plans to bring Gomora, the Ultra kaiju (licensed; prototype being adjusted).",
+    "posts": [
+      "2138317864067338421"
     ]
   }
 }
