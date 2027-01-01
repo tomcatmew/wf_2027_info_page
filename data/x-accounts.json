@@ -2786,7 +2786,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/otanyanko/status/2137126487405060286",
+    "evidence": "https://x.com/otanyanko/status/2138915178603553175",
     "matchedAt": "2026-12-21T18:10:58.922Z",
     "backfilled": true,
     "context": true
@@ -2944,11 +2944,12 @@
     "avatar": "https://pbs.twimg.com/profile_images/1232555608143826944/zPnG-BYG_200x200.jpg",
     "userId": "576295709",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/moaiex06/status/2138834055613596028",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "2a0eafcc9f": {
     "handle": "WhichUK",
@@ -3505,7 +3506,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/momomi_momogre/status/2135943887122473004",
+    "evidence": "https://x.com/momomi_momogre/status/2138946519504191686",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -3886,8 +3887,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1364233545980387332/De-jWIbo_200x200.jpg",
     "userId": "1364233337410232320",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/desiglion/status/2138909698514620678",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -5905,7 +5907,8 @@
     "source": "typeahead",
     "score": 0.8200000000000001,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "555b3763d1": {
     "handle": "sukebemegane_ta",
@@ -6518,7 +6521,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/atelier_ant01/status/2137534532714922174",
+    "evidence": "https://x.com/atelier_ant01/status/2138969631838916977",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -7007,15 +7010,16 @@
     "context": true
   },
   "64a86ddaa5": {
-    "handle": "Sendyyy0_0",
-    "name": "Shandy",
-    "avatar": "https://pbs.twimg.com/profile_images/2116154056582598658/9ZwWlbcG_200x200.jpg",
-    "userId": "358767295",
-    "confidence": "medium",
-    "source": "typeahead",
-    "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "handle": "Is0925",
+    "name": "kEn",
+    "avatar": "https://pbs.twimg.com/profile_images/1888133769745612800/rRBKrRcv_200x200.jpg",
+    "userId": "1168044084",
+    "confidence": "high",
+    "source": "manual",
+    "score": 1,
+    "evidence": "https://x.com/Is0925/status/2138862506169036891",
+    "matchedAt": "2027-01-01T14:27:04.063Z",
+    "context": true
   },
   "64ae28835c": {
     "handle": "uDo6RXR8Lr19927",
@@ -13625,7 +13629,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/maten78/status/2135272472547320031",
+    "evidence": "https://x.com/maten78/status/2138935634790379813",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -15428,7 +15432,8 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2027-01-01T10:29:56.408Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "d81fde48b4": {
     "handle": "tuisekimode",
@@ -15866,6 +15871,16 @@
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true
   },
+  "df16b351dd": {
+    "handle": "Climinal3",
+    "name": "Climinal",
+    "avatar": "https://pbs.twimg.com/profile_images/1563791550001414146/FhtQAQ3x_200x200.jpg",
+    "userId": "1563791476760494080",
+    "confidence": "medium",
+    "source": "typeahead",
+    "score": 0.85,
+    "matchedAt": "2027-01-01T14:27:04.063Z"
+  },
   "df2fe9a4c3": {
     "handle": "plastic_people",
     "name": "plastic people",
@@ -16212,12 +16227,12 @@
     "name": "Chi-to(マカロニクソジジイ)",
     "avatar": "https://pbs.twimg.com/profile_images/2116450629812109312/ZQj1SeeS_200x200.jpg",
     "userId": "510142723",
-    "confidence": "medium",
+    "confidence": "high",
     "source": "typeahead",
-    "score": 0.88,
+    "score": 0.98,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "e3e872db58": {
     "handle": "RunninRiotBC",
@@ -16350,8 +16365,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "e50c641d35": {
     "handle": "TotonoProdu",
@@ -16493,7 +16508,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/CraCloCre_0/status/2134214407693488435",
+    "evidence": "https://x.com/CraCloCre_0/status/2138776128219382207",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -16541,7 +16556,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/sho_g_0079/status/2136700403438043464",
+    "evidence": "https://x.com/sho_g_0079/status/2138795540112683271",
     "matchedAt": "2026-12-26T07:15:23.844Z",
     "backfilled": true,
     "context": true
@@ -16975,7 +16990,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/artcrossk/status/2136994372495560805",
+    "evidence": "https://x.com/artcrossk/status/2138830291804537188",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true

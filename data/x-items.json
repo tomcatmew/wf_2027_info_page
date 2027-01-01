@@ -36539,5 +36539,267 @@
       "ja": "許諾済み5作品のうち3作品の量産が完了。残り1枠は回答待ち。",
       "en": "Three of the five licensed works are now mass-produced; one more application still awaits an answer."
     }
+  },
+  "2138862506169036891": {
+    "wf": true,
+    "items": [
+      {
+        "name": "デフォルメ 古明地こいし（東方Project）",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "ディーラー『Shandy』としてWF2027冬で東方Project「デフォルメ 古明地こいし」を再販すると告知。",
+      "en": "Announces that dealer Shandy will reissue the deformed Koishi Komeiji (Touhou Project) at WF2027 Winter."
+    }
+  },
+  "2138860851851579653": {
+    "wf": true,
+    "items": [
+      {
+        "name": "デフォルメ 紅蓮聖天八極式（コードギアス 反逆のルルーシュ）",
+        "note": "新作"
+      },
+      {
+        "name": "デフォルメ ランスロット・アルビオン（コードギアス 反逆のルルーシュ）",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "当日版権の許諾を得て、ディーラー『Shandy』でコードギアスの新作「紅蓮聖天八極式」と再販「ランスロット・アルビオン」を販売。",
+      "en": "Licence granted: dealer Shandy will sell a new deformed Guren S.E.I.T.E.N. and reissue Lancelot Albion from Code Geass."
+    }
+  },
+  "2138915178603553175": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶。次のイベントはワンフェス冬で、未発表の許諾済み新作を制作中と予告。",
+      "en": "New Year greeting: next event is WF Winter, and an unannounced, already licensed new work is in the making."
+    }
+  },
+  "2138834055613596028": {
+    "wf": true,
+    "items": [
+      {
+        "name": "エレキング（怪獣娘）",
+        "note": "ガレージキット"
+      },
+      {
+        "name": "ベムゼード",
+        "note": "ガレージキット"
+      }
+    ],
+    "summary": {
+      "ja": "エレキング（怪獣娘）とベムゼードの許諾を得て、WF2027冬でガレージキットとして販売予定。",
+      "en": "Licences granted for Eleking (Kaiju Girls) and Bemzeed; both planned as garage kits at WF2027 Winter."
+    }
+  },
+  "2138833591937212495": {
+    "wf": true,
+    "items": [
+      {
+        "name": "超像可動「DIO覚醒版」【クリスタル限定版】（ジョジョの奇妙な冒険 第3部）",
+        "note": "会場限定プレゼント。会場販売商品の購入者から抽選"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の会場販売商品購入者から抽選で、超像可動「DIO覚醒版」クリスタル限定版をプレゼント。",
+      "en": "Buyers of venue items at WF2027 Winter can win a Super Action Statue Awakened DIO Crystal Limited Edition by lottery."
+    }
+  },
+  "2138833340291858750": {
+    "wf": true,
+    "items": [
+      {
+        "name": "超像可動「ディエゴ・ブランドー」【クリスタル限定版】（ジョジョの奇妙な冒険 第7部 スティール・ボール・ラン）",
+        "qty": "数量限定",
+        "note": "会場販売限定"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の会場限定で、超像可動「ディエゴ・ブランドー」クリスタル限定版を数量限定販売。",
+      "en": "Venue-only, limited-quantity sale of the Super Action Statue Diego Brando Crystal Limited Edition at WF2027 Winter."
+    }
+  },
+  "2138833089086599412": {
+    "wf": true,
+    "items": [
+      {
+        "name": "超像可動「キラークイーン Ver. CLEAR & GOLD」（ジョジョの奇妙な冒険 第4部）",
+        "qty": "EC1,600個限定",
+        "note": "WF2027W先行抽選販売。シアーハートアタック、ストレイ・キャット（猫草）付属"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027W先行抽選販売の超像可動「キラークイーン Ver. CLEAR & GOLD」（EC1,600個限定）を受付中。",
+      "en": "WF2027W advance lottery sale of Super Action Statue Killer Queen Ver. CLEAR & GOLD (1,600 online) is open."
+    }
+  },
+  "2138946519504191686": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "歴代アーマード・コアのレーダーシステムを解説する自作動画の紹介。",
+      "en": "Promotes their own video explaining the radar systems of past Armored Core games."
+    }
+  },
+  "2138909698514620678": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ヤフォダ（原神）",
+        "note": "版権許諾済み、サンプル出力中"
+      }
+    ],
+    "summary": {
+      "ja": "原神のヤフォダの版権が通り、サンプルを印刷して確認するところ。",
+      "en": "The licence for Jahoda (Genshin Impact) came through; a sample print is next."
+    }
+  },
+  "2138969631838916977": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ウルトラマン（近年客演時）",
+        "note": "原型完成。ウルサマ2026を参考"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス用に、近年客演時のウルトラマンの原型が完成したと報告。",
+      "en": "Reports that the prototype of Ultraman as seen in recent guest appearances is finished for WF."
+    }
+  },
+  "2138832981628465198": {
+    "wf": true,
+    "items": [
+      {
+        "name": "オリジナル塗る練習フィギュア「ゴーグルちゃん」",
+        "note": "ピットイン店頭で先行販売中"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬用のオリジナル商品を生産チェック中。塗る練習フィギュア「ゴーグルちゃん」はピットイン店頭で先行販売中。",
+      "en": "Original items for WF2027 Winter are in production checks; the paint-practice figure Goggle-chan is on advance sale at Pit-in."
+    }
+  },
+  "2138843941965578719": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ONE PIECE×NBAコラボアイテムの魂ウェブ商店での受注締切の案内。",
+      "en": "Reminder of the Tamashii Web Shop order deadline for the ONE PIECE x NBA item."
+    }
+  },
+  "2138809939414138927": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶と、魂ウェブ商店の受注締切・店頭アイテム予約開始の案内。",
+      "en": "New Year greeting with web shop deadline and retail pre-order dates."
+    }
+  },
+  "2138864087258063224": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WF作業に追われて年を越したという新年の挨拶。",
+      "en": "New Year greeting that mentions being busy with WF work."
+    }
+  },
+  "2138799787659124777": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "今年の抱負（ワンフェス以外のイベント参加、複製への挑戦、キャラクターフィギュア制作）。",
+      "en": "New Year resolutions: other events, trying casting, making character figures."
+    }
+  },
+  "2138643838277415350": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "前回のワンフェスで会えた相手への年末の挨拶。",
+      "en": "Year-end greeting to someone met at the previous WF."
+    }
+  },
+  "2138935634790379813": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ゴジラ（1968）ソフビキット〜総進撃ゴジラ〜",
+        "note": "成形色は青"
+      }
+    ],
+    "summary": {
+      "ja": "年始のメインアイテムとして、ゴジラ（1968）ソフビキット「総進撃ゴジラ」（成形色青）を冬ワンフェスで販売予定。",
+      "en": "Main item: the Godzilla (1968) soft vinyl kit, moulded in blue, planned for sale at WF2027 Winter."
+    }
+  },
+  "2138909217352474740": {
+    "wf": true,
+    "items": [
+      {
+        "name": "トキ",
+        "note": "ネクソンより版権許諾。Booth頒布は1/3で締切、残りを持参"
+      }
+    ],
+    "summary": {
+      "ja": "トキの版権がネクソンから下り、Booth頒布を1/3で締め切って残りを冬ワンフェスに持参。",
+      "en": "Nexon granted the licence for Toki; BOOTH sales close on Jan 3 and the remaining stock goes to WF Winter."
+    }
+  },
+  "2138986452365041720": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ヨコハマ買い出し紀行 1/12 ココネのスクーター",
+        "note": "新作"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の新作「ヨコハマ買い出し紀行 1/12 ココネのスクーター」を公開、少しの調整で生産できそうとのこと。",
+      "en": "Shows the new 1/12 Kokone scooter from Yokohama Kaidashi Kikou for WF2027 Winter; nearly ready for production."
+    }
+  },
+  "2138776128219382207": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "出展情報の告知。新年最初のイベントは2/13-14のワンフェスで、初出展。",
+      "en": "Event schedule: their first event of the year is WF on Feb 13-14, exhibiting for the first time."
+    }
+  },
+  "2138964691527643594": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "#WF2027W 向けの造形「調度品①」（博物館にあるもの）の写真。",
+      "en": "Photo of a furnishing piece, like one in a museum, tagged #WF2027W."
+    }
+  },
+  "2138958228096717179": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "デジタルで初めて作ったフィギュアを #WF2027W タグで紹介（名称は伏せ字）。",
+      "en": "Shows their first digitally sculpted figure, tagged #WF2027W (name withheld)."
+    }
+  },
+  "2138893336702542185": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "#WF2027W 向け作品のサイズを検討中。",
+      "en": "Working out the size of a piece for #WF2027W."
+    }
+  },
+  "2138830291804537188": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶。2/13・14のワンフェスに出展すると告知。",
+      "en": "New Year greeting announcing they will be at WF on Feb 13 and 14."
+    }
   }
 }
