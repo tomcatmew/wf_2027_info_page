@@ -36276,5 +36276,268 @@
       "ja": "今年の振り返りと、まずはワンフェスに向けて作り込むという抱負。",
       "en": "A look back at the year, saying Wonder Festival comes first and they will polish their work for it."
     }
+  },
+  "2138780021158551658": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶と抱負。冬ワンフェスに向けて作業中と触れるのみ。",
+      "en": "New Year greeting and resolutions; only mentions working toward the winter Wonder Festival."
+    }
+  },
+  "2138601130875871298": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "一年の振り返りと年末の挨拶。2月のワンフェスに向けて頑張っていると触れるのみ。",
+      "en": "Year-end reflection and thanks; only mentions working toward the February Wonder Festival."
+    }
+  },
+  "2138714715144761430": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶。「2月のワンフェスでお会いしましょう」と触れるのみ。",
+      "en": "New Year greeting that only says see you at the February Wonder Festival."
+    }
+  },
+  "2138832837923242416": {
+    "wf": true,
+    "items": [
+      {
+        "name": "超像可動「ジョニィ・ジョースター・サード」（ジョジョの奇妙な冒険 第7部 スティール・ボール・ラン）",
+        "qty": "EC1,600個限定",
+        "note": "WF2027W先行抽選販売。MEDICOS流通限定特典「タスクACT1」とWF限定特典「セリフプレート」付属"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027W先行抽選販売として超像可動「ジョニィ・ジョースター・サード」（EC1,600個限定、特典2種付き）の応募を受付中。",
+      "en": "Entries are open for the WF2027W advance lottery sale of Super Action Statue Johnny Joestar Third (1,600 online, two bonus parts)."
+    }
+  },
+  "2138832627675103391": {
+    "wf": true,
+    "items": [
+      {
+        "name": "超像可動「ジョナサン・ジョースター・サード」（ジョジョの奇妙な冒険 第1部）",
+        "qty": "EC1,600個限定",
+        "note": "WF2027W先行抽選販売。WF限定特典「セリフプレート」付属"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027W先行抽選販売として超像可動「ジョナサン・ジョースター・サード」（EC1,600個限定、WF限定セリフプレート付き）の応募を受付中。",
+      "en": "Entries are open for the WF2027W advance lottery sale of Super Action Statue Jonathan Joestar Third (1,600 online, WF-only quote plate)."
+    }
+  },
+  "2138652152201683030": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "2027年上半期の予約販売スケジュールの告知で、ワンフェスには触れていない。",
+      "en": "Pre-order schedule for the first half of 2027; not about Wonder Festival."
+    }
+  },
+  "2138622154807939327": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "年末の近況（脚の怪我）と挨拶。早く治してワンフェスに挑みたいと触れるのみ。",
+      "en": "Year-end personal update about a leg injury; only mentions wanting to be ready for Wonder Festival."
+    }
+  },
+  "2138621593396129904": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "年末の挨拶の中で、ワンフェスは日曜のみ参加すると告知。",
+      "en": "In a year-end message, confirms taking part in Wonder Festival on Sunday only."
+    }
+  },
+  "2138658255723450614": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "今年の抱負。「まずはワンフェス」と触れるのみ。",
+      "en": "New Year resolution that only mentions Wonder Festival as the first goal."
+    }
+  },
+  "2138911151492628530": {
+    "wf": true,
+    "items": [
+      {
+        "name": "レトロプラモシリーズ第二弾 1/200 マクロスファクトリー ジオラマセット",
+        "price": "¥10,000",
+        "note": "車両は新規デザイン、1/200フィギュア35体付き"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス2027冬でレトロプラモシリーズ第二弾「1/200 マクロスファクトリー ジオラマセット」（1万円、フィギュア35体付き）を販売。",
+      "en": "At WF2027 Winter: Retro Plamo series no. 2, a 1/200 Macross Factory diorama set with 35 figures for ¥10,000."
+    }
+  },
+  "2138898186102288842": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ロボダッチ ロボッ島 大島セット パッケージイラストVer",
+        "price": "¥20,000",
+        "note": "ミニロボ17体付き。島は約200mm、ロボは約20mm"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の新商品「ロボダッチ ロボッ島 大島セット パッケージイラストVer」（ミニロボ17体付き、2万円）の量産版を公開。",
+      "en": "Shows the production print of the WF2027 Winter new kit: Robodatch Robot Island Oshima set (package-art version, 17 mini robots, ¥20,000)."
+    }
+  },
+  "2138895469296099495": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ロボダッチ ロボッ島 大島セット",
+        "price": "¥20,000",
+        "note": "ミニロボ17体付き。パッケージイラストを元に造形"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の新商品「ロボダッチ ロボッ島 大島セット」（2万円）を、パッケージイラストから立体化した経緯とともに紹介。",
+      "en": "Explains how the WF2027 Winter Robodatch Robot Island Oshima set (¥20,000) was modelled from the package illustration."
+    }
+  },
+  "2138894027131064336": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ロボダッチ ロボッ島 大島セット",
+        "price": "¥20,000",
+        "note": "ミニロボ17体付き。看板の文字は凸モールド、軸打ちなしで組める"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬の新商品「ロボダッチ ロボッ島 大島セット」（2万円）の仕様を紹介。看板は凸モールド、差し込みだけで組める。",
+      "en": "Details of the WF2027 Winter Robodatch Robot Island Oshima set (¥20,000): moulded sign lettering and push-fit assembly without pinning."
+    }
+  },
+  "2138599217434091954": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ガイエンシリーズ"
+      }
+    ],
+    "summary": {
+      "ja": "2027年の予定として、2月のワンフェスはガイエンシリーズをメインにすると告知。",
+      "en": "Among plans for 2027, says the Gaien series will be the main lineup at the February Wonder Festival."
+    }
+  },
+  "2138584845567865303": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケ後やワンフェス後に飲み会をしたいという雑談。",
+      "en": "Small talk about wanting a get-together after Comiket or Wonder Festival."
+    }
+  },
+  "2138784880985321592": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶とともに、ワンフェスは2月14日のみ参加予定と告知。",
+      "en": "New Year greeting that says it will take part in Wonder Festival on February 14 only."
+    }
+  },
+  "2138692692821553624": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶。2月のワンフェスでは制作中の作品を塗装して展示するところまでは行うと表明（ガレキ化はまだ先）。",
+      "en": "New Year greeting: promises to at least paint and display the work in progress at the February Wonder Festival; a kit is still far off."
+    }
+  },
+  "2138608298471620863": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "仕事が忙しくワンフェス作業に手が回らないという近況。",
+      "en": "Personal update about being too busy with work to prepare for Wonder Festival."
+    }
+  },
+  "2130352136198463986": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ウルトラマンコスモス ルナモード胸像",
+        "note": "新作"
+      },
+      {
+        "name": "ウルトラマンネクサス ジュネッスブルー胸像",
+        "note": "改シリーズ"
+      }
+    ],
+    "summary": {
+      "ja": "冬WFの版権申請がすべて許諾。新作はウルトラマンコスモス ルナモード胸像、改シリーズはウルトラマンネクサス ジュネッスブルー胸像。",
+      "en": "All licence applications for WF2027 Winter were approved: a new Ultraman Cosmos Luna Mode bust and an Ultraman Nexus Junis Blue bust in the Kai series."
+    }
+  },
+  "2120100890690613704": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスの本申請が完了したとの報告。",
+      "en": "Reports that the main application for Wonder Festival is complete."
+    }
+  },
+  "2138644229899555135": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ねんどろ ルーク",
+        "note": "製作中"
+      },
+      {
+        "name": "ねんどろ エドナ",
+        "note": "製作中"
+      }
+    ],
+    "summary": {
+      "ja": "一年の振り返りとともに、ワンフェスに向けてねんどろルーク、エドナほかを製作すると表明。",
+      "en": "Year-end review; says Nendoroid Luke, Edna and other pieces are being made for Wonder Festival."
+    }
+  },
+  "2138631055305589053": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "大晦日の振り返りと挨拶。ワンフェス作業をきっかけに制作を増やしたいと触れるのみ。",
+      "en": "New Year's Eve reflection and thanks; only mentions Wonder Festival work as motivation."
+    }
+  },
+  "2138848767730417735": {
+    "wf": true,
+    "items": [
+      {
+        "name": "1/100 ヒュッケバイン30th（スパロボ）",
+        "note": "再販"
+      }
+    ],
+    "summary": {
+      "ja": "新年の挨拶と今年の目標。写真は2027冬に再販する1/100 ヒュッケバイン30thの原型。",
+      "en": "New Year greeting and goals; the photos show the prototype of the 1/100 Huckebein 30th being reissued at WF2027 Winter."
+    }
+  },
+  "2138840160280494097": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶。直近のイベントは冬ワンフェスで、2日間参加の予定と告知。",
+      "en": "New Year greeting: the next event is the winter Wonder Festival, taking part on both days."
+    }
+  },
+  "2138921248071782405": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "許諾済み5作品のうち3作品の量産が完了。残り1枠は回答待ち。",
+      "en": "Three of the five licensed works are now mass-produced; one more application still awaits an answer."
+    }
   }
 }

@@ -388,7 +388,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/Vlrp2WtRVD33760/status/2136105412109967766",
+    "evidence": "https://x.com/Vlrp2WtRVD33760/status/2138780021158551658",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -2304,7 +2304,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/CWars9999/status/2137550058312835446",
+    "evidence": "https://x.com/CWars9999/status/2138714715144761430",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -3679,7 +3679,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/atomhigrade/status/2130528692527104368",
+    "evidence": "https://x.com/atomhigrade/status/2138622154807939327",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -4262,7 +4262,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/STRANGE_FREAK/status/2119776214412140891",
+    "evidence": "https://x.com/STRANGE_FREAK/status/2138621593396129904",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -7267,9 +7267,10 @@
     "name": "フォグ/霧沢設計局",
     "avatar": "https://pbs.twimg.com/profile_images/1757094119695110144/Uk028lzc_200x200.jpg",
     "userId": "248989779",
-    "confidence": "medium",
-    "source": "typeahead",
-    "score": 0.92,
+    "confidence": "high",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/fog_fedb/status/2138584845567865303",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -9266,7 +9267,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/KominoBu94167/status/2136989524102349256",
+    "evidence": "https://x.com/KominoBu94167/status/2138784880985321592",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -10589,7 +10590,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/akabanecircle/status/2137408281064996940",
+    "evidence": "https://x.com/akabanecircle/status/2138692692821553624",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -12044,8 +12045,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1882343769309372416/RIHhOlbC_200x200.jpg",
     "userId": "1300945499998937089",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/blebrender/status/2138608298471620863",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14337,10 +14339,12 @@
     "avatar": "https://pbs.twimg.com/profile_images/1632029749941014528/5nu2aYLN_200x200.jpg",
     "userId": "1088203563325480960",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1.12,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/studioSAL0822/status/2130352136198463986",
     "matchedAt": "2026-12-31T22:24:32.620Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "c8af548b41": {
     "handle": "DWorks20143738",
@@ -15072,7 +15076,8 @@
     "confidence": "medium",
     "source": "typeahead",
     "score": 0.9,
-    "matchedAt": "2027-01-01T06:26:58.967Z"
+    "matchedAt": "2027-01-01T06:26:58.967Z",
+    "backfilled": true
   },
   "d34ac6e5d8": {
     "handle": "R3_ws_iyasaka",
@@ -15241,7 +15246,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/stanRefrainFlat/status/2137588502145761578",
+    "evidence": "https://x.com/stanRefrainFlat/status/2138644229899555135",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -15414,6 +15419,17 @@
     "backfilled": true,
     "context": true
   },
+  "d801caade8": {
+    "handle": "hskamiyagawa",
+    "name": "ホットスペース",
+    "avatar": "https://pbs.twimg.com/profile_images/3590289320/fe105a2459404ffbc977d45b9e9886a1_200x200.jpeg",
+    "userId": "1388598164",
+    "confidence": "high",
+    "source": "typeahead",
+    "score": 1,
+    "matchedAt": "2027-01-01T10:29:56.408Z",
+    "context": true
+  },
   "d81fde48b4": {
     "handle": "tuisekimode",
     "name": "tuisekimode@ツイセキマテリアル",
@@ -15542,8 +15558,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "d9c5a0ac23": {
     "handle": "HrPDltUxjIsUiwV",
@@ -15701,8 +15717,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "dcc6bb1edc": {
     "handle": "op_robotommy",
@@ -16127,7 +16143,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/StudioGazero/status/2137078564772364783",
+    "evidence": "https://x.com/StudioGazero/status/2138805810973352166",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
