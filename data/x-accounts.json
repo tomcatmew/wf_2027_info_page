@@ -2289,8 +2289,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1685913313941852160/HtTiXIYe_200x200.png",
     "userId": "138368421",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/jointfactory/status/2138546053876187624",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -2316,7 +2317,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/AxelCreate0312/status/2124529147473170630",
+    "evidence": "https://x.com/AxelCreate0312/status/2138644067747823961",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -2853,12 +2854,13 @@
   },
   "2911134cfd": {
     "handle": "heppoco_seijin",
-    "name": "西崎つくも/ACT-kNife/となモ10　J20",
+    "name": "西崎つくも/ACT-kNife/次回みんトラ名古屋",
     "avatar": "https://pbs.twimg.com/profile_images/1497938608866873344/a4Lushti_200x200.jpg",
     "userId": "3038579948",
     "confidence": "high",
-    "source": "typeahead",
+    "source": "post",
     "score": 0.95,
+    "evidence": "https://x.com/heppoco_seijin/status/2138822030564941893",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -6147,13 +6149,13 @@
   },
   "58d77ca4c7": {
     "handle": "mekappal",
-    "name": "メカッパル【公式】@ワンコンお疲れ様です",
+    "name": "メカッパル【公式】",
     "avatar": "https://pbs.twimg.com/profile_images/1659457753738547200/URVncLBZ_200x200.jpg",
     "userId": "1659423007457280000",
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/mekappal/status/2135988722739171355",
+    "evidence": "https://x.com/mekappal/status/2138503612947202452",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -6352,12 +6354,13 @@
   },
   "5ca741f37e": {
     "handle": "gyozaciao",
-    "name": "餃子のちゃおさん🥟1/10インテ【1号館け31a】",
+    "name": "餃子のちゃおさん🥟1/10インテ【1号館け31a】｜クリマ両日",
     "avatar": "https://pbs.twimg.com/profile_images/1878004422573510656/FmWrNZqi_200x200.jpg",
     "userId": "1807334489154375680",
     "confidence": "high",
-    "source": "typeahead",
+    "source": "post",
     "score": 0.95,
+    "evidence": "https://x.com/gyozaciao/status/2138655678390808772",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -9584,10 +9587,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/kisen_guy10/status/2132757813554475380",
+    "evidence": "https://x.com/kisen_guy10/status/2138643993147940895",
     "matchedAt": "2026-12-30T02:28:45.040Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "833a516c2b": {
     "handle": "DeShapeShifter",
@@ -10496,12 +10499,13 @@
     "name": "たっさん（浪速製作所)エポパテ愛効家",
     "avatar": "https://pbs.twimg.com/profile_images/1889311666783010816/Yy6_Rqw9_200x200.jpg",
     "userId": "1675848973",
-    "confidence": "medium",
-    "source": "typeahead",
-    "score": 0.9,
+    "confidence": "high",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/mikumikud/status/2138551669411762306",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "8f3a45b8fd": {
     "handle": "Momonoki_Taruto",
@@ -14309,8 +14313,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/378800000693499381/71c5c0cd174b59dc10b13575665a3a92_200x200.jpeg",
     "userId": "2174028055",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/nagiasa61/status/2138679116329312714",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14562,8 +14567,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "cc985c0072": {
     "handle": "kangpandabear",
@@ -14585,8 +14590,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "ccd361a54e": {
     "handle": "q_sakuOpera",
@@ -16293,7 +16298,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/kei_bonnoutei/status/2135552511377637528",
+    "evidence": "https://x.com/kei_bonnoutei/status/2138821787559588326",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -16861,7 +16866,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/t2o17141/status/2121185875824619538",
+    "evidence": "https://x.com/t2o17141/status/2138807534035313082",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
