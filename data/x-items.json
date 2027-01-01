@@ -36801,5 +36801,95 @@
       "ja": "新年の挨拶。2/13・14のワンフェスに出展すると告知。",
       "en": "New Year greeting announcing they will be at WF on Feb 13 and 14."
     }
+  },
+  "2138862012738519113": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶と、VSシリーズを意識した完成品ゴジラ（10体目の怪獣）の紹介。WFでの販売・展示には触れていない。",
+      "en": "New Year greeting showing a finished Godzilla modelled on the VS series, his 10th kaiju; it does not say the piece will be at WF."
+    }
+  },
+  "2138821095834935546": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶。ワンフェスの準備を頑張るという一言のみ。",
+      "en": "New Year greeting that only says he will work on preparing for Wonder Festival."
+    }
+  },
+  "2138814586912637183": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新しい100円サイズの変形メカの紹介。WFには触れていない。",
+      "en": "Shows a new 100-yen-size transforming mecha; no mention of WF."
+    }
+  },
+  "2138974717851918640": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "コミケでタッチ決済を利用した感想。",
+      "en": "A remark about using touch payment at Comiket."
+    }
+  },
+  "2138771632089104509": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶。ワンフェスを頑張るという一言のみ。",
+      "en": "New Year greeting that only says they will do their best at Wonder Festival."
+    }
+  },
+  "2138952318704033918": {
+    "wf": true,
+    "items": [
+      {
+        "name": "オリジナルロボ（The head規格）",
+        "note": "実物を展示予定、可能なら販売"
+      }
+    ],
+    "summary": {
+      "ja": "今度のWFでオリジナルロボ（The head規格）の実物を展示し、可能であれば販売することを計画中。",
+      "en": "Plans to show an original robot in the \"The head\" format at the coming WF, and to sell it if possible."
+    }
+  },
+  "2138786596363350219": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶。2月のWFまで頑張るという一言のみ。",
+      "en": "New Year greeting that only says they will keep working until WF in February."
+    }
+  },
+  "2138963905707946210": {
+    "wf": true,
+    "items": [
+      {
+        "name": "黒猫さくらちゃん",
+        "note": "WF新作、版権許諾済み"
+      }
+    ],
+    "summary": {
+      "ja": "WF新作「黒猫さくらちゃん」の版権許諾が下り、販売に向けて準備中。",
+      "en": "The new WF work \"Black Cat Sakura-chan\" was granted its licence and is being prepared for sale."
+    }
+  },
+  "2138963490530553925": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ヨドバシの初売りで52TOYSのBEASTBOXを購入した話。",
+      "en": "About buying a 52TOYS BEASTBOX set at a Yodobashi New Year sale."
+    }
+  },
+  "2138833589655794034": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "オンラインショップのオープンと新春キャンペーンの告知。WFには触れていない。",
+      "en": "Announces the online shop opening and a New Year campaign; no link to WF."
+    }
   }
 }
