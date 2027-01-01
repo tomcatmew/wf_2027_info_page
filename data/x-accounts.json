@@ -4533,8 +4533,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1736086418873778176/zeRRVyKK_200x200.jpg",
     "userId": "114905820",
     "confidence": "high",
-    "source": "typeahead",
+    "source": "post",
     "score": 0.95,
+    "evidence": "https://x.com/GAPUX/status/2126476639941034094",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -4631,8 +4632,8 @@
     "avatar": "https://pbs.twimg.com/profile_images/3026703823/64166137912efb1d3ee7ff26888ea8ec_200x200.jpeg",
     "userId": "575277908",
     "confidence": "high",
-    "source": "both",
-    "score": 1.1,
+    "source": "post",
+    "score": 0.95,
     "evidence": "https://x.com/godsatochan/status/2130346855804576063",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
@@ -7781,9 +7782,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1830504683192147968/1ffOoLvC_200x200.png",
     "userId": "114635267",
     "confidence": "high",
-    "source": "both",
-    "score": 1,
-    "evidence": "https://x.com/gkeeperjp/status/2130965752744198481",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/gkeeperjp/status/2128821645775110447",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -8491,8 +8492,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1447411451912601602/VhinCCAp_200x200.jpg",
     "userId": "1227425485304451072",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/APEX_TOYS/status/2106213900832379176",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -9231,9 +9233,10 @@
     "name": "GYAROMI",
     "avatar": "https://pbs.twimg.com/profile_images/1516430095707217921/cHAgiDYK_200x200.jpg",
     "userId": "1166938629475725312",
-    "confidence": "medium",
-    "source": "typeahead",
-    "score": 0.9,
+    "confidence": "high",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/gyaromi/status/2115352968686100872",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -9370,8 +9373,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1547801644498579456/UFesCMLB_200x200.jpg",
     "userId": "456448661",
     "confidence": "high",
-    "source": "typeahead",
+    "source": "post",
     "score": 0.95,
+    "evidence": "https://x.com/HajimeTk/status/2126651082193699162",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -10618,8 +10622,8 @@
     "avatar": "https://pbs.twimg.com/profile_images/600121290750492673/34YliOI4_200x200.jpg",
     "userId": "94295225",
     "confidence": "high",
-    "source": "both",
-    "score": 1.05,
+    "source": "post",
+    "score": 0.95,
     "evidence": "https://x.com/Genrei_studio/status/2111018339636277756",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
@@ -11077,8 +11081,8 @@
     "avatar": "https://pbs.twimg.com/profile_images/1951537994000900098/xUfzgSUg_200x200.jpg",
     "userId": "1951536283811192835",
     "confidence": "high",
-    "source": "both",
-    "score": 1.1,
+    "source": "post",
+    "score": 0.95,
     "evidence": "https://x.com/Aozora_model/status/2118246695746306082",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
@@ -11827,8 +11831,8 @@
     "avatar": "https://pbs.twimg.com/profile_images/1344822212516167681/zZUWnKTo_200x200.jpg",
     "userId": "1344821789407367168",
     "confidence": "high",
-    "source": "both",
-    "score": 1.1,
+    "source": "post",
+    "score": 0.95,
     "evidence": "https://x.com/gokanya_shop/status/2122115025062293914",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
@@ -11916,7 +11920,7 @@
   "a27bb23d40": {
     "handle": "AnrsProject",
     "name": "ANRS PROJECT｜機魂同盟：ヒーローズアセンブル",
-    "avatar": "https://pbs.twimg.com/profile_images/2127359270916378624/ItT6cPGF_200x200.jpg",
+    "avatar": "https://pbs.twimg.com/profile_images/2138592503171563520/EEk8D6v4_200x200.jpg",
     "userId": "1806700758764847104",
     "confidence": "high",
     "source": "post",
@@ -12269,8 +12273,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/2117279542725500928/EHwzLC3h_200x200.jpg",
     "userId": "879948978527260672",
     "confidence": "high",
-    "source": "typeahead",
+    "source": "post",
     "score": 0.95,
+    "evidence": "https://x.com/garedamasan/status/2115673226345161079",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -12524,9 +12529,10 @@
     "name": "ガイアノーツ公式【年末年始は積みプラ崩し!!】",
     "avatar": "https://pbs.twimg.com/profile_images/1535050375920640000/O32FpMXd_200x200.jpg",
     "userId": "109506453",
-    "confidence": "medium",
-    "source": "typeahead",
-    "score": 0.92,
+    "confidence": "high",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/gaianotes/status/2106234619104575894",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -15932,7 +15938,7 @@
   },
   "df6f6bc792": {
     "handle": "getem5420",
-    "name": "GILLGILL【12/19-27 NIRA11KAIKI展】",
+    "name": "GILLGILL",
     "avatar": "https://pbs.twimg.com/profile_images/1219257086988546048/c8nJnrnI_200x200.jpg",
     "userId": "139594963",
     "confidence": "high",
@@ -16703,10 +16709,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/rizaadou/status/2136742272905707608",
+    "evidence": "https://x.com/rizaadou/status/2138919144468918458",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "e9e64339b0": {
     "handle": "5364_products",
@@ -17007,8 +17013,8 @@
     "source": "typeahead",
     "score": 0.9,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "ef1d5a8f80": {
     "handle": "KUMAKUMA7230",
@@ -17118,8 +17124,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "efdea3b53a": {
     "handle": "kuquri_jp",
@@ -17202,8 +17208,8 @@
     "source": "typeahead",
     "score": 0.85,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "f10dfe0538": {
     "handle": "78ultrastarshow",
@@ -17226,6 +17232,17 @@
     "score": 0.9,
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true
+  },
+  "f1729a834a": {
+    "handle": "NexToyssss",
+    "name": "ネクストイズ",
+    "avatar": "https://pbs.twimg.com/profile_images/1723308994733998080/PPbIEOZ0_200x200.jpg",
+    "userId": "1723082099803279360",
+    "confidence": "high",
+    "source": "typeahead",
+    "score": 1,
+    "matchedAt": "2027-01-01T22:27:59.076Z",
+    "context": true
   },
   "f177567890": {
     "handle": "yutani75",
@@ -17332,8 +17349,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "f35f31fa21": {
     "handle": "swingtoystokyo",
@@ -17356,8 +17373,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "f37f06a7d4": {
     "handle": "chiharu_ichiba",
@@ -18124,7 +18141,7 @@
   },
   "fdf4c04a52": {
     "handle": "animal2023jp",
-    "name": "動物の惑星〜アニマルプラネット DF A-206",
+    "name": "動物の惑星〜アニマルプラネット",
     "avatar": "https://pbs.twimg.com/profile_images/1660494565940551682/ltlD-7Ps_200x200.jpg",
     "userId": "1660494369777156096",
     "confidence": "high",
@@ -18291,10 +18308,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/votorakichi/status/2136774583785263572",
+    "evidence": "https://x.com/votorakichi/status/2138796116393226480",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "ffdf8c66d3": {
     "handle": "scratch",
