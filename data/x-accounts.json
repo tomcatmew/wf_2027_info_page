@@ -2030,10 +2030,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/urakami_koubou/status/2117562366481031540",
+    "evidence": "https://x.com/urakami_koubou/status/2138622360710439376",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "1f8103101d": {
     "handle": "ClubMoms2",
@@ -2534,7 +2534,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/www1aaa1kkk1aaa/status/2136447837840060859",
+    "evidence": "https://x.com/www1aaa1kkk1aaa/status/2138622871492816939",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -3664,9 +3664,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1000161392811433985/bLMD4MoZ_200x200.jpg",
     "userId": "3112636994",
     "confidence": "high",
-    "source": "both",
-    "score": 1.1,
-    "evidence": "https://x.com/sanjyousisi/status/2124766432613519437",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/sanjyousisi/status/2138644856809697625",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -4129,10 +4129,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/ohno_yuya_works/status/2133785815310610727",
+    "evidence": "https://x.com/ohno_yuya_works/status/2138621343692419287",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "3a6b853c34": {
     "handle": "koh_maki",
@@ -5182,7 +5182,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/panyayan0315/status/2134522190611784066",
+    "evidence": "https://x.com/panyayan0315/status/2138563178867122180",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -7933,9 +7933,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/1861945653498388480/IfUMymWz_200x200.jpg",
     "userId": "1627563164916420609",
     "confidence": "high",
-    "source": "both",
-    "score": 1.05,
-    "evidence": "https://x.com/ostvintz/status/2129908785372373159",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/ostvintz/status/2138806271830888774",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -9253,7 +9253,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/oldkonekokoubou/status/2137592312746385416",
+    "evidence": "https://x.com/oldkonekokoubou/status/2138679279051551057",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -12222,13 +12222,13 @@
   },
   "a7c3572fc0": {
     "handle": "plantsBTheU",
-    "name": "B-The-U | WTC vol.6 12/6",
-    "avatar": "https://pbs.twimg.com/profile_images/2118482706048978944/c9XBUeeD_200x200.jpg",
+    "name": "B-The-U | ワンフェス2027冬",
+    "avatar": "https://pbs.twimg.com/profile_images/2135891492447371264/jyq1j4mi_200x200.jpg",
     "userId": "1520791272398929920",
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/plantsBTheU/status/2119632042938007830",
+    "evidence": "https://x.com/plantsBTheU/status/2138635030360682914",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14408,7 +14408,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/suluga1/status/2131775589296341441",
+    "evidence": "https://x.com/suluga1/status/2138879829609209895",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14670,7 +14670,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/studiotemo/status/2136682944400126383",
+    "evidence": "https://x.com/studiotemo/status/2138583217498440009",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14995,7 +14995,7 @@
   "d21235cf10": {
     "handle": "Anjum_Zehra_",
     "name": "green_lily",
-    "avatar": "https://pbs.twimg.com/profile_images/2128824747932958720/mLK-A-kn_200x200.jpg",
+    "avatar": "https://pbs.twimg.com/profile_images/2137450559477297152/iDQrKICv_200x200.jpg",
     "userId": "1243227740548911105",
     "confidence": "medium",
     "source": "typeahead",
@@ -15063,6 +15063,16 @@
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "context": true,
     "backfilled": true
+  },
+  "d2f91ae5b1": {
+    "handle": "yinyangroad666",
+    "name": "trumantoy",
+    "avatar": "https://pbs.twimg.com/profile_images/1584466881246679040/kxqeQdiT_200x200.jpg",
+    "userId": "1517936446484758544",
+    "confidence": "medium",
+    "source": "typeahead",
+    "score": 0.9,
+    "matchedAt": "2027-01-01T06:26:58.967Z"
   },
   "d34ac6e5d8": {
     "handle": "R3_ws_iyasaka",
@@ -15183,8 +15193,8 @@
     "source": "typeahead",
     "score": 0.88,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "d4756a9384": {
     "handle": "tsuburayastore",
@@ -15328,8 +15338,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "d64e700311": {
     "handle": "nekomatafact",
@@ -16235,7 +16245,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/ranaho_factory/status/2135321954882380259",
+    "evidence": "https://x.com/ranaho_factory/status/2138591458127126925",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true

@@ -36150,5 +36150,131 @@
       "ja": "今冬のワンフェスにディーラー『t2oクラフト』として初参加し、オリジナルキットを販売予定。",
       "en": "Joins this winter's Wonder Festival for the first time as dealer t2o Craft and plans to sell original kits."
     }
+  },
+  "2138582772822544661": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "年末の挨拶と、年始の発送再開・オンライン注文・クーポン期限の案内。",
+      "en": "Year-end greeting with notes on shipping resuming on Jan 4, online orders and a coupon deadline."
+    }
+  },
+  "2138622360710439376": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "DX風のシンプルなギミックを目指した製作中の作品。ディテールを詰めて印刷し、完成したらワンフェスに持っていくとのこと。",
+      "en": "A work in progress aiming at a simple DX-toy-like gimmick; once detailed and printed, it will be brought to Wonder Festival if finished."
+    }
+  },
+  "2138644856809697625": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "年末の挨拶。年明けのワンフェスに向けて頑張るという抱負のみ。",
+      "en": "Year-end greeting that only says they will work hard toward Wonder Festival in the new year."
+    }
+  },
+  "2138545024011038752": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "別イベント終了のお礼と、次回はWFという一言。",
+      "en": "Thanks after another event ended, with a brief note that WF is next."
+    }
+  },
+  "2138563178867122180": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "2026年に作った作品の振り返りと、来年ワンフェス初出展への応援のお願い。",
+      "en": "A look back at works made in 2026, asking for support for a first Wonder Festival appearance next year."
+    }
+  },
+  "2138679279051551057": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶。今年はワンフェスに参加する年だという抱負。",
+      "en": "New Year greeting saying this is the year they take part in Wonder Festival."
+    }
+  },
+  "2138872360354849228": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶とともに、今回のワンフェスはこの2体だと画像で予告。",
+      "en": "New Year greeting teasing in a photo the two figures for this Wonder Festival."
+    }
+  },
+  "2138642114380709895": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "年末の挨拶。ワンフェスでは完成品がいつもより少し少なくなるかもしれないとのこと。",
+      "en": "Year-end greeting noting there may be slightly fewer finished pieces than usual at Wonder Festival."
+    }
+  },
+  "2138799467122037082": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶。今年の新作や企画、カスタムペイントの抱負。",
+      "en": "New Year greeting about plans for new works, projects and custom painting this year."
+    }
+  },
+  "2138635030360682914": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "2026年の振り返り（カプセルトイ発売、新作ソフビ）と2027年の抱負。",
+      "en": "A look back at 2026 (capsule toy release, new sofubi) and hopes for 2027."
+    }
+  },
+  "2138878264722755644": {
+    "wf": true,
+    "items": [
+      {
+        "name": "白鳥のジュン２",
+        "note": "タツノコプロより販売許可"
+      },
+      {
+        "name": "白鳥のジュン キックver",
+        "note": "タツノコプロより販売許可"
+      }
+    ],
+    "summary": {
+      "ja": "ワンフェス2027の2/14（日）に向け、タツノコプロから「白鳥のジュン２」「白鳥のジュン キックver」の販売許可を得たとの報告。",
+      "en": "Tatsunoko Production granted permission to sell Jun the Swan 2 and Jun the Swan Kick ver. at Wonder Festival 2027 on Sunday, Feb 14."
+    }
+  },
+  "2138583217498440009": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "今年の出展の振り返りと、来年も帰ってきたウルトラ怪獣ワンフェスから始まるという年末の挨拶。",
+      "en": "Year-end look back at this year's events, saying next year again starts with the Ultra Kaiju Wonder Festival corner."
+    }
+  },
+  "2138860644732678392": {
+    "wf": true,
+    "items": [
+      {
+        "name": "ナナチ（メイドインアビス）",
+        "note": "単行本13巻の姿。版権許諾済み、原型製作中"
+      }
+    ],
+    "summary": {
+      "ja": "メイドインアビスのナナチ（単行本13巻の姿）の原型を製作中。版権は許諾済みで、販売できるよう頑張るとのこと。",
+      "en": "Working on a Nanachi prototype from Made in Abyss (as in volume 13); the licence is granted and they aim to have it on sale."
+    }
+  },
+  "2138546018384072951": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "今年の振り返りと、まずはワンフェスに向けて作り込むという抱負。",
+      "en": "A look back at the year, saying Wonder Festival comes first and they will polish their work for it."
+    }
   }
 }
