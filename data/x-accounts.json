@@ -1785,9 +1785,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/416088128/chubuhead_200x200.jpg",
     "userId": "74400385",
     "confidence": "high",
-    "source": "both",
-    "score": 1.02,
-    "evidence": "https://x.com/kobax27/status/2119391739622682970",
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/kobax27/status/2138908540429607241",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -4980,8 +4980,9 @@
     "avatar": "https://pbs.twimg.com/profile_images/2052578984312049664/QOT9K-jB_200x200.jpg",
     "userId": "3075302833",
     "confidence": "high",
-    "source": "typeahead",
-    "score": 1.0699999999999998,
+    "source": "post",
+    "score": 0.95,
+    "evidence": "https://x.com/ikesoko/status/2138920286150148302",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -8856,7 +8857,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/denboku2004/status/2134171983596400788",
+    "evidence": "https://x.com/denboku2004/status/2138974895216443888",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -8876,13 +8877,13 @@
   },
   "7b48a13178": {
     "handle": "hibikigon",
-    "name": "Gon@roots26 アメイジング商店街13 69番",
+    "name": "Gon@roots26",
     "avatar": "https://pbs.twimg.com/profile_images/1007666283167428608/SNFr8Gid_200x200.jpg",
     "userId": "232642794",
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/hibikigon/status/2134154986250797304",
+    "evidence": "https://x.com/hibikigon/status/2138869411209740568",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -13632,7 +13633,7 @@
   "bcae60f91f": {
     "handle": "maten78",
     "name": "てんつく工芸",
-    "avatar": "https://pbs.twimg.com/profile_images/2100934866204499968/CjTE0OF9_200x200.jpg",
+    "avatar": "https://pbs.twimg.com/profile_images/2139019164597862401/7OZhNSXQ_200x200.jpg",
     "userId": "972774237575327744",
     "confidence": "high",
     "source": "post",
@@ -17433,7 +17434,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/hirofus/status/2136044210696695982",
+    "evidence": "https://x.com/hirofus/status/2139007092140986489",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -17698,8 +17699,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "f74b008370": {
     "handle": "IFNA",
@@ -17906,15 +17907,14 @@
     "context": true
   },
   "fa791787a7": {
-    "handle": "BlendToys",
-    "name": "Blend Toys",
-    "avatar": "https://pbs.twimg.com/profile_images/2042407740572626944/KWeza4GZ_200x200.jpg",
-    "userId": "2042407625959018496",
-    "confidence": "medium",
+    "handle": "blend_toys",
+    "name": "BLEND TOYS",
+    "avatar": "https://pbs.twimg.com/profile_images/2110759213983207424/VpB-mtsC_200x200.jpg",
+    "userId": "2110758140715429888",
+    "confidence": "high",
     "source": "typeahead",
-    "score": 0.9,
-    "matchedAt": "2026-12-18T12:37:38.962Z",
-    "backfilled": true
+    "score": 1,
+    "matchedAt": "2027-01-02T02:27:30.602Z"
   },
   "fa7d1c122a": {
     "handle": "kumatyan_ya",
@@ -17949,8 +17949,8 @@
     "source": "typeahead",
     "score": 0.92,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "fbd34a2b6e": {
     "handle": "module",
@@ -17984,8 +17984,8 @@
     "source": "typeahead",
     "score": 0.85,
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "fc15f74e07": {
     "handle": "YoNabe",
