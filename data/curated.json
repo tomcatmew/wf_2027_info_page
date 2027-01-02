@@ -6214,5 +6214,21 @@
     "sources": [
       "https://x.com/Lun7792"
     ]
+  },
+  "462b538934": {
+    "name": "ねっむ",
+    "x": [
+      "nempoint"
+    ],
+    "website": "https://deadorsushi.com/",
+    "wfInfo": {
+      "ja": "デッドポケットフィギュア 3,000円／チャンスキーホルダー 700円／makiフィギュア（価格・個数は未定）を頒布予定。",
+      "en": "Dead Pocket Figure ¥3,000, Chance Keychain ¥700, and a maki figure (price and quantity not yet decided)."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://deadorsushi.com/",
+      "https://x.com/nempoint"
+    ]
   }
 }
