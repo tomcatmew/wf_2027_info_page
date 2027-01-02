@@ -37700,5 +37700,159 @@
       "ja": "新年の挨拶と、冬ワンフェスに向けて頑張るという抱負。",
       "en": "New Year greeting and a resolution to work hard toward winter WF."
     }
+  },
+  "2139195979014541798": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "超像Artプレミアム「ペット・ショップ＆ホルス神」の来月予約開始の告知。",
+      "en": "Announces that pre-orders for the Pet Shop & Horus statue open next month."
+    }
+  },
+  "2139195727435714690": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "超像Artプレミアム「スケアリーモンスターズ」のオンラインショップ限定予約の案内。",
+      "en": "Online-shop-only pre-order notice for the Scary Monsters statue."
+    }
+  },
+  "2139195475978793194": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "超像Artコレクションのジョニィ＆スローダンサー、ジャイロ＆ヴァルキリーの予約案内。",
+      "en": "Pre-order notice for the Johnny & Slow Dancer and Gyro & Valkyrie statues."
+    }
+  },
+  "2139195224052351011": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ねんどろいど「ディエゴ・ブランドー DX」の予約と特典の案内。",
+      "en": "Pre-order and bonus notice for Nendoroid Diego Brando DX."
+    }
+  },
+  "2139194972406509945": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ねんどろいど「ジョニィ・ジョースター DX」の一般予約が1/8までという案内。",
+      "en": "Reminder that general pre-orders for Nendoroid Johnny Joestar DX close on Jan 8."
+    }
+  },
+  "2139296628024733792": {
+    "wf": true,
+    "items": [
+      {
+        "name": "超可動ベヘリット『覇王の卵』（ベルセルク）",
+        "note": "全高約6cm、ガレージキット、原型製作：TOM、午前中は一人一点"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬でベルセルクの超可動ベヘリット『覇王の卵』（全高約6cm）を販売、午前中は一人一点。",
+      "en": "Will sell the movable Behelit \"Egg of the King\" (Berserk, about 6 cm) at WF2027 Winter; one per person in the morning."
+    }
+  },
+  "2139278379857969215": {
+    "wf": true,
+    "items": [
+      {
+        "name": "超可動ベヘリット『ベッチー』（ベルセルク）",
+        "note": "全高約8.5cm、ガレージキット、原型製作：TOM、午前中は一人一点"
+      }
+    ],
+    "summary": {
+      "ja": "WF2027冬でベルセルクの超可動ベヘリット『ベッチー』（全高約8.5cm）を販売、午前中は一人一点。",
+      "en": "Will sell the movable Behelit \"Betchy\" (Berserk, about 8.5 cm) at WF2027 Winter; one per person in the morning."
+    }
+  },
+  "2138954622987583797": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶とともに、次の参加イベントは2月のワンフェスと告知。",
+      "en": "New Year greeting saying their next event is Wonder Festival in February."
+    }
+  },
+  "2133037815269302572": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "「ワンフェスです」と写真を添えた投稿。",
+      "en": "Photo post captioned simply \"It is for Wonder Festival\"."
+    }
+  },
+  "2121351232749224317": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザインフェスタ64のお品書き。",
+      "en": "Lineup for Design Festa 64."
+    }
+  },
+  "2119797052741992935": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザインフェスタ64で出すMAKI 4点の紹介。",
+      "en": "The four MAKI pieces for Design Festa 64."
+    }
+  },
+  "2119756882160288122": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザインフェスタ64のDEAD POCKETフィギュアの紹介。",
+      "en": "DEAD POCKET figure for Design Festa 64."
+    }
+  },
+  "2119341234028433631": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "デザインフェスタ64の冬虫夏草豆ヤロウとチャンスマグネットの紹介。",
+      "en": "Items and prices for Design Festa 64."
+    }
+  },
+  "2109097285955318079": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスに出展し、新作を多数出すと表明。",
+      "en": "Says they will exhibit at Wonder Festival with lots of new works."
+    }
+  },
+  "2139066624372338987": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェス向け作品の制作進捗、正月三が日で追い込む予定。",
+      "en": "Work-in-progress for Wonder Festival; plans to push on over the first three days of January."
+    }
+  },
+  "2139201277372567716": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WF後の3・4月のイベント向けに4月始まりのゴリラモアイカレンダーを作りたいという話。",
+      "en": "Wants to make an April-start Gorilla Moai calendar for events after WF."
+    }
+  },
+  "2139025812112429402": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "メダロットの塗装見本を仕上げ中で、数日内にWF向けの量産を始める予定。",
+      "en": "Finishing the Medabots paint samples and will start WF production in a few days."
+    }
+  },
+  "2133114770433921456": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "版権作品3種類を制作し、2月のワンフェスで販売予定。",
+      "en": "Made three licensed works, to be sold at Wonder Festival in February."
+    }
   }
 }

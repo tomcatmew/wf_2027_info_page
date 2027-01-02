@@ -4731,7 +4731,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/beastie_O/status/2119376627675386232",
+    "evidence": "https://x.com/beastie_O/status/2138954622987583797",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -17231,7 +17231,8 @@
     "source": "typeahead",
     "score": 1,
     "matchedAt": "2027-01-01T22:27:59.076Z",
-    "context": true
+    "context": true,
+    "backfilled": true
   },
   "f177567890": {
     "handle": "yutani75",
@@ -17902,7 +17903,9 @@
     "confidence": "high",
     "source": "typeahead",
     "score": 1,
-    "matchedAt": "2027-01-02T02:27:30.602Z"
+    "matchedAt": "2027-01-02T02:27:30.602Z",
+    "context": true,
+    "backfilled": true
   },
   "fa7d1c122a": {
     "handle": "kumatyan_ya",
