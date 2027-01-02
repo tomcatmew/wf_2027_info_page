@@ -37639,5 +37639,66 @@
       "ja": "2/13・14のワンフェスは両日参加予定。画像は造形中のメタルスラッグ。",
       "en": "Will take part in Wonder Festival on both Feb 13 and 14; the image shows a Metal Slug piece being sculpted."
     }
+  },
+  "2139228095643111501": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "WFが近いのでガレージキットの作り方を復習するという雑談。",
+      "en": "Small talk about reviewing how to build garage kits as WF approaches."
+    }
+  },
+  "2138998496414085550": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "ワンフェスまで断酒するという近況。",
+      "en": "Personal note about giving up alcohol until Wonder Festival."
+    }
+  },
+  "2139235615078334490": {
+    "wf": true,
+    "items": [
+      {
+        "name": "あみぐるみ メトロン星人(ちゃぶ台セット)",
+        "note": "制作中"
+      }
+    ],
+    "summary": {
+      "ja": "あみぐるみのメトロン星人とちゃぶ台をWF2027冬に向けて制作中。",
+      "en": "Amigurumi Alien Metron and tea tables are being made for WF2027 Winter."
+    }
+  },
+  "2139205746961400148": {
+    "wf": true,
+    "items": [],
+    "summary": {
+      "ja": "今年最初のイベントはワンフェス2日間参加、今回は版権ものはなし。",
+      "en": "First event of the year is Wonder Festival on both days, with no licensed items this time."
+    }
+  },
+  "2138985321639580067": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶。冬ワンフェスに何を出すかは未定という雑談。",
+      "en": "New Year greeting; what to bring to winter WF is still undecided."
+    }
+  },
+  "2139202477115503006": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "型取り用クレイやシリコーンバリアの品切れについての話。",
+      "en": "Remarks on mould-making clay and silicone barrier being out of stock."
+    }
+  },
+  "2138965959218237794": {
+    "wf": false,
+    "items": [],
+    "summary": {
+      "ja": "新年の挨拶と、冬ワンフェスに向けて頑張るという抱負。",
+      "en": "New Year greeting and a resolution to work hard toward winter WF."
+    }
   }
 }

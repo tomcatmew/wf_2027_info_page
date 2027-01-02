@@ -3519,7 +3519,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/tanymk/status/2136834181271613842",
+    "evidence": "https://x.com/tanymk/status/2138975593861697915",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -6749,10 +6749,10 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/turquoise_rock/status/2116456651427607029",
+    "evidence": "https://x.com/turquoise_rock/status/2139205746961400148",
     "matchedAt": "2026-12-18T12:37:38.962Z",
-    "context": true,
-    "backfilled": true
+    "backfilled": true,
+    "context": true
   },
   "61348d3545": {
     "handle": "wIS8zgoAgVARyTS",
@@ -8256,7 +8256,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/omametakuya/status/2135356730616025462",
+    "evidence": "https://x.com/omametakuya/status/2138985321639580067",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
@@ -14159,7 +14159,7 @@
     "confidence": "high",
     "source": "post",
     "score": 0.95,
-    "evidence": "https://x.com/tanigawa152/status/2136744229132959767",
+    "evidence": "https://x.com/tanigawa152/status/2139202477115503006",
     "matchedAt": "2026-12-18T12:37:38.962Z",
     "backfilled": true,
     "context": true
